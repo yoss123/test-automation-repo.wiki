@@ -3,3 +3,5 @@
 2. Extract the downloaded .zip file to the directory you want the Eclipse to run from
 3. Double click on eclipse.exe
 4. Select the directory to be your workspace (If you are working with GIT then specify the path there - D:\workspace-eclipseGit\DataLiftingRepository)
+
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/howToInstallEclipse-1.png)
