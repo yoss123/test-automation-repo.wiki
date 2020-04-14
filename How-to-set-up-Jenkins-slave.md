@@ -41,4 +41,4 @@ And after connecting you will get the next window confirming the slave is connec
 12.	Troubleshooting<br>
 12.1.	The downloaded jnlp application can't find the Jenkins master to connect to<br>
 12.1.1.	The problem: Sometimes when trying to run the slave-agent.jnlp you are getting the message "Unable to launch the application" and in the details of that message: "Error: Unable to load resource: http://oljenkins:8080/jnlpJars/remoting.jar".<br>
-12.1.2.	Workaround: Open the slave-agent.jnlp file using notepad and change the reference for oljenkins to the ip address of the machine where Jenkins master is installed on (basically, what the error means is that the java can't find the machine to connect to). For example, replace http://oljenkins:8080 with  http://172.17.88.230:8080
+12.1.2.	Workaround: Open the slave-agent.jnlp file using notepad and change the reference for oljenkins to the ip address of the machine where Jenkins master is installed on (basically, what the error means is that the java can't find the machine to connect to). For example, replace http://oljenkins:8080 with  http://200.20.20.20:8080
