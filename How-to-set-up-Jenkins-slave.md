@@ -5,6 +5,6 @@
 2. Download apache-maven-3.5.4 to C: and add the system variable (same as JAVA_HOME system variable): "MVN_HOME" and "C:\apache-maven-3.5.4"
 3. Download Git to C: and add the system variable (same as JAVA_HOME system variable): "GIT_HOME" and "C:\Program Files\Git"
 4. Create a new directory named "Jenkins" under drive D:
-5. Open Jenkins in browser with the URL " http://172.17.88.230:8080/" from the slave machine and click on "Manage Jenkins" -> "Manage Nodes" and click on "New Node"
+5. Open Jenkins in browser with its URL " http://200.20.20.20:8080/" from the slave machine and click on "Manage Jenkins" -> "Manage Nodes" and click on "New Node"
 
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/jenkinsSlave-2.png)
