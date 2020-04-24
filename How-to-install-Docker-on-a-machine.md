@@ -1,0 +1,2 @@
+1. In order to install Docker on a machine we need to make sure that the OS installed on that machine is supporting virtualization. To do that go to Task Manager -> Performance. Make sure that Virtualization is enabled as in the next image:
+ 
