@@ -4,7 +4,7 @@
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-2.JPG)
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-3.JPG)
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-4.JPG)
-3. After installing & restarting the machine, Windows will start the Docker service and when it will be running you'll be asked to Login using your Docker ID & Password (If you don't have one then register [here](https://hub.docker.com/signup))
+3. After installing & restarting the machine, Windows will start the Docker service and when it will be running you'll be asked to Login using your Docker ID & Password (If you don't have one then register [here](https://hub.docker.com/signup)). To view more options right-click on the service icon.
 
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-5.JPG)
 
@@ -12,5 +12,12 @@
 
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-7.JPG)
 
-4. ??
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-8.JPG)
+
+4. Docker commands can be executed from Windows PowerShell (already installed on Windows 10).
+
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-9.JPG)
+
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-10.JPG)
+
  
