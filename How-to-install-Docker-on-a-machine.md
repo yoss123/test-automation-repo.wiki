@@ -2,5 +2,7 @@
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-1.png)
 2. Download & install Docker Desktop for Windows [here](https://hub.docker.com/editions/community/docker-ce-desktop-windows)
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-2.JPG)
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-3.JPG)
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-4.JPG)
 3. ???
  
