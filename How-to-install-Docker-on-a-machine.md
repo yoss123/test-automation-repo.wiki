@@ -1,4 +1,6 @@
 1. In order to install Docker on a machine we need to make sure that the OS installed on that machine is supporting virtualization. Virtualization on Windows by Docker is supported by Windows 10 Professional. To do that go to Task Manager -> Performance. Make sure that Virtualization is enabled as in the next image:
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-1.png)
 2. Download & install Docker Desktop for Windows [here](https://hub.docker.com/editions/community/docker-ce-desktop-windows)
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-2.JPG)
+3. ???
  
