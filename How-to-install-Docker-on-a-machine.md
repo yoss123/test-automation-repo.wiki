@@ -5,8 +5,12 @@
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-3.JPG)
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-4.JPG)
 3. After installing & restarting the machine, Windows will start the Docker service and when it will be running you'll be asked to Login using your Docker ID & Password (If you don't have one then register in Docker's website)
+
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-5.JPG)
+
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-6.JPG)
+
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-7.JPG)
+
 4. ??
  
