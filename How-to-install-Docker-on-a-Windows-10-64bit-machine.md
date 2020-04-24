@@ -18,4 +18,10 @@
 
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-9.JPG)
 
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-10.JPG)
+
 5. All Docker commands are executed in a Linux distribution which installed in Windows 10 Professional hyper-v (which we made sure that is enabled in step 1
+
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-11.JPG)
+
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/HowToInstallDocker-12.JPG)
