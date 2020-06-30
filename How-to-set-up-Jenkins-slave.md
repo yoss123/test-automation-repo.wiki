@@ -1,4 +1,4 @@
-1. Install Java on the remote machine and add the Java system variable (Right click on the PC icon on the desktop -> Click on "Advanced system settings" -> click on "Environment Variables" -> Click on "New" in the "System variables" section -> Add variable name "JAVA_HOME" and value "C:\Program Files\Java\jdk1.8.0_181"
+1. Install Java on the remote machine and add the Java system variable (Right click on the PC icon on the desktop -> Properties -> Click on "Advanced system settings" -> click on "Environment Variables" -> Click on "New" in the "System variables" section -> Add variable name "JAVA_HOME" and value "C:\Program Files\Java\jdk1.8.0_181"
 
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/jenkinsSlave-1.png)
 
