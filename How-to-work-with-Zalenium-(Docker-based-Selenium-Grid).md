@@ -15,3 +15,7 @@ In addition, run the command to pull the dosel/zalenium image on the machine wit
 
 Make sure both images were installed properly.
 
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/elgaluDoselVerification.JPG)
+
+
+
