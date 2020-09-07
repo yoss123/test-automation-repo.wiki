@@ -19,8 +19,10 @@ Make sure both images were installed properly.
 
 3. In order to avoid "port not available" - remove all processes running on docker by using the command: docker rm <ProcessID>
 
-4. Now run zalenium with the next commands (note that in Windows we need to put ` at the end of the line):<br>
+4. Now run zalenium with the next commands (note that in Windows we need to put ` at the end of the line):
+
 **docker run --rm -ti --name zalenium -p 4444:4444 `**
+
 **>> -v /var/run/docker.sock:/var/run/docker.sock `**
 **>> -v /c/Users/yossi-da/temp/videos:/home/seluser/videos `**
 **>> --privileged dosel/zalenium start**
