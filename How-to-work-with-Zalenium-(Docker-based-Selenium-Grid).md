@@ -44,3 +44,7 @@ Also note that the directory for videos was created on the path you put in the c
 3. Run the next command to make sure that the Zalenium processes are running: docker ps
 
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/dockerPs.JPG)
+
+4. Open a browser with the next URL to see the grid console: http://localhost:4444/grid/console
+
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/gridConsole.JPG)
