@@ -40,3 +40,7 @@ Once Docker finish executing the command you'll see the next notification that Z
 Also note that the directory for videos was created on the path you put in the command.
 
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/videosPath.JPG)
+
+3. Run the next command to make sure that the Zalenium processes are running: docker ps
+
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/dockerPs.JPG)
