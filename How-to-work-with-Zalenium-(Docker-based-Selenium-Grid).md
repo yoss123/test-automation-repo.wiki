@@ -69,6 +69,7 @@ WebDriver driver = new RemoteWebDriver(new URL("http://localhost:4444/wd/hub"), 
 
 On the above example we instructed testng to run the 2 tests of the suite in parallel in 2 different threads.
 
+9. To stop Zalenium, simply run the next command line from the Windows PowerShell: docker stop zalenium
 
 **For more information on Zalenium project go to github in the next link:**
 https://github.com/zalando/zalenium
