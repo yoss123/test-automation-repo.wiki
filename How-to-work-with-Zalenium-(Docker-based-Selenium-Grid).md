@@ -29,7 +29,11 @@ Make sure both images were installed properly.
 
 **>> --privileged dosel/zalenium start**
 
-When running the above command, a popup will appear. Click on 'Share it'
+When running the above command, a popup will appear. Click on 'Share it' (enter your Docker password if the popup requires it)
 
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/shareItPopup.JPG)
 
+Once Docker finish executing the command you'll see the next notification that Zalenium is up & running:
+
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/zaleniumIsRunning.JPG)
 
