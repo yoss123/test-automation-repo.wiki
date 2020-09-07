@@ -37,3 +37,6 @@ Once Docker finish executing the command you'll see the next notification that Z
 
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/zaleniumIsRunning.JPG)
 
+Also note that the directory for videos was created on the path you put in the command.
+
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/videosPath.JPG)
