@@ -63,3 +63,6 @@ ChromeOptions options = new ChromeOptions();
 
 WebDriver driver = new RemoteWebDriver(new URL("http://localhost:4444/wd/hub"), options);
 
+For more information on Zalenium project go to github in the next link:
+https://github.com/zalando/zalenium
+
