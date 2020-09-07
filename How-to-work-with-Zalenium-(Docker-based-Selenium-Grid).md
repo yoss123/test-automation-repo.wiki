@@ -63,6 +63,33 @@ ChromeOptions options = new ChromeOptions();
 
 WebDriver driver = new RemoteWebDriver(new URL("http://localhost:4444/wd/hub"), options);
 
+8. On the <suite> tag in testng.xml we need to add what we want to run in parallel and how many threads should be opened. For example:
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Docker Course Test Suite" parallel="tests" thread-count="2">
+
+	<test name="Open chrome browser Test" enabled="true">  	
+	  	
+	  	<classes>
+    		<class name="ol.automation.testing.tests.DockerCourseChromeTest"/>
+    	</classes>
+    	
+  	</test>
+  	
+  	<test name="Open firefox browser Test" enabled="true">  	
+	  	
+	  	<classes>
+    		<class name="ol.automation.testing.tests.DockerCourseFirefoxTest"/>
+    	</classes>
+    	
+  	</test>
+  	
+</suite>
+
+On the above example we instructed testng to run the 2 tests of the suite in parallel in 2 different threads.
+
+
 **For more information on Zalenium project go to github in the next link:**
 https://github.com/zalando/zalenium
 
