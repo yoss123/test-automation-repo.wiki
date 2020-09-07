@@ -45,6 +45,15 @@ Also note that the directory for videos was created on the path you put in the c
 
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/dockerPs.JPG)
 
-4. Open a browser with the next URL to see the grid console: http://localhost:4444/grid/console
+4. Open a browser with the next URL to see the Zalenium grid console: http://localhost:4444/grid/console
 
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/gridConsole.JPG)
+
+5. Open a browser with the next URL to see the Zalenium dashboard: http://localhost:4444/dashboard
+
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/zaleniumDashboard.JPG)
+
+6. Open a browser with the next URL to see the running test on Zalenium live: http://localhost:4444/grid/admin/live
+
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/ZaleniumAdminLive.JPG)
+
