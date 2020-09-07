@@ -1,2 +1,3 @@
 1. Make sure Docker is installed on the machine you want to run Zalenium on
-2.
+2. In order to work with Zalenium we need to install 2 images on our Docker: elgalu/selenium and dosel/zalenium.
+Open Windows PowerShell and run the command to pull the elgalu/selenium image on the machine with the Docker: docker pull elgalu/selenium
