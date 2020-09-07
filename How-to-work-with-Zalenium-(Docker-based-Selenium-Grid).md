@@ -66,23 +66,17 @@ WebDriver driver = new RemoteWebDriver(new URL("http://localhost:4444/wd/hub"), 
 8. On the <suite> tag in testng.xml we need to add what we want to run in parallel and how many threads should be opened. For example:
 
 <suite name="Docker Course Test Suite" parallel="tests" thread-count="2">
-
-	<test name="Open chrome browser Test" enabled="true">  	
-	  	
+	<test name="Open chrome browser Test" enabled="true">	  	
 	  	<classes>
-    		<class name="ol.automation.testing.tests.DockerCourseChromeTest"/>
-    	</classes>
-    	
+    		          <class name="ol.automation.testing.tests.DockerCourseChromeTest"/>
+    	        </classes>    	
   	</test>
   	
-  	<test name="Open firefox browser Test" enabled="true">  	
-	  	
+  	<test name="Open firefox browser Test" enabled="true">	  	
 	  	<classes>
-    		<class name="ol.automation.testing.tests.DockerCourseFirefoxTest"/>
-    	</classes>
-    	
-  	</test>
-  	
+    		         <class name="ol.automation.testing.tests.DockerCourseFirefoxTest"/>
+    	        </classes>    	
+  	</test>  	
 </suite>
 
 On the above example we instructed testng to run the 2 tests of the suite in parallel in 2 different threads.
