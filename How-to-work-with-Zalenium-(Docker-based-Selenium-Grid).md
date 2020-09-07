@@ -24,7 +24,9 @@ Make sure both images were installed properly.
 **docker run --rm -ti --name zalenium -p 4444:4444 `**
 
 **>> -v /var/run/docker.sock:/var/run/docker.sock `**
+
 **>> -v /c/Users/yossi-da/temp/videos:/home/seluser/videos `**
+
 **>> --privileged dosel/zalenium start**
 
 When running the above command, a popup will appear. Click on 'Share it'
