@@ -25,5 +25,7 @@ Make sure both images were installed properly.
 **>> -v /c/Users/yossi-da/temp/videos:/home/seluser/videos `**
 **>> --privileged dosel/zalenium start**
 
+When running the above command, a popup will appear. Click on 'Share it'
+
 
 
