@@ -57,3 +57,8 @@ Also note that the directory for videos was created on the path you put in the c
 
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/ZaleniumAdminLive.JPG)
 
+7. Now we need to call Zelenium from our test. To do that we need to call a remote Web Driver with the Selenium Grid Hub URL (example for Chrome web driver): 
+
+ChromeOptions options = new ChromeOptions();
+WebDriver driver = new RemoteWebDriver(new URL("http://localhost:4444/wd/hub"), options);
+
