@@ -1,0 +1,4 @@
+1. **Problem:** Jenkins - HTML Publisher Plugin - No CSS is displayed when report is viewed in Jenkins Server
+**Resolution:** Manage Jenkins-> Manage Nodes-> Click settings(gear icon)-> click Script console on left and type in the following command:
+System.setProperty("hudson.model.DirectoryBrowserSupport.CSP", "")
+and Press Run. If you see the output as 'Result:' below "Result" header then the protection disabled. Re-Run your build and you can see that the new HTML files archived will have the CSS enabled.
