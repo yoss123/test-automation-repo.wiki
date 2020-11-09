@@ -11,7 +11,7 @@
 3. To live stream the resources usage (CPU, memory usage, memory limit, and network IO metrics) of containers:
 <br>**docker stats [container-id-1] [container-id-2] [etc.]**
 
-n. To change the cpu & memory usage of a container:
+n. To change the cpu & memory allocation for the containers:
 <br>Right-click on the Docker Desktop icon on the task bar -> Settings -> Resources and after making the changes click on 'Apply & Restart'
 
 For more commands go to the Docker documentation in the next link:
