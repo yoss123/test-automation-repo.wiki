@@ -2,14 +2,16 @@
 
 1. To see which images are installed on your docker:
 <br>**docker images**
+<br>Another way is to click on the Docker Desktop icon on the task bar
 
 2. To see which containers are running in your docker:
 <br>**docker ps**
+<br>Another way is to click on the Docker Desktop icon on the task bar
 
 3. To live stream the resources usage (CPU, memory usage, memory limit, and network IO metrics) of containers:
 <br>**docker stats [container-id-1] [container-id-2] [etc.]**
 
-n. To change the memory usage in a container: Right-click on the Docker icon -> Settings
+n. To change the cpu & memory usage of a container: Right-click on the Docker Desktop icon on the task bar -> Settings -> Resources and after making the changes click on 'Apply & Restart'
 
 For more commands go to the Docker documentation in the next link:
 https://docs.docker.com/engine/reference/commandline/docker/
