@@ -9,6 +9,6 @@ Browser is crashed when running tests in parallel (different kind of Exceptions)
 Resolution:<br>
 1st, increase CPU and memory of the containers.<br>
 2nd, disable video recording by starting zalenium with running the next command lines from PowerShell:<br>
-docker run --rm -ti --name zalenium -p 4444:4444 `<br>
->> -v /var/run/docker.sock:/var/run/docker.sock `<br>
+docker run --rm -ti --name zalenium -p 4444:4444 `
+<br>>> -v /var/run/docker.sock:/var/run/docker.sock `<br>
 >> --privileged dosel/zalenium start --videoRecordingEnabled false
