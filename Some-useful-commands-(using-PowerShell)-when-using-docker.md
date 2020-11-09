@@ -5,7 +5,7 @@
 <br>Another way is to click on the Docker Desktop icon on the task bar
 
 2. To see which containers are running in your docker:
-<br>**docker ps**
+<br>**docker ps** OR **docker container ls**
 <br>Another way is to click on the Docker Desktop icon on the task bar
 
 3. To live stream the resources usage (CPU, memory usage, memory limit, and network IO metrics) of containers:
