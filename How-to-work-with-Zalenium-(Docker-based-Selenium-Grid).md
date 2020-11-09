@@ -68,6 +68,8 @@ WebDriver driver = new RemoteWebDriver(new URL("http://localhost:4444/wd/hub"), 
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/testng.JPG)
 
 On the above example we instructed testng to run the 2 tests of the suite in parallel in 2 different threads.
+For more information about how to work with Pararellism in TestNG review the documentation in the next link:
+https://testng.org/doc/documentation-main.html#parallel-running
 
 9. To stop Zalenium, simply run the next command line from the Windows PowerShell: docker stop zalenium
 
