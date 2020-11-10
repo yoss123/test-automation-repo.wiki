@@ -11,7 +11,10 @@
 3. To view the logs of a container:
 <br>**docker container logs [container-id]**
 
-4. To live stream the resources usage (CPU, memory usage, memory limit, and network IO metrics) of containers:
+4. To view detailed information about a container:
+<br>**docker container inspect [container-id]**
+
+5. To live stream the resources usage (CPU, memory usage, memory limit, and network IO metrics) of containers:
 <br>**docker stats [container-id-1] [container-id-2] [etc.]**
 
 n. To change the cpu & memory allocation for the containers:
