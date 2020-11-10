@@ -22,5 +22,5 @@
 <br>Another way is to click on the Docker Desktop icon on the task bar
 
 
-* For more commands go to the Docker documentation in the next link:
+For more commands go to the Docker documentation in the next link:
 https://docs.docker.com/engine/reference/commandline/docker/
