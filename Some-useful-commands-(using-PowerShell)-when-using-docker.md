@@ -8,7 +8,10 @@
 <br>**docker ps** OR **docker container ls**
 <br>Another way is to click on the Docker Desktop icon on the task bar
 
-3. To live stream the resources usage (CPU, memory usage, memory limit, and network IO metrics) of containers:
+3. To view the logs of a container:
+<br>**docker container logs [container-id]**
+
+4. To live stream the resources usage (CPU, memory usage, memory limit, and network IO metrics) of containers:
 <br>**docker stats [container-id-1] [container-id-2] [etc.]**
 
 n. To change the cpu & memory allocation for the containers:
