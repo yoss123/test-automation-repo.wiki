@@ -1,7 +1,7 @@
 
 **Containers**
 * To view the containers that currently running:
-<br>_docker ps_ OR **docker container ls**
+<br>**docker ps** OR **docker container ls**
 <br>Another way is to click on the Docker Desktop icon on the task bar
 
 * To view the logs of a container:
