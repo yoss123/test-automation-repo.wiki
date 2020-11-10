@@ -18,6 +18,7 @@
 
 **Misc**
 * **docker version** - show info about Docker client and server versions
+* **docker system prune** - delete all stopped containers, unused networks and dangling images
 
 For more commands go to the Docker documentation in the next link:
 https://docs.docker.com/engine/reference/commandline/docker/
