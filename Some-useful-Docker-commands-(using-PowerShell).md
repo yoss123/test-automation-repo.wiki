@@ -7,7 +7,7 @@
 
 * **docker container inspect [container-id]** - show detailed information on a container
 
-* **docker stats [container-id-1] [container-id-2] [etc.]** - Live stream the resources usage (CPU, memory usage, memory limit, and network IO metrics) of containers
+* **docker stats [container-id-1] [container-id-2] [etc.]** - Live stream the resources usage (CPU, memory usage, memory limit, and network IO metrics) of containers. If containers id's are not specified then live stream ALL active containers
 
 * To change the cpu & memory allocation for the containers:
 <br>Right-click on the Docker Desktop icon on the task bar -> Settings -> Resources and after making the changes click on 'Apply & Restart'
