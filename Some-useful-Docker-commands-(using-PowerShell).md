@@ -9,7 +9,7 @@
 
 * **docker stats [container-id-1] [container-id-2] [etc.]** - Live stream the resources usage (CPU, memory usage, memory limit, and network IO metrics) of containers. If containers id's are not specified then live stream ALL active containers.
 <br>To lean more about Docker's runtime metrics go into the next link:
-https://docs.docker.com/config/containers/runmetrics/
+<br>https://docs.docker.com/config/containers/runmetrics/
 
 **Images**
 * **docker images** OR **docker image ls** - show the images that installed on your docker
@@ -22,6 +22,8 @@ https://docs.docker.com/config/containers/runmetrics/
 **Docker Desktop for Windows**
 * To change the cpu & memory allocation for the containers:
 <br>Right-click on the Docker Desktop icon on the task bar -> Settings -> Resources and after making the changes click on 'Apply & Restart'
+<br>Learn more about Docker Desktop for Windows on the next link (User manual):
+<br>https://docs.docker.com/docker-for-windows/
 
 For more commands go to the Docker documentation in the next link:
 https://docs.docker.com/engine/reference/commandline/docker/
