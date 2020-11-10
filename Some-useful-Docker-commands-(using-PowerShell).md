@@ -3,13 +3,11 @@
 * **docker ps** OR **docker container ls** - List the containers that are currently running
 <br>Another way is to click on the Docker Desktop icon on the task bar
 
-* **docker container logs [container-id]** - show the logs of a container:
+* **docker container logs [container-id]** - show the logs of a container
 
-* To view detailed information about a container:
-<br>**docker container inspect [container-id]**
+* **docker container inspect [container-id]** - show detailed information on a container
 
-* To live stream the resources usage (CPU, memory usage, memory limit, and network IO metrics) of containers:
-<br>**docker stats [container-id-1] [container-id-2] [etc.]**
+* **docker stats [container-id-1] [container-id-2] [etc.]** - Live stream the resources usage (CPU, memory usage, memory limit, and network IO metrics) of containers
 
 * To change the cpu & memory allocation for the containers:
 <br>Right-click on the Docker Desktop icon on the task bar -> Settings -> Resources and after making the changes click on 'Apply & Restart'
