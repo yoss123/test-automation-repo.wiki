@@ -21,6 +21,9 @@
 <br>**docker images** OR **docker image ls**
 <br>Another way is to click on the Docker Desktop icon on the task bar
 
+**Misc**
+* To view info about Docker client and server versions:
+<br>**docker version**
 
 For more commands go to the Docker documentation in the next link:
 https://docs.docker.com/engine/reference/commandline/docker/
