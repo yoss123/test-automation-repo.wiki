@@ -1,10 +1,10 @@
 
 
-1. To view the images that installed on your docker:
+*  To view the images that installed on your docker:
 <br>**docker images** OR **docker image ls**
 <br>Another way is to click on the Docker Desktop icon on the task bar
 
-2. To view the containers that currently running:
+* To view the containers that currently running:
 <br>**docker ps** OR **docker container ls**
 <br>Another way is to click on the Docker Desktop icon on the task bar
 
