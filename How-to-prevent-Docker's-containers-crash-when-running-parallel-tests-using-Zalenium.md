@@ -16,3 +16,5 @@ https://docs.docker.com/docker-for-windows/#resources
 **>> -v /var/run/docker.sock:/var/run/docker.sock `**
 
 **>> --privileged dosel/zalenium start --videoRecordingEnabled false**
+
+6. Keep the PowerShell window open where you run Zalenium from to track exceptions or unwanted behavior when running the tests
