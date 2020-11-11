@@ -1,0 +1,2 @@
+Running parallel tests using Docker's Zalenium, consumes intensive CPU and Memory resources which sometimes make the containers to crush.
+To prevent those crushes, we need to monitor the used resources on the running machine in order to increase the availability of the CPU and Memory resources AND to learn about the resources limitations of the machine we are running those tests
