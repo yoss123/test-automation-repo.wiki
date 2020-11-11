@@ -1,16 +1,16 @@
 Running parallel tests using Docker's Zalenium, consumes intensive CPU and Memory resources which sometimes make the containers to crush.
 To prevent those crushes, we need to monitor the used resources on the running machine in order to increase the availability of the CPU and Memory resources AND to learn about the resources limitations of the machine we are running those tests on.
 
-1. Its recommended to free all the resources on the running machine so Zalenium can utilize as much as CPU & memory he need for the running parallel tests.
+1. Its recommended to **close all running programs** in order to free all the resources on the running machine so Zalenium can utilize as much as CPU & memory he need for the running parallel tests.
 
-2. Monitor the used resources of the machine when running the tests using Windows Task Manager.
+2. Monitor the used resources of the machine when running the tests using **Windows Task Manager**.
 
-3. Monitor the used resources of the Zalenium containers by running the command 'docker stats' from PowerShell.
+3. Monitor the used resources of the Zalenium containers by running the command **'docker stats'** from PowerShell.
 
-4. If the CPU or memory exceeding 100% usage, consider increasing them using the Docker Desktop for Windows as described in the next link:<br>
+4. If the CPU or memory exceeding 100% usage (viewed by the 'docker stats' command), **consider increasing them using the Docker Desktop for Windows** as described in the next link:<br>
 https://docs.docker.com/docker-for-windows/#resources
 
-5. When running Zalenium, disable the video recording by running the next commands:
+5. When running Zalenium, **disable the video recording** by running the next commands as video recording consumes a lot of memory:
 <br>docker run --rm -ti --name zalenium -p 4444:4444 `
 
 **>> -v /var/run/docker.sock:/var/run/docker.sock `**
