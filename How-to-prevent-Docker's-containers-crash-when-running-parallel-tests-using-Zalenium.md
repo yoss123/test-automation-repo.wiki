@@ -18,3 +18,5 @@ https://docs.docker.com/docker-for-windows/#resources
 **>> --privileged dosel/zalenium start --videoRecordingEnabled false**
 
 6. Keep the PowerShell window open where you run Zalenium from to track exceptions or unwanted behavior when running the tests
+
+7. Don't open 'Zalenium Live Preview' while running the tests as it consumes I/O resources.
