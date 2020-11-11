@@ -11,7 +11,7 @@ To prevent those crushes, we need to monitor the used resources on the running m
 https://docs.docker.com/docker-for-windows/#resources
 <br>As parallel tests are usually high CPU consumers, its recommended to enable maximum usage of available CPU.  
 
-5. When running Zalenium, **disable the video recording** by running the next commands as it consumes a lot of memory:
+5. When running Zalenium, **disable the video recording** (as it consumes a lot of memory) by running the next commands:
 <br>docker run --rm -ti --name zalenium -p 4444:4444 `
 
 **>> -v /var/run/docker.sock:/var/run/docker.sock `**
