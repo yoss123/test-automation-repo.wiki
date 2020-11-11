@@ -10,7 +10,7 @@ To prevent those crushes, we need to monitor the used resources on the running m
 4. If the CPU or memory exceeding 100% usage (viewed by the 'docker stats' command), **consider increasing them using the Docker Desktop for Windows** as described in the next link:<br>
 https://docs.docker.com/docker-for-windows/#resources
 
-5. When running Zalenium, **disable the video recording** by running the next commands as video recording consumes a lot of memory:
+5. When running Zalenium, **disable the video recording** by running the next commands as it consumes a lot of memory:
 <br>docker run --rm -ti --name zalenium -p 4444:4444 `
 
 **>> -v /var/run/docker.sock:/var/run/docker.sock `**
