@@ -8,7 +8,7 @@ To prevent those crushes, we need to monitor the used resources on the running m
 3. Monitor the used resources of the Zalenium containers by running the command 'docker stats' from PowerShell.
 
 4. When running Zalenium, disable the video recording by running the next commands:
-docker run --rm -ti --name zalenium -p 4444:4444 `
+<br>docker run --rm -ti --name zalenium -p 4444:4444 `
 
 **>> -v /var/run/docker.sock:/var/run/docker.sock `**
 
