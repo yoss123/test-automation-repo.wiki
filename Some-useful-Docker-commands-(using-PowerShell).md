@@ -1,5 +1,7 @@
 
 **Containers**
+* **docker stop [container-id-1] [container-id-2] [etc.]** - stop the containers with the specified id's
+
 * **docker ps** OR **docker container ls** - List the containers that are currently running
 <br>Another way is to click on the Docker Desktop icon on the task bar
 
