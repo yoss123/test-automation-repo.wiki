@@ -15,5 +15,8 @@ _public void execute() {_<br>
 &nbsp;&nbsp;&nbsp;&nbsp;_String testCreatorSystemProperty = System.getProperty("testCreator");_<br>
 _}_<br>
 
-For more information about this plug-in (and more user variables you can use) go into the next link:<br>
+More user variables can be used by this plug-in<br>
+![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/build_user_3.JPG)
+
+For more information about this plug-in go into the next link:<br>
 [https://github.com/jenkinsci/build-user-vars-plugin](https://github.com/jenkinsci/build-user-vars-plugin)
