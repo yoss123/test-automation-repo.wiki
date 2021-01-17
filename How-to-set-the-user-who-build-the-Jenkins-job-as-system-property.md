@@ -1,5 +1,4 @@
 1. Install the plug-in **"Build User Vars"** (Manage Jenkins => Manage Plugins => search for "build user vars plugin" => install & restart Jenkins)
-([https://github.com/jenkinsci/build-user-vars-plugin](https://github.com/jenkinsci/build-user-vars-plugin))
 
 2. Go to the job settings and under "Build environment" section check the "Set jenkins user build variables" button
 
@@ -15,3 +14,6 @@ _@Test_<br>
 _public void execute() {_<br>
 &nbsp;&nbsp;&nbsp;&nbsp;_String testCreatorSystemProperty = System.getProperty("testCreator");_<br>
 _}_<br>
+
+For more information about this plug-in (and more user variables you can use) go into the next link:<br>
+[https://github.com/jenkinsci/build-user-vars-plugin](https://github.com/jenkinsci/build-user-vars-plugin)
