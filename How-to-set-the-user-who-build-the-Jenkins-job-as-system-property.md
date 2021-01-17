@@ -12,6 +12,9 @@
 4. In your code add the line which get the system property you added in Jenkins job:
 
 @Test
+
 public void execute() {
+
 	String testCreatorSystemProperty = System.getProperty("testCreator");
+
 }
