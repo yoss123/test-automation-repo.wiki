@@ -1,5 +1,6 @@
 1. Install the plug-in **"Build User Vars"** (Manage Jenkins => Manage Plugins => search for "build user vars plugin" => install & restart Jenkins)
 ([https://github.com/jenkinsci/build-user-vars-plugin](https://github.com/jenkinsci/build-user-vars-plugin))
 
-2. Go to the job settings and check 
+2. Go to the job settings and under "Build environment" section check the "Set jenkins user build variables" button
+
 ![](https://github.com/yoss123/test-automation-repo/blob/master/test-automation/WikiPics/build_user_1.JPG)
