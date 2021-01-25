@@ -1,1 +1,1 @@
-[How to install & build your 1st example](https://www.youtube.com/watch?v=mXGcBvWYl-U&t=778s)
+[How to install & build your 1st example (25 minutes video on youtube)](https://www.youtube.com/watch?v=mXGcBvWYl-U&t=778s)
