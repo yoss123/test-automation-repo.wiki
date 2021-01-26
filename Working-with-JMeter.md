@@ -6,6 +6,8 @@
 
 ### **NEXT LESSONS:**
 
+[Learn JMeter in 60 minutes - By BlazeMeter](https://www.youtube.com/watch?v=cv7KqxaLZd8)
+
 [Stress Testing Using JMeter | Website Stress Testing | Software Testing Training | Edureka](https://www.youtube.com/watch?v=O61k_Wz0gW0)
 
 [Load Testing Using JMeter | Performance Testing With JMeter | JMeter Tutorial | Edureka](https://www.youtube.com/watch?v=tTgyrSWlj5s)
