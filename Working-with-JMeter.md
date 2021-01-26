@@ -6,4 +6,5 @@
 
 ### **NEXT LESSONS:**
 
+[Stress Testing Using JMeter | Website Stress Testing | Software Testing Training | Edureka](https://www.youtube.com/watch?v=O61k_Wz0gW0)
 [How To Use JMeter In Jenkins (26 minutes video on youtube)](https://www.youtube.com/watch?v=E02iab7vZyg&t=18s)
