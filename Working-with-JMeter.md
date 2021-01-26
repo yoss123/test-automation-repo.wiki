@@ -2,6 +2,6 @@
 
 [How To Use Assertions with JMeter (18 minutes video on youtube)](https://www.youtube.com/watch?v=mXhC9CtQBC8)
 
-[JMeter Script Recording Tutorial](https://www.youtube.com/watch?v=m4bxF756ZGw)([JMeter Script Recording Tutorial](https://www.youtube.com/watch?v=m4bxF756ZGw))
+[JMeter Script Recording Tutorial](https://www.youtube.com/watch?v=m4bxF756ZGw) ([And here how to create the certificate to enable this feature](https://jmeter.apache.org/usermanual/jmeter_proxy_step_by_step.html))
 
 [How To Use JMeter In Jenkins (26 minutes video on youtube)](https://www.youtube.com/watch?v=E02iab7vZyg&t=18s)
