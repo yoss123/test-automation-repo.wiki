@@ -6,9 +6,11 @@
 
 [Stress Testing Using JMeter | Website Stress Testing | Software Testing Training | Edureka (18 minutes)](https://www.youtube.com/watch?v=O61k_Wz0gW0)
 
-### **NEXT LESSONS:**
-
 [Load Testing Using JMeter | Performance Testing With JMeter | JMeter Tutorial | Edureka](https://www.youtube.com/watch?v=tTgyrSWlj5s)
+
+[Reporting in JMeter with dashboards and graphs - Short useful demo](https://www.youtube.com/watch?v=M92oYbiVhFw)
+
+### **NEXT LESSONS:**
 
 [Learn JMeter in 60 minutes - By BlazeMeter](https://www.youtube.com/watch?v=cv7KqxaLZd8)
 
