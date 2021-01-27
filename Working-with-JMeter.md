@@ -1,10 +1,10 @@
-[How to install & build your 1st example (25 minutes video on youtube)](https://www.youtube.com/watch?v=mXGcBvWYl-U&t=778s)
+[How to install & build your 1st example (25 minutes)](https://www.youtube.com/watch?v=mXGcBvWYl-U&t=778s)
 
-[How To Use Assertions with JMeter (18 minutes video on youtube)](https://www.youtube.com/watch?v=mXhC9CtQBC8)
+[How To Use Assertions with JMeter (18 minutes)](https://www.youtube.com/watch?v=mXhC9CtQBC8)
 
 [JMeter Script Recording Tutorial](https://www.youtube.com/watch?v=m4bxF756ZGw) ([And here how to create the certificate to enable this feature](https://jmeter.apache.org/usermanual/jmeter_proxy_step_by_step.html))
 
-[Stress Testing Using JMeter | Website Stress Testing | Software Testing Training | Edureka] (18 minutes)(https://www.youtube.com/watch?v=O61k_Wz0gW0)
+[Stress Testing Using JMeter | Website Stress Testing | Software Testing Training | Edureka (18 minutes)](https://www.youtube.com/watch?v=O61k_Wz0gW0)
 
 ### **NEXT LESSONS:**
 
