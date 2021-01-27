@@ -4,13 +4,13 @@
 
 [JMeter Script Recording Tutorial](https://www.youtube.com/watch?v=m4bxF756ZGw) ([And here how to create the certificate to enable this feature](https://jmeter.apache.org/usermanual/jmeter_proxy_step_by_step.html))
 
+[Stress Testing Using JMeter | Website Stress Testing | Software Testing Training | Edureka] (18 minutes)(https://www.youtube.com/watch?v=O61k_Wz0gW0)
+
 ### **NEXT LESSONS:**
 
-[Learn JMeter in 60 minutes - By BlazeMeter](https://www.youtube.com/watch?v=cv7KqxaLZd8)
-
-[Stress Testing Using JMeter | Website Stress Testing | Software Testing Training | Edureka](https://www.youtube.com/watch?v=O61k_Wz0gW0)
-
 [Load Testing Using JMeter | Performance Testing With JMeter | JMeter Tutorial | Edureka](https://www.youtube.com/watch?v=tTgyrSWlj5s)
+
+[Learn JMeter in 60 minutes - By BlazeMeter](https://www.youtube.com/watch?v=cv7KqxaLZd8)
 
 [How To Use JMeter In Jenkins (26 minutes video on youtube)](https://www.youtube.com/watch?v=E02iab7vZyg&t=18s)
 
