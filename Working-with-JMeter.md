@@ -1,4 +1,4 @@
-[How to install & build your 1st example (25 min)](https://www.youtube.com/watch?v=mXGcBvWYl-U&t=778s)
+[<b>How to install</b> & build your 1st example (25 min)](https://www.youtube.com/watch?v=mXGcBvWYl-U&t=778s)
 
 [How To Use <b>Assertions</b> with JMeter (18 min)](https://www.youtube.com/watch?v=mXhC9CtQBC8)
 
@@ -21,3 +21,4 @@
 [Learn JMeter in 60 minutes - By BlazeMeter](https://www.youtube.com/watch?v=cv7KqxaLZd8)
 
 [Handle <b>dynamic value -Correlation</b> | Regular Expression Extractor -PostProcessor](https://www.youtube.com/watch?v=gOGXMa08K3s)
+[JMeter Beginner Tutorial 7 - <b>Config Elements</b> | Step by Step (23 min)](https://www.youtube.com/watch?v=l06nf9C8CPE)
