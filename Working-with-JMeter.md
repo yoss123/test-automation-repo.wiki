@@ -14,6 +14,8 @@
 
 ### **NEXT LESSONS:**
 
+[JMeter API Testing | Rest API Testing using JMeter | API Testing Tutorial | Edureka (15 minutes)](https://www.youtube.com/watch?v=RrQx_tmUosY)
+
 [Learn JMeter in 60 minutes - By BlazeMeter](https://www.youtube.com/watch?v=cv7KqxaLZd8)
 
 [How To Use JMeter In Jenkins (26 minutes video on youtube)](https://www.youtube.com/watch?v=E02iab7vZyg&t=18s)
