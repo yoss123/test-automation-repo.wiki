@@ -8,6 +8,8 @@
 
 [Load Testing Using JMeter | Performance Testing With JMeter | JMeter Tutorial | Edureka (21 minutes)](https://www.youtube.com/watch?v=tTgyrSWlj5s)
 
+[JMeter Correlation | Regular Expression Extractor Using JMeter | JMeter Training | Edureka (20 minutes)](https://www.youtube.com/watch?v=mhXXPEcx3oU)
+
 [Reporting in JMeter with dashboards and graphs - Short useful demo](https://www.youtube.com/watch?v=M92oYbiVhFw)
 
 ### **NEXT LESSONS:**
