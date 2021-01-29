@@ -1,18 +1,24 @@
+### Important
+
 [<b>How to install</b> & build your 1st example (25 min)](https://www.youtube.com/watch?v=mXGcBvWYl-U&t=778s)
 
 [How To Use <b>Assertions</b> with JMeter (18 min)](https://www.youtube.com/watch?v=mXhC9CtQBC8)
 
 [JMeter <b>Script Recording</b> Tutorial](https://www.youtube.com/watch?v=m4bxF756ZGw) ([And here how to create the certificate to enable this feature](https://jmeter.apache.org/usermanual/jmeter_proxy_step_by_step.html))
 
-[<b>Stress Testing</b> Using JMeter | Website Stress Testing | Software Testing Training | Edureka (18 min)](https://www.youtube.com/watch?v=O61k_Wz0gW0)
-
-[<b>Load Testing</b> Using JMeter | Performance Testing With JMeter | JMeter Tutorial | Edureka (21 min)](https://www.youtube.com/watch?v=tTgyrSWlj5s)
+[JMeter Beginner Tutorial 7 - <b>Config Elements</b> | Step by Step (23 min)](https://www.youtube.com/watch?v=l06nf9C8CPE)
 
 [<b>How To Use JMeter In Jenkins?</b> Jenkins Report Generation | Performance Testing Tutorial | Edureka (26 min)](https://www.youtube.com/watch?v=E02iab7vZyg&t=18s)
 
 [JMeter <b>Correlation</b> | Regular Expression Extractor Using JMeter | JMeter Training | Edureka (20 min)](https://www.youtube.com/watch?v=mhXXPEcx3oU)
 
 [Reporting in JMeter with <b>dashboards and graphs</b> - Short useful demo](https://www.youtube.com/watch?v=M92oYbiVhFw)
+
+### Not very useful
+
+[<b>Stress Testing</b> Using JMeter | Website Stress Testing | Software Testing Training | Edureka (18 min)](https://www.youtube.com/watch?v=O61k_Wz0gW0)
+
+[<b>Load Testing</b> Using JMeter | Performance Testing With JMeter | JMeter Tutorial | Edureka (21 min)](https://www.youtube.com/watch?v=tTgyrSWlj5s)
 
 ### **NEXT LESSONS:**
 
@@ -21,5 +27,3 @@
 [Learn JMeter in 60 minutes - By BlazeMeter](https://www.youtube.com/watch?v=cv7KqxaLZd8)
 
 [Handle <b>dynamic value -Correlation</b> | Regular Expression Extractor -PostProcessor](https://www.youtube.com/watch?v=gOGXMa08K3s)
-
-[JMeter Beginner Tutorial 7 - <b>Config Elements</b> | Step by Step (23 min)](https://www.youtube.com/watch?v=l06nf9C8CPE)
