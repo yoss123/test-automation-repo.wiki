@@ -1,6 +1,6 @@
 ### Next tasks
 
-**1.** Add to the performance test in Jenkins "System name" as a parameter
+**1.** Add to the performance test in Jenkins "System name" as a parameter<br>
 **2.** Add a test which run a query with more than 200K tasks as a results ; Parameters: System name, number of concurrent users, number of iterations
 
 ### Next videos to watch
