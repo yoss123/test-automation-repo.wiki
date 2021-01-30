@@ -1,3 +1,15 @@
+### Next tasks
+
+**1.** Add to the performance test in Jenkins "System name" as a parameter
+
+### Next videos to watch
+
+[JMeter <b>API Testing</b> | Rest API Testing using JMeter | API Testing Tutorial | Edureka (15 min)](https://www.youtube.com/watch?v=RrQx_tmUosY)
+
+[Learn JMeter in 60 minutes - By BlazeMeter](https://www.youtube.com/watch?v=cv7KqxaLZd8)
+
+[Handle <b>dynamic value -Correlation</b> | Regular Expression Extractor -PostProcessor](https://www.youtube.com/watch?v=gOGXMa08K3s)
+
 ### Important
 
 [<b>How to install</b> & build your 1st example (25 min)](https://www.youtube.com/watch?v=mXGcBvWYl-U&t=778s)
@@ -19,11 +31,3 @@
 [<b>Stress Testing</b> Using JMeter | Website Stress Testing | Software Testing Training | Edureka (18 min)](https://www.youtube.com/watch?v=O61k_Wz0gW0)
 
 [<b>Load Testing</b> Using JMeter | Performance Testing With JMeter | JMeter Tutorial | Edureka (21 min)](https://www.youtube.com/watch?v=tTgyrSWlj5s)
-
-### **NEXT LESSONS:**
-
-[JMeter <b>API Testing</b> | Rest API Testing using JMeter | API Testing Tutorial | Edureka (15 min)](https://www.youtube.com/watch?v=RrQx_tmUosY)
-
-[Learn JMeter in 60 minutes - By BlazeMeter](https://www.youtube.com/watch?v=cv7KqxaLZd8)
-
-[Handle <b>dynamic value -Correlation</b> | Regular Expression Extractor -PostProcessor](https://www.youtube.com/watch?v=gOGXMa08K3s)
