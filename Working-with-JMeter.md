@@ -10,7 +10,7 @@
 
 [Handle <b>dynamic value -Correlation</b> | Regular Expression Extractor -PostProcessor](https://www.youtube.com/watch?v=gOGXMa08K3s)
 
-### Important
+### Very helpful videos
 
 [<b>How to install</b> & build your 1st example (25 min)](https://www.youtube.com/watch?v=mXGcBvWYl-U&t=778s)
 
@@ -26,7 +26,7 @@
 
 [Reporting in JMeter with <b>dashboards and graphs</b> - Short useful demo](https://www.youtube.com/watch?v=M92oYbiVhFw)
 
-### Not very useful
+### Not very helpful videos
 
 [<b>Stress Testing</b> Using JMeter | Website Stress Testing | Software Testing Training | Edureka (18 min)](https://www.youtube.com/watch?v=O61k_Wz0gW0)
 
