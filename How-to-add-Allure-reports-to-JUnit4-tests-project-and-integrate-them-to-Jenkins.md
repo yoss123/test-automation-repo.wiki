@@ -1,6 +1,7 @@
 [https://www.youtube.com/watch?v=TZxR1jeEJ9g](https://www.youtube.com/watch?v=TZxR1jeEJ9g)
 
 Get into the next link if you want to know how to do that with JUnit5
+[https://docs.qameta.io/allure/#_junit_5](https://docs.qameta.io/allure/#_junit_5)
 
 1. Add the next definitions to the project (maven) pom.xml:
 
