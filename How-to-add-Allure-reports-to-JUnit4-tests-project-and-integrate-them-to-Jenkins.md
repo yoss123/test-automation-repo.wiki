@@ -1,5 +1,7 @@
 [https://www.youtube.com/watch?v=TZxR1jeEJ9g](https://www.youtube.com/watch?v=TZxR1jeEJ9g)
 
+Get into the next link if you want to know how to do that with JUnit 
+
 1. Add the next definitions to the project (maven) pom.xml:
 
 <properties>
@@ -56,4 +58,4 @@
 
 2.1. Open the project you want to add Allure reports to and click on “Configure” on the left menu
 
-2.2. Scroll down to “Post-build Actions” section, click on “Add post build action” button and choose “Allure report”. Set the path for the results as “target/allure-results” (this plugin will use the files in this path to generate the report).
+2.2. Scroll down to “Post-build Actions” section, click on “Add post build action” button and choose “Allure report”. Set the path for the results as “target/allure-results” as defined in the pom.xml above (this plugin will use the files in this path to generate the report).
