@@ -63,6 +63,5 @@ Get into the next link if you want to know how to do that with JUnit5
 
 3. To generate the report when running the tests on local machine using IDE:<br>
 3.1. Install Allure on your machine as described in the 4 first minutes on [this video](https://www.youtube.com/watch?v=kP-PnWBJPqA). (After installing allure validate the installation by running "allure --version" command line in a new command prompt window)<br>
-3.2. Execute the next command line from the allure-results folder with the data files:<br>
-allure generate allure-results --clean -o allure-report<br>
-Open the index.html file in the allure-report folder to see the report
+3.2. Execute the next command line from the allure-results folder with the data files to generate & open the report (index.html)<br>
+allure generate allure-results --clean -o allure-report && allure open<br>
