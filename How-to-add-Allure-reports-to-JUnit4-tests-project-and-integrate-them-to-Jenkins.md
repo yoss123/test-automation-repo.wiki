@@ -61,6 +61,9 @@ Get into the next link if you want to know how to do that with JUnit5
 
 2.2. Scroll down to “Post-build Actions” section, click on “Add post build action” button and choose “Allure report”. Set the path for the results as “target/allure-results” as defined in the pom.xml above (this plugin will use the files in this path to generate the report).
 
+To config the plugin in Jenkins - follow the instructions in the next link:<br>
+[https://docs.qameta.io/allure-report/reporting/jenkins](https://docs.qameta.io/allure-report/reporting/jenkins)
+
 3. To generate the report when running the tests on local machine using IDE:<br>
 3.1. Install Allure on your machine as described in the 4 first minutes on [this video](https://www.youtube.com/watch?v=kP-PnWBJPqA). (After installing allure validate the installation by running "allure --version" command line in a new command prompt window)<br>
 3.2. Execute the next command line from the allure-results folder with the data files in the command prompt to generate & open the report (index.html):<br>
