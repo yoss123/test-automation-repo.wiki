@@ -24,3 +24,6 @@ To view the logs filtered by specific text: (the filter command is a Linux comma
 kubectl logs -f [pod_name] -n [namespace] | grep "[text_to_filter]"<br>
 For example:<br>
 kubectl logs -f manager-api-799cfc5c57-66r7d -n pcn-qa | grep "GET /version"
+
+**Some useful Linux commands**
+PWD - current working directory (folder) you’re in<br>
