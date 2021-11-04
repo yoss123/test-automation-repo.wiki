@@ -12,7 +12,7 @@ kubectl get pods -n pcn-qa
 To view the logs of a pod (there's a log rotation so you'll see the logs starting about 10 or 20 minutes ago or whatever defined by the admin):<br>
 kubectl logs -f [pod_name] -n [namespace]<br>
 For example:<br>
-kubectl logs -f manager-api-799cfc5c57-66r7d -n pcn-qa <br>
+kubectl logs -f manager-api-799cfc5c57-66r7d -n pcn-qa <br><br>
 To quite showing the log tail press on CTRL+C 
 
 To print the logs into a windows file:<br>
