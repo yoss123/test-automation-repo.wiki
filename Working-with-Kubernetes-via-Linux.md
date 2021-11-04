@@ -26,5 +26,9 @@ For example:<br>
 kubectl logs -f manager-api-799cfc5c57-66r7d -n pcn-qa | grep "GET /version"
 
 **Some useful Linux commands**<br>
-PWD - current working directory (folder) you’re in<br>
+**PWD** - current working directory (folder) you’re in<br>
+**CD** - To navigate through the Linux files and directories<br>
 CD /mnt/[windows_path] - moving from Linux home directory to Windows directory. For example, CD /mnt/c/AnyClip - moving to c/AnyClip directory in Windows<br>
+**ls** - used to view the contents of a directory.<br>
+ls -al - will list the files and directories with detailed information like the permissions, size, owner, etc.<br>
+
