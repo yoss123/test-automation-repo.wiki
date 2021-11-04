@@ -3,5 +3,41 @@ Before installing kubectl you need to install Linux on your machine.<br<
 
 Install kubectl (Kubernetes command-line tool) from the next link:<br>
 [https://kubernetes.io/docs/tasks/tools/#kubectl](https://kubernetes.io/docs/tasks/tools/#kubectl)<br>
-
 In order for kubectl to find and access a Kubernetes cluster, it needs a kubeconfig file. Open ticket to DevOps team to send you this file to install it on your machine.<br>
+
+**Some commands to work with Kubernetes pods:**<br>
+To get the list of pods (in our application, pod contains a micro-service): 
+
+kubectl get pods -n pcn-qa 
+
+ 
+
+To view the logs of a pod (there's a log rotation so you'll see the logs starting about 10 or 20 minutes ago or whatever defined by the admin): 
+
+kubectl logs -f [pod_name] -n [namespace] 
+
+For example: 
+
+kubectl logs -f manager-api-799cfc5c57-66r7d -n pcn-qa 
+
+To quite showing the log tail press on CTRL+C 
+
+ 
+
+To print the logs into a windows file: 
+
+kubectl logs -f [pod_name] -n [namespace] > /mnt/[path to file] 
+
+For example: 
+
+kubectl logs -f manager-api-int-864f764f67-slsnx -n pcn-qa > /mnt/c/AnyClip/temp/logOfPublisher.txt 
+
+ 
+
+To view the logs filtered by specific text: (the filter command is a Linux command and not kubectl command) 
+
+kubectl logs -f [pod_name] -n [namespace] | grep "[text_to_filter]" 
+
+For example: 
+
+kubectl logs -f manager-api-799cfc5c57-66r7d -n pcn-qa | grep "GET /version" 
