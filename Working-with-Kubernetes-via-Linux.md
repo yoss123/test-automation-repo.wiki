@@ -6,21 +6,21 @@ Install kubectl (Kubernetes command-line tool) from the next link:<br>
 In order for kubectl to find and access a Kubernetes cluster, it needs a kubeconfig file. Open ticket to DevOps team to send you this file to install it on your machine.<br>
 
 **Some commands to work with Kubernetes pods:**<br>
-To get the list of pods (in our application, pod contains a micro-service):
+To get the list of pods (in our application, pod contains a micro-service):<br>
 kubectl get pods -n pcn-qa
 
-To view the logs of a pod (there's a log rotation so you'll see the logs starting about 10 or 20 minutes ago or whatever defined by the admin):
-kubectl logs -f [pod_name] -n [namespace]
-For example:
-kubectl logs -f manager-api-799cfc5c57-66r7d -n pcn-qa
+To view the logs of a pod (there's a log rotation so you'll see the logs starting about 10 or 20 minutes ago or whatever defined by the admin):<br>
+kubectl logs -f [pod_name] -n [namespace]<br>
+For example:<br>
+kubectl logs -f manager-api-799cfc5c57-66r7d -n pcn-qa<br>
 To quite showing the log tail press on CTRL+C 
 
-To print the logs into a windows file:
-kubectl logs -f [pod_name] -n [namespace] > /mnt/[path to file]
-For example:
+To print the logs into a windows file:<br>
+kubectl logs -f [pod_name] -n [namespace] > /mnt/[path to file]<br>
+For example:<br>
 kubectl logs -f manager-api-int-864f764f67-slsnx -n pcn-qa > /mnt/c/AnyClip/temp/logOfPublisher.txt 
 
-To view the logs filtered by specific text: (the filter command is a Linux command and not kubectl command)
-kubectl logs -f [pod_name] -n [namespace] | grep "[text_to_filter]"
-For example:
-kubectl logs -f manager-api-799cfc5c57-66r7d -n pcn-qa | grep "GET /version" 
+To view the logs filtered by specific text: (the filter command is a Linux command and not kubectl command)<br>
+kubectl logs -f [pod_name] -n [namespace] | grep "[text_to_filter]"<br>
+For example:<br>
+kubectl logs -f manager-api-799cfc5c57-66r7d -n pcn-qa | grep "GET /version"
