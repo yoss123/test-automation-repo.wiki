@@ -2,7 +2,8 @@
 Google "Python download", click on the button under the text "Download the latest version for Windows" and follow the custom installation steps from 3:40 in the video
 
 **2. PyCharm download & Install** ([Selenium Python Tutorial #4 - How to Install Pycharm on Windows](https://www.youtube.com/watch?v=RzZdf0LSqE4&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=4))<br>
-Google "PyCharm", click the 1st result from Jetbrains, click on "Download" -> Windows -> Community, execute the downloaded exe file and continue the steps in the video from 4:00.
+Google "PyCharm", click the 1st result from Jetbrains, click on "Download" -> Windows -> Community, execute the downloaded exe file and continue the steps in the video from 4:00.<br>
+Make sure you're using the latest version of Python you installed in the previous step (File->Settings->Project->Python Interpreter). If not, change it by locating the Python.exe in the installed Python directory).<br>
 
 **3. Installing Selenium in Python** ([Selenium Python Tutorial #5 - How to Install Selenium in Python](https://www.youtube.com/watch?v=mvJ1dNHH3vM&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=5))<br>
 To see if selenium is installed on your machine, open Command Prompt and execute the command "pip list".<br>
