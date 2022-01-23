@@ -15,3 +15,6 @@ Nothing to do here ! Just make sure Selenium is installed in your PyCharm: Click
 
 **5. Installing KITE (AI Code AutoComplete) plugin in PyCharm** ([Selenium Python Tutorial #7 - How to Install Kite in Pycharm](https://www.youtube.com/watch?v=5vftg-eqK8M&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=7))<br>
 No need to view the video. Just click on File->Settings->Plugins->Marketplace-> search for KITE and click on INSTALL.<br>
+
+**6. Running Selenium test with Chrome** ([Selenium Python Tutorial #8 - How to Run Selenium Test in Chrome](https://www.youtube.com/watch?v=z-biUumQxlw&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=8))<br>
+[Download webdriver from Selenium website link](https://www.selenium.dev/documentation/webdriver/getting_started/install_drivers/)
