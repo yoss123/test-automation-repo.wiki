@@ -12,3 +12,6 @@ Basically, pip is the aquivalent of the POM.xml in Maven projects in Java (it do
 
 **4. Installing Selenium in PyCharm** ([Selenium Python Tutorial #6 - How to Install Selenium in Pycharm](https://www.youtube.com/watch?v=7KgpfT6vgUs&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=6))<br>
 Nothing to do here ! Just make sure Selenium is installed in your PyCharm: Click on the project -> File->Settings->Project->Python Interpreter, and see that selenium is in the packages list. If not then follow the steps starting 3:40 in the video.<br>
+
+**5. Installing KITE plugin in PyCharm** ([Selenium Python Tutorial #7 - How to Install Kite in Pycharm](https://www.youtube.com/watch?v=5vftg-eqK8M&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=7))<br>
+No need to view the video. Just click on File->Settings->Plugins->Marketplace-> search for KITE and click on INSTALL.<br>
