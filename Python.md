@@ -4,4 +4,7 @@ Google "Python download", click on the button under the text "Download the lates
 **2. PyCharm download & Install** ([Selenium Python Tutorial #4 - How to Install Pycharm on Windows](https://www.youtube.com/watch?v=RzZdf0LSqE4&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=4))<br>
 Google "PyCharm", click the 1st result from Jetbrains, click on "Download" -> Windows -> Community, execute the downloaded exe file and continue the steps in the video from 4:00.
 
-**3. Running a simple test with Selenium & TestNG**
+**3. Installing Selenium in Python** ([Selenium Python Tutorial #5 - How to Install Selenium in Python](https://www.youtube.com/watch?v=mvJ1dNHH3vM&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=5))<br>
+To see if selenium is installed on your machine, open Command Prompt and execute the command "pip list".<br>
+To install Selenium on your machine run the command "pip install selenium" in Command Prompt.<br>
+Basically, pip is the aquivalent of the POM.xml in Maven projects in Java (it downloads the all the relevant packages for selenium).<br>
