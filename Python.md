@@ -11,4 +11,4 @@ To install Selenium on your machine run the command "pip install selenium" in Co
 Basically, pip is the aquivalent of the POM.xml in Maven projects in Java (it downloads the all the relevant packages for selenium).<br>
 
 **4. Installing Selenium in PyCharm** ([Selenium Python Tutorial #6 - How to Install Selenium in Pycharm](https://www.youtube.com/watch?v=7KgpfT6vgUs&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=6))<br>
-Make sure Selenium is installed in your PyCharm: Click on the project -> File->Settings->Project->Python Interpreter, and see that selenium is in the packages list. If not then follow the steps starting 3:40 in the video.<br>
+Nothing to do here ! Just make sure Selenium is installed in your PyCharm: Click on the project -> File->Settings->Project->Python Interpreter, and see that selenium is in the packages list. If not then follow the steps starting 3:40 in the video.<br>
