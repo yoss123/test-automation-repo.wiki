@@ -9,3 +9,6 @@ Make sure you're using the latest version of Python you installed in the previou
 To see if selenium is installed on your machine, open Command Prompt and execute the command "pip list".<br>
 To install Selenium on your machine run the command "pip install selenium" in Command Prompt.<br>
 Basically, pip is the aquivalent of the POM.xml in Maven projects in Java (it downloads the all the relevant packages for selenium).<br>
+
+**4. Installing Selenium in PyCharm** ([Selenium Python Tutorial #6 - How to Install Selenium in Pycharm](https://www.youtube.com/watch?v=7KgpfT6vgUs&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=6)<br>
+Make sure Selenium is installed in your PyCharm
