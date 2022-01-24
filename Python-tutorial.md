@@ -1,3 +1,5 @@
+[**Full excellent tutorial**](https://www.youtube.com/watch?v=fH4AWp9hzZM&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=1)
+
 **1. Python download** ([Selenium Python Tutorial #2 - How to Install Python on Windows OS](https://www.youtube.com/watch?v=Ryeg5W7OFEk&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=2))<br>
 Google "Python download", click on the button under the text "Download the latest version for Windows" and follow the custom installation steps from 3:40 in the video
 
