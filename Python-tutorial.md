@@ -21,4 +21,4 @@ No need to view the video. Just click on File->Settings->Plugins->Marketplace-> 
 **6. Running Selenium test with Chrome** ([Selenium Python Tutorial #8 - How to Run Selenium Test in Chrome](https://www.youtube.com/watch?v=z-biUumQxlw&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=8))<br>
 [Download webdriver from Selenium website link](https://www.selenium.dev/documentation/webdriver/getting_started/install_drivers/), extract and save it locally.<br>
 
-**7. Using WebDriver manager in Python** - [Selenium Python Tutorial #11 - How to use Webdriver Manager for Python](https://www.youtube.com/watch?v=Z3M2GBu8t_k&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=12)
+**7. Using WebDriver manager in Python** ([Selenium Python Tutorial #11 - How to use Webdriver Manager for Python](https://www.youtube.com/watch?v=Z3M2GBu8t_k&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=12))
