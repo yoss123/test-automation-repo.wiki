@@ -29,8 +29,9 @@ Next lesson - [Python for Testers #5 - Arithmetic Operators in Python](https://w
 ***
 
 ### Python vs Java<br>
-Variable type: No need to declare variable type in Python<br>
-File naming conventions: file_name_in_python.py - FileNameInJava.java<br>
+**Comments:** # for a line in Python vs // in Java
+**Variable type:** No need to declare variable type in Python<br>
+**File naming conventions:** file_name_in_python.py - FileNameInJava.java<br>
 
 
 
