@@ -124,6 +124,11 @@ For full list of Set methods see the [documentation on Set](https://docs.python.
 **set_sample.symmetric_difference(other)** - Return a new set with elements in either the set or other but not both<br>
 **set_sample.update(others)** - Update the set, adding elements from all others<br>
 **set_sample.intersection_update(others)** - Update the set, removing elements found in others<br>
+**add(elem)** - Add element elem to the set.<br>
+**remove(elem)** - Remove element elem from the set. Raises KeyError if elem is not contained in the set.<br>
+**discard(elem)** - Remove element elem from the set if it is present.<br>
+**pop()** - Remove and return an arbitrary element from the set. Raises KeyError if the set is empty.<br>
+**clear()** - Remove all elements from the set.<br>
 
 Next lesson - [Python for Testers #10 - String Slicing in Python](https://www.youtube.com/watch?v=zb41MOoEkUA&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=21)
 
