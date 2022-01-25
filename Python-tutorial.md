@@ -67,6 +67,15 @@ str[startindex:endindex:step]<br>
 Example 1: If str="this is an example" then print(str[1:6:2]) will print: hsi<br>
 Example 2: If str="this is an example" then print(str[::-1]) will print the string in reverse: elpmaxe na si siht<br>
 
+***
+
+### String formating<br>
+x="Yossi"<br>
+y="Avi"<br>
+Example 1: print("My name is "+x+" and his name is "+y)<br>
+Example 2: print("My name is {0} and his name is {1}".format(x,y))<br>
+Both examples above will print the same text<br>
+
 Next lesson - [Python for Testers #10 - String Slicing in Python](https://www.youtube.com/watch?v=zb41MOoEkUA&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=21)
 
 
