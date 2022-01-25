@@ -60,6 +60,13 @@ If special characters sent as parameters then remove them from the string. For e
 Optional arguments start and end are interpreted as in slice notation. Return -1 if sub is not found.<br>
 **str.index(sub[, start[, end]])** - Like find(), but raise ValueError when the substring is not found.<br>
 
+***
+
+### String slicing<br>
+str[startindex:endindex:step]<br>
+Example 1: If str="this is an example" then print(str[1:6:2]) will print: hsi<br>
+Example 2: If str="this is an example" then print(str[::-1]) will print the string in reverse: elpmaxe na si siht<br>
+
 Next lesson - [Python for Testers #10 - String Slicing in Python](https://www.youtube.com/watch?v=zb41MOoEkUA&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=21)
 
 
