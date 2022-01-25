@@ -130,7 +130,7 @@ For full list of Set methods see the [documentation on Set](https://docs.python.
 **pop()** - Remove and return an arbitrary element from the set. Raises KeyError if the set is empty.<br>
 **clear()** - Remove all elements from the set.<br>
 
-Next lesson - [Python for Testers #10 - String Slicing in Python](https://www.youtube.com/watch?v=zb41MOoEkUA&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=21)
+Next lesson - [Python for Testers #16 - Tuples in Python | Python Tuple Tutorial](https://www.youtube.com/watch?v=LJuPD8HpCmU&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=27)
 
 
 
