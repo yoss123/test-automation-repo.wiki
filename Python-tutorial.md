@@ -30,8 +30,8 @@ Simply download WedDriver manager package from PyPI using pip command and start 
 **Comments:** # for a line in Python vs // in Java. Also, triple quotes (""" aaa """) can be used for multiline comments vs "/** **/" in Java<br>
 **Variable type:** No need to declare variable type in Python<br>
 **File naming conventions:** file_name_in_python.py - FileNameInJava.java<br>
-**String assignment:** In Python you can use double quote or single quote ('), for example: x="aaa" or y='bbb'
-**How to identify the type/class-name of a variable:** print(type(x)) while x is a variable of any type/class
+**String assignment:** In Python you can use double quote or single quote ('), for example: x="aaa" or y='bbb'<br>
+**How to know the type/class-name of a variable:** print(type(x)) while x is a variable of any type/class
 
 ***
 
