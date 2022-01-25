@@ -77,6 +77,15 @@ Example 1: print("My name is "+x+" and his name is "+y)<br>
 Example 2: print("My name is {0} and his name is {1}".format(x,y))<br>
 Both examples above will print the same text<br>
 
+***
+
+### Lists<br>
+In Python, we can define a list of items from different types, for example:<br>
+my_list = [1,"12",40.5,1,"str"]<br>
+print(my_list[2]) => 40.5<br>
+print(type(my_list) => <class 'list'><br>
+print(my_list[1:3]) => ['12', 40.5]<br>
+
 Next lesson - [Python for Testers #10 - String Slicing in Python](https://www.youtube.com/watch?v=zb41MOoEkUA&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=21)
 
 
