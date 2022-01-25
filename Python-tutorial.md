@@ -89,7 +89,7 @@ print(my_list[1:4:2]) => ['12', 1]<br>
 
 ***
 
-### Lists methods<br>
+### List methods<br>
 **list.append** - Add an item to the end of the list.<br>
 **list.insert** - Insert an item at a given position.<br>
 **list.remove**- Remove the first item from the list whose value is equal to x.<br>
@@ -111,6 +111,12 @@ We can also declare a Set in the next way:<br>
 set_sample_2 = set((45,"46",47,"48"))<br>
 Set will delete duplicated values of the set if declared, for example:<br>
 set_sample_3 = {10,10,20,30,20,30} ; print(set_sample_3) => {20,10,30} ; print(len(set_sample_3)) => 3 ; print(20 in set_sample_3) => true
+
+***
+
+### Set methods<br>
+For full list of Set methods see the [documentation on Set](https://docs.python.org/3/library/stdtypes.html#set-types-set-frozenset)<br>
+
 
 Next lesson - [Python for Testers #10 - String Slicing in Python](https://www.youtube.com/watch?v=zb41MOoEkUA&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=21)
 
