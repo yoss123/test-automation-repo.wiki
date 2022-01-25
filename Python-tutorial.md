@@ -36,7 +36,7 @@ Next lesson - [Python for Testers #5 - Arithmetic Operators in Python](https://w
 ***
 
 ### Useful functions<br>
-bool(x) : x=0 function return false ; x=10 function return true ; x="" function return false ; x="aaa" function return true
+**bool(x)** : x=0 function return false ; x=10 function return true ; x="" function return false ; x="aaa" function return true
 
 
 
