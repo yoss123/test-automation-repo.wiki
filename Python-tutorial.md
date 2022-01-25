@@ -48,6 +48,8 @@ To see the full list of the String functions google "python documentation" => Li
 **"example".upper()** - converts a string to uppercase<br>
 **count(sub[, start[, end]])** - how many instances of a substring is within a string between 'start' & 'end' positions (optional).<br>
 For example, if x="abcdefgabcdefgabcdefg" then x.count("a", 5,15) will return 2<br>
+isupper() - return true if all the characters in the string are upper case
+islower() - return true if all the characters in the string are lower case
 
 
 
