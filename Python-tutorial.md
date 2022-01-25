@@ -136,7 +136,7 @@ For full list of Set methods see the [documentation on Set](https://docs.python.
 Tuple are indexed, allow duplicate values and cannot be modified (immutable) - kind of immutable List. For example:<br>
 demo_tuple=(1,"2",True,3.5,44,"55",6,False)<br>
 
-Next lesson - [Python for Testers #16 - Tuples in Python | Python Tuple Tutorial](https://www.youtube.com/watch?v=LJuPD8HpCmU&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=27)
+Next lesson - [Python for Testers #18 - Dictionaries in Python | Python Dictionaries](https://www.youtube.com/watch?v=ApZ6LX5g9Ys&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=29)
 
 
 
