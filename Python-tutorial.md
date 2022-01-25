@@ -57,6 +57,9 @@ If special characters sent as parameters then remove them from the string. For e
 **str.lstrip([chars])** - removes any leading characters<br>
 **str.rstrip([chars])** - removes any trailingcharacters<br>
 **replace(old, new[, count])** - Return a copy of the string with all occurrences of substring old replaced by new<br>
+**str.find(sub[, start[, end]])** - Return the lowest index in the string where substring sub is found within the slice s[start:end].<br>
+Optional arguments start and end are interpreted as in slice notation. Return -1 if sub is not found.<br>
+**str.index(sub[, start[, end]])** - Like find(), but raise ValueError when the substring is not found.<br>
 
 
 
