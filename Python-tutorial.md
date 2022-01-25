@@ -43,7 +43,7 @@ Next lesson - [Python for Testers #5 - Arithmetic Operators in Python](https://w
 
 ### String functions<br>
 To see the full list of the String functions google "python documentation" => Library reference => Common string operations
-len(s) - Return the length of the string<br>
+len(s) - Return the length of the string<br><br>
 str(s) - Converts s variable to a string<br>
 "example".upper() - converts a string to uppercase<br>
 count(sub[, start[, end]]) - how many instances of a substring is within a string between 'start' & 'end' positions (optional).<br>
