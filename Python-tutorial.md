@@ -118,12 +118,12 @@ set_sample_3 = {10,10,20,30,20,30} ; print(set_sample_3) => {20,10,30} ; print(l
 For full list of Set methods see the [documentation on Set](https://docs.python.org/3/library/stdtypes.html#set-types-set-frozenset)<br>
 **set_sample.issubset(other)** - Test whether every element in the set_sample is in other<br>
 **set_sample.issuperset(other)** - Test whether every element in other is in the set.<br>
-**set_sample.union(*others)** - Return a new set with elements from the set and all others<br>
-**set_sample.intersection(*others)** - Return a new set with elements common to the set and all others<br>
-**set_sample.difference(*others)** - Return a new set with elements in the set that are not in the others<br>
+**set_sample.union(others)** - Return a new set with elements from the set and all others<br>
+**set_sample.intersection(others)** - Return a new set with elements common to the set and all others<br>
+**set_sample.difference(others)** - Return a new set with elements in the set that are not in the others<br>
 **set_sample.symmetric_difference(other)** - Return a new set with elements in either the set or other but not both<br>
-**set_sample.update(*others)** - Update the set, adding elements from all others<br>
-**set_sample.intersection_update(*others)** - Update the set, removing elements found in others<br>
+**set_sample.update(others)** - Update the set, adding elements from all others<br>
+**set_sample.intersection_update(others)** - Update the set, removing elements found in others<br>
 
 Next lesson - [Python for Testers #10 - String Slicing in Python](https://www.youtube.com/watch?v=zb41MOoEkUA&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=21)
 
