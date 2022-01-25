@@ -87,6 +87,21 @@ print(type(my_list) => <class 'list'><br>
 print(my_list[1:3]) => ['12', 40.5]<br>
 print(my_list[1:4:2]) => ['12', 1]<br>
 
+***
+
+### Lists methods<br>
+**list.append** - Add an item to the end of the list.<br>
+**list.insert** - Insert an item at a given position.<br>
+**list.remove**- Remove the first item from the list whose value is equal to x.<br>
+**list.pop** - Remove the item at the given position in the list, and return it.<br>
+**list.index** - Return zero-based index in the list of the first item whose value is equal to x.<br>
+**list.count** - Return the number of times x appears in the list.<br>
+**list.sort** - Sort the items of the list in place.<br>
+**list.reverse** - Reverse the elements of the list in place.<br>
+**list.copy** - Return a shallow copy of the list.<br>
+**list.clear** - Remove all items from the list.<br>
+
+
 Next lesson - [Python for Testers #10 - String Slicing in Python](https://www.youtube.com/watch?v=zb41MOoEkUA&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=21)
 
 
