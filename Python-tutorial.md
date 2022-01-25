@@ -51,6 +51,7 @@ For example, if x="abcdefgabcdefgabcdefg" then x.count("a", 5,15) will return 2<
 **str.isupper()** - return true if all the characters in the string are upper case<br>
 **str.islower()** - return true if all the characters in the string are lower case<br>
 **str.split(sep=None, maxsplit=- 1)** - Return a list of the words in the string, using sep as the delimiter string<br>
+**str.rsplit(sep=None, maxsplit=- 1)** - behaves like split() but from the right
 
 
 
