@@ -40,7 +40,8 @@ Simply download WedDriver manager package from PyPI using pip command and start 
 ***
 
 ### String functions<br>
-To see the full list of the String functions google "python documentation" => Library reference => Common string operations<br><br>
+To see the full list of the String functions google "python documentation" => Library reference => Common string operations.<br>
+You can also view the full list of string functions [here](https://docs.python.org/3/library/stdtypes.html#text-sequence-type-str)<br><br>
 **len(s)** - Return the length of the string<br>
 **str(s)** - Converts s variable to a string<br>
 **str.upper()** - converts a string to uppercase<br>
