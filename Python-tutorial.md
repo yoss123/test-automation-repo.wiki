@@ -39,5 +39,15 @@ Next lesson - [Python for Testers #5 - Arithmetic Operators in Python](https://w
 ### Useful functions<br>
 **bool(x)** : x=0 function return false ; x=10 function return true ; x="" function return false ; x="aaa" function return true
 
+***
+
+### String functions<br>
+To see the full list of the String functions google "python documentation" => Library reference => Common string operations
+len(s) - Return the length of the string<br>
+str(s) - Converts s variable to a string<br>
+"example".upper() - converts a string to uppercase<br>
+count(sub[, start[, end]]) - how many instances of a substring is within a string between 'start' & 'end' positions (optional).<br>
+For example, if x="abcdefgabcdefgabcdefg" then x.count("a", 5,15) will return 2<br>
+
 
 
