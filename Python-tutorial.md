@@ -29,7 +29,7 @@ Next lesson - [Python for Testers #5 - Arithmetic Operators in Python](https://w
 ***
 
 ### Python vs Java<br>
-**Comments:** # for a line in Python vs // in Java<br>
+**Comments:** # for a line in Python vs // in Java. Also, triple quotes can be used for multiline comments vs "/** **/ in Java<br>
 **Variable type:** No need to declare variable type in Python<br>
 **File naming conventions:** file_name_in_python.py - FileNameInJava.java<br>
 **String assignment:** In Python you can use double quote or single quote ('), for example: x="aaa" or y='bbb'
