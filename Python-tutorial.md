@@ -33,6 +33,10 @@ Next lesson - [Python for Testers #5 - Arithmetic Operators in Python](https://w
 **Variable type:** No need to declare variable type in Python<br>
 **File naming conventions:** file_name_in_python.py - FileNameInJava.java<br>
 
+***
+
+### Useful functions<br>
+bool(x) : x=0 function return false ; x=10 function return true ; x="" function return false ; x="aaa" function return true
 
 
 
