@@ -54,6 +54,9 @@ For example, if x="abcdefgabcdefgabcdefg" then x.count("a", 5,15) will return 2<
 **str.rsplit(sep=None, maxsplit=- 1)** - behaves like split() but from the right
 **str.strip()** - If no parameter used then trim the string from blank space at the beginning & the end of the string.<br>
 If special characters sent as parameters then remove them from the string. For example, str.strip('!$7;') then removes the characters !,$,7,; from the string.<br>
+**str.lstrip([chars])** - removes any leading characters<br>
+**str.rstrip([chars])** - removes any trailingcharacters<br>
+**replace(old, new[, count])** - Return a copy of the string with all occurrences of substring old replaced by new<br>
 
 
 
