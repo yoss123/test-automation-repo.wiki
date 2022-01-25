@@ -45,11 +45,12 @@ Next lesson - [Python for Testers #5 - Arithmetic Operators in Python](https://w
 To see the full list of the String functions google "python documentation" => Library reference => Common string operations<br><br>
 **len(s)** - Return the length of the string<br>
 **str(s)** - Converts s variable to a string<br>
-**"example".upper()** - converts a string to uppercase<br>
-**count(sub[, start[, end]])** - how many instances of a substring is within a string between 'start' & 'end' positions (optional).<br>
+**str.upper()** - converts a string to uppercase<br>
+**str.count(sub[, start[, end]])** - how many instances of a substring is within a string between 'start' & 'end' positions (optional).<br>
 For example, if x="abcdefgabcdefgabcdefg" then x.count("a", 5,15) will return 2<br>
-isupper() - return true if all the characters in the string are upper case
-islower() - return true if all the characters in the string are lower case
+**str.isupper()** - return true if all the characters in the string are upper case<br>
+**str.islower()** - return true if all the characters in the string are lower case<br>
+**str.split(sep=None, maxsplit=- 1)** - Return a list of the words in the string, using sep as the delimiter string<br>
 
 
 
