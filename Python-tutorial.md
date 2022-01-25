@@ -101,6 +101,12 @@ print(my_list[1:4:2]) => ['12', 1]<br>
 **list.copy** - Return a shallow copy of the list.<br>
 **list.clear** - Remove all items from the list.<br>
 
+***
+
+### Sets<br>
+Set differ from List in 2 things: 1. It doesn't holds duplicate values and 2. the elements in it are not ordered.<br>
+Also, in declaration we use {} instead of [], for example:<br>
+set_sample = {10,"20",40.5}
 
 Next lesson - [Python for Testers #10 - String Slicing in Python](https://www.youtube.com/watch?v=zb41MOoEkUA&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=21)
 
