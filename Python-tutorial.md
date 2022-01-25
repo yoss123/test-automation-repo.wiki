@@ -107,6 +107,10 @@ print(my_list[1:4:2]) => ['12', 1]<br>
 Set differ from List in 2 things: 1. It doesn't holds duplicate values and 2. the elements in it are not ordered.<br>
 Also, in declaration we use {} instead of [], for example:<br>
 set_sample = {10,"20",40.5}
+We can also declare a Set in the next way:<br>
+set_sample_2 = set((45,"46",47,"48"))<br>
+Set will delete duplicated values of the set if declared, for example:<br>
+set_sample_3 = {10,10,20,30,20,30} ; print(set_sample_3) => {20,10,30} ; print(len(set_sample_3)) => 3 ; print(20 in set_sample_3) => true
 
 Next lesson - [Python for Testers #10 - String Slicing in Python](https://www.youtube.com/watch?v=zb41MOoEkUA&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=21)
 
