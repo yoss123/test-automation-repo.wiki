@@ -24,8 +24,6 @@ No need to view the video. Just click on File->Settings->Plugins->Marketplace-> 
 **7. Using WebDriver manager in Python** ([Selenium Python Tutorial #11 - How to use Webdriver Manager for Python](https://www.youtube.com/watch?v=Z3M2GBu8t_k&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=12))<br>
 Simply download WedDriver manager package from PyPI using pip command and start using it in your code.<br>
 
-Next lesson - [Python for Testers #5 - Arithmetic Operators in Python](https://www.youtube.com/watch?v=D-oCa9GBBek&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=16)
-
 ***
 
 ### Python vs Java<br>
@@ -60,6 +58,9 @@ If special characters sent as parameters then remove them from the string. For e
 **str.find(sub[, start[, end]])** - Return the lowest index in the string where substring sub is found within the slice s[start:end].<br>
 Optional arguments start and end are interpreted as in slice notation. Return -1 if sub is not found.<br>
 **str.index(sub[, start[, end]])** - Like find(), but raise ValueError when the substring is not found.<br>
+
+Next lesson - [Python for Testers #10 - String Slicing in Python](https://www.youtube.com/watch?v=zb41MOoEkUA&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=21)
+
 
 
 
