@@ -24,4 +24,7 @@ No need to view the video. Just click on File->Settings->Plugins->Marketplace-> 
 **7. Using WebDriver manager in Python** ([Selenium Python Tutorial #11 - How to use Webdriver Manager for Python](https://www.youtube.com/watch?v=Z3M2GBu8t_k&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=12))<br>
 Simply download WedDriver manager package from PyPI using pip command and start using it in your code.<br>
 
+**Python vs Java**
+***
+
 Next lesson - [Python for Testers #5 - Arithmetic Operators in Python](https://www.youtube.com/watch?v=D-oCa9GBBek&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=16)
