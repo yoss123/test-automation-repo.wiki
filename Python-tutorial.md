@@ -180,8 +180,8 @@ else:<br>
 counter=0<br>
 city="Tel-Aviv"<br>
 while counter < len(city):<br>
-<p style="text-indent: 40px">print(city[counter])<br></p>
-<p style="text-indent: 40px">counter+=1<br></p>
+<p style="text-indent: 40px">print(city[counter])</p><br>
+<p style="text-indent: 40px">counter+=1</p><br>
 print("end of while loop")<br>
 
 **Will result:**<br>
