@@ -150,6 +150,7 @@ demo_dict2['jkf']='holly'<br>
 demo_dict1[1]=60<br>
 **Example** on hoe to remove value from a dictionary:<br>
 demo_dict2.pop("c")<br>
+To review the Dictionary methods in the Python documentation click [here](https://docs.python.org/3/library/stdtypes.html#mapping-types-dict) ; To review the common used Dictionary methods watch [this video](https://www.youtube.com/watch?v=I-X1Y7TItpM&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=30)<br>
 
 Next lesson - [Python for Testers #18 - Dictionaries in Python | Python Dictionaries](https://www.youtube.com/watch?v=ApZ6LX5g9Ys&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=29)
 
