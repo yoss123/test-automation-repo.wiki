@@ -170,7 +170,11 @@ else:<br>
 2nd false<br>
 
 ***
-
+<style>
+        p {
+            margin-left: 40px;
+        }
+    </style>
 ### While loop<br>
 **The next example:**<br>
 counter=0<br>
