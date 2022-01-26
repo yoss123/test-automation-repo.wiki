@@ -208,8 +208,8 @@ s = zip(list_of_countries,list_of_cities)<br>
 print(list(s))<br>
 
 **Will result:**<br>
-[('India', 'Pune'), ('USA', 'NY'), ('Australia', 'Melbourne'), ('Israel', 'TLV')]<br>
-To read more about build-in functions in Python [click here](https://docs.python.org/3/library/functions.html)
+[('India', 'Pune'), ('USA', 'NY'), ('Australia', 'Melbourne'), ('Israel', 'TLV')]<br><br>
+**To read more about build-in functions in Python [click here](https://docs.python.org/3/library/functions.html)**
 
 Next lesson - [Python for Testers #18 - Dictionaries in Python | Python Dictionaries](https://www.youtube.com/watch?v=ApZ6LX5g9Ys&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=29)
 
