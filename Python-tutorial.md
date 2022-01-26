@@ -169,6 +169,22 @@ else:<br>
 1st false<br>
 2nd false<br>
 
+***
+
+### While loop<br>
+**The next example:**<br>
+counter=0<br>
+city="Tel-Aviv"<br>
+while counter < len(city):<br>
+    print(city[counter])<br>
+    counter+=1<br>
+print("end of while loop")<br>
+
+**Will result:**<br>
+T<br>
+e<br>
+l<br>
+
 Next lesson - [Python for Testers #18 - Dictionaries in Python | Python Dictionaries](https://www.youtube.com/watch?v=ApZ6LX5g9Ys&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=29)
 
 
