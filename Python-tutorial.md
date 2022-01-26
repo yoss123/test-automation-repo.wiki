@@ -185,6 +185,19 @@ T<br>
 e<br>
 l<br>
 
+***
+
+### For loop<br>
+**The next example:**<br>
+cities = [["India", "Delhi"],["Australia", "Melbourne"],["Israel", "TLV"]]<br>
+for country, city in cities:<br>
+    print(country, city)<br>
+
+**Will result:**<br>
+India Delhi<br>
+Australia Melbourne<br>
+Israel TLV<br>
+
 Next lesson - [Python for Testers #18 - Dictionaries in Python | Python Dictionaries](https://www.youtube.com/watch?v=ApZ6LX5g9Ys&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=29)
 
 
