@@ -211,7 +211,7 @@ print(list(s))<br>
 [('India', 'Pune'), ('USA', 'NY'), ('Australia', 'Melbourne'), ('Israel', 'TLV')]<br><br>
 **To read more about build-in functions in Python [click here](https://docs.python.org/3/library/functions.html)**
 
-Next lesson - [Python for Testers #18 - Dictionaries in Python | Python Dictionaries](https://www.youtube.com/watch?v=ApZ6LX5g9Ys&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=29)
+Next lesson - [Python for Testers #25 - Range Function in Python | range() Explained](https://www.youtube.com/watch?v=7GPt1py80UY&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=36)
 
 
 
