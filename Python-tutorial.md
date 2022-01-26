@@ -176,8 +176,8 @@ else:<br>
 counter=0<br>
 city="Tel-Aviv"<br>
 while counter < len(city):<br>
-<p>    print(city[counter])<br>
-<p>    counter+=1<br>
+<p>    print(city[counter])<br></p>
+<p>    counter+=1<br></p>
 print("end of while loop")<br>
 
 **Will result:**<br>
