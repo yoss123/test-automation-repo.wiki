@@ -198,6 +198,18 @@ India Delhi<br>
 Australia Melbourne<br>
 Israel TLV<br>
 
+***
+
+### Zip function<br>
+The Zip build-in function in Python will take Iterator 1 and map it to iterator 2. For example:<br>
+list_of_countries = ["India","USA","Australia","Israel"]<br>
+list_of_cities = ["Pune","NY","Melbourne","TLV"]<br>
+s = zip(list_of_countries,list_of_cities)<br>
+print(list(s))<br>
+
+**Will result:**<br>
+[('India', 'Pune'), ('USA', 'NY'), ('Australia', 'Melbourne'), ('Israel', 'TLV')]<br>
+
 Next lesson - [Python for Testers #18 - Dictionaries in Python | Python Dictionaries](https://www.youtube.com/watch?v=ApZ6LX5g9Ys&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=29)
 
 
