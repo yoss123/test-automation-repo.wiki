@@ -170,18 +170,14 @@ else:<br>
 2nd false<br>
 
 ***
-<style>
-        p {
-            margin-left: 40px;
-        }
-    </style>
+
 ### While loop<br>
 **The next example:**<br>
 counter=0<br>
 city="Tel-Aviv"<br>
 while counter < len(city):<br>
-<p style="text-indent: 40px">print(city[counter])</p><br>
-<p style="margin-left: 40px">counter+=1</p><br>
+    print(city[counter])<br>
+    counter+=1<br>
 print("end of while loop")<br>
 
 **Will result:**<br>
