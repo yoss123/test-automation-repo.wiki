@@ -155,7 +155,7 @@ To review the **Dictionary methods** in the Python documentation click [here](ht
 ***
 
 ### If-Else statements<br>
-For example, executing the next code:<br>
+For example, **executing the next code:**<br>
 if(False):<br>
     print("1st true")<br>
     print("2nd true")<br>
@@ -165,7 +165,7 @@ elif(False):<br>
 else:<br>
     print("1st false")<br>
     print("2nd false")<br>
-Will result the next output:<br>
+**Will result the next output:**<br>
 1st false<br>
 2nd false<br>
 
