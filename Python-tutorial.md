@@ -152,6 +152,23 @@ demo_dict1[1]=60<br>
 demo_dict2.pop("c")<br>
 To review the **Dictionary methods** in the Python documentation click [here](https://docs.python.org/3/library/stdtypes.html#mapping-types-dict) ; To review the common used Dictionary methods watch [this video](https://www.youtube.com/watch?v=I-X1Y7TItpM&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=30)<br>
 
+***
+
+### If-Else statements<br>
+For example, executing the next code:<br>
+if(False):<br>
+    print("1st true")<br>
+    print("2nd true")<br>
+elif(False):<br>
+    print("1st canonical false")<br>
+    print("2nd canonical false")<br>
+else:<br>
+    print("1st false")<br>
+    print("2nd false")<br>
+Will result the next output:<br>
+1st false<br>
+2nd false<br>
+
 Next lesson - [Python for Testers #18 - Dictionaries in Python | Python Dictionaries](https://www.youtube.com/watch?v=ApZ6LX5g9Ys&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=29)
 
 
