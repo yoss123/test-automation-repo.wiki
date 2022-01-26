@@ -140,12 +140,12 @@ demo_tuple=(1,"2",True,3.5,44,"55",6,False)<br>
 
 ### Dictionaries<br>
 A mapping object maps hashable values to arbitrary objects. Mappings are mutable objects. There is currently only one standard mapping type, the dictionary.<br>
- # Examples to defined dictionaries:<br>
+Examples to defined dictionaries:<br>
 demo_dict = {}
 demo_dict1 = {3:12, 1:45, 2:55}<br>
 demo_dict2 = {"a":"aaa", "c":bbb", "b":"ccc"}<br>
 demo_dict3 = {'x':"dd", 2:15, 6:"rtrt", "sdk":3}<br>
- # Example on how to add key-value pair to a dictionary:<br>
+Example on how to add key-value pair to a dictionary:<br>
 demo_dict2['jkf']='holly'<br>
 
 Next lesson - [Python for Testers #18 - Dictionaries in Python | Python Dictionaries](https://www.youtube.com/watch?v=ApZ6LX5g9Ys&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=29)
