@@ -224,7 +224,8 @@ for x in range(1,10,2):<br>
 3<br>
 5<br>
 7<br>
-9<br>
+9<br><br>
+**To read more about build-in functions in Python [click here](https://docs.python.org/3/library/functions.html)**<br>
 
 Next lesson - [Python for Testers #25 - Range Function in Python | range() Explained](https://www.youtube.com/watch?v=7GPt1py80UY&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=36)
 
