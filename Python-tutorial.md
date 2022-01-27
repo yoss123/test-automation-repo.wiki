@@ -215,8 +215,8 @@ print(list(s))<br>
 
 ### Range (build-in) function<br>
 range(start, stop[, step])<br>
-For example:<br>
-for x in range(1,10,2)<br>
+**For example:**<br>
+for x in range(1,10,2):<br>
     print(x)<br>
 
 **Will result:**<br>
