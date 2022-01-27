@@ -201,7 +201,8 @@ Israel TLV<br>
 ***
 
 ### Zip (build-in) function<br>
-The Zip is a **build-in function in Python** that takes Iterator 1 and map it to iterator 2. For example:<br>
+The Zip is a **build-in function in Python** that takes Iterator 1 and map it to iterator 2.<br><br>
+**For example:**<br>
 list_of_countries = ["India","USA","Australia","Israel"]<br>
 list_of_cities = ["Pune","NY","Melbourne","TLV"]<br>
 s = zip(list_of_countries,list_of_cities)<br>
