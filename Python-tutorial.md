@@ -200,7 +200,7 @@ Israel TLV<br>
 
 ***
 
-### Zip function<br>
+### Zip (build-in) function<br>
 The Zip is a **build-in function in Python** that takes Iterator 1 and map it to iterator 2. For example:<br>
 list_of_countries = ["India","USA","Australia","Israel"]<br>
 list_of_cities = ["Pune","NY","Melbourne","TLV"]<br>
@@ -210,6 +210,21 @@ print(list(s))<br>
 **Will result:**<br>
 [('India', 'Pune'), ('USA', 'NY'), ('Australia', 'Melbourne'), ('Israel', 'TLV')]<br><br>
 **To read more about build-in functions in Python [click here](https://docs.python.org/3/library/functions.html)**
+
+***
+
+### Range (build-in) function<br>
+range(start, stop[, step])<br>
+For example:<br>
+for x in range(1,10,2)<br>
+    print(x)<br>
+
+**Will result:**<br>
+1<br>
+3<br>
+5<br>
+7<br>
+9<br>
 
 Next lesson - [Python for Testers #25 - Range Function in Python | range() Explained](https://www.youtube.com/watch?v=7GPt1py80UY&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=36)
 
