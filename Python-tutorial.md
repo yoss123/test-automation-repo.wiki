@@ -231,7 +231,7 @@ for x in range(1,10,2):<br>
 ***
 
 ### Functions<br>
-The next example:<br>
+**The next example:**<br>
 def addition(x,y):<br>
     print(x+y)<br>
 addition(5,4)<br>
