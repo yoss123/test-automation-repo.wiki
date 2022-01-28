@@ -263,6 +263,24 @@ print(sub_demo(y=1,x=0))<br><br>
 6<br>
 -1<br>
 
+***
+
+### Datetime module<br>
+**The next example:**<br>
+import datetime<br>
+current_date = datetime.datetime.today().date()<br>
+current_time = datetime.datetime.today().time()<br>
+current_datetime = datetime.datetime.today()<br>
+current_datetime_formated = current_datetime.strftime('%Y-%m-%d-%H-%M-%S-%f')<br><br>
+
+**Will result:**<br>
+2022-01-28<br>
+17:45:32.883564<br>
+2022-01-28 17:45:32.883564<br>
+2022-01-28-17-45-32-883564<br><br>
+
+**To learn more from the documentation about Datetime module [click here](https://docs.python.org/3/library/datetime.html)**<br>
+
 Next lesson - [Python for Testers #25 - Range Function in Python | range() Explained](https://www.youtube.com/watch?v=7GPt1py80UY&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=36)
 
 
