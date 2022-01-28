@@ -246,6 +246,23 @@ print("The return value from addition(x,y) is: ",addition(5,4))<br><br>
 **Will result:**<br>
 The return value from addition(x,y) is:  9
 
+***
+
+### Function arguments<br>
+**The next example:**<br>
+def sub_demo(x=8,y=2):<br>
+    return x-y<br><br>
+print(sub_demo(10,5))<br>
+print(sub_demo(10))<br>
+print(sub_demo())<br>
+print(sub_demo(y=1,x=0))<br><br>
+
+**Will result:**<br>
+5<br>
+8<br>
+6<br>
+-1<br>
+
 Next lesson - [Python for Testers #25 - Range Function in Python | range() Explained](https://www.youtube.com/watch?v=7GPt1py80UY&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=36)
 
 
