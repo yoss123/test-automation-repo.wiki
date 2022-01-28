@@ -233,11 +233,18 @@ for x in range(1,10,2):<br>
 ### Functions<br>
 **The next example:**<br>
 def addition(x,y):<br>
-    print(x+y)<br>
-addition(5,4)<br>
+    """<br>
+    This is an example for a function documentation<br>
+    :param x:<br>
+    :param y:<br>
+    :return: The sum of the 2 int parameters passed to this function<br>
+    """<br>
+    return x+y<br><br>
+
+print("The return value from addition(x,y) is: ",addition(5,4))<br><br>
 
 **Will result:**<br>
-9
+The return value from addition(x,y) is:  9
 
 Next lesson - [Python for Testers #25 - Range Function in Python | range() Explained](https://www.youtube.com/watch?v=7GPt1py80UY&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=36)
 
