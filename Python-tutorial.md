@@ -311,6 +311,8 @@ Welcom to our company Avi<br>
 Avi<br>
 not_self_variable_example<br><br>
 
+[Click here to read more about "Access Modifiers in Python : Public, Private and Protected"](https://www.geeksforgeeks.org/access-modifiers-in-python-public-private-and-protected/)
+
 Next lesson - [Python for Testers #25 - Range Function in Python | range() Explained](https://www.youtube.com/watch?v=7GPt1py80UY&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=36)
 
 
