@@ -284,7 +284,7 @@ current_datetime_formated = current_datetime.strftime('%Y-%m-%d-%H-%M-%S-%f')<br
 ***
 
 ### Classes and Objects<br>
-**The next example:** ('self' is equivalent for 'this' in Java<br>
+**The next example:** ('self' is equivalent for 'this' in Java)<br>
 class Employee:<br>
 
     def __init__(self, fname, lname, email):<br>
