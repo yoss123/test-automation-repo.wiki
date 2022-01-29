@@ -361,7 +361,7 @@ This is always executed<br><br>
 
 ***
 
-### Writing to a file<br>
+### Writing to and reading from a file<br>
 **The next example will write to a file the list of numbers:**<br>
 file_sample = open("writeExample.txt", "w")<br>
 list_of_ints = [0,1,3,5,9,10]<br>
