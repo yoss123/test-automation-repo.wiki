@@ -376,7 +376,14 @@ file_sample.close()<br>
 file_sample = open("writeExample.txt", "r")<br>
 print(file_sample.read())<br>
 print(file_sample.readline())<br>
-file_sample.close()<br><br>
+file_sample.close()<br>
+
+with open("writeExample.txt", "a") as appender_demo_1:<br>
+    appender_demo_1.write("Appending text to the file without the need to specify closing the file")<br>
+
+with open("writeExample.txt", "r") as appender_demo_2:<br>
+    print("Reading text from the file without the need to specify closing the file")<br>
+    print(appender_demo_2.read())<br><br>
 
 To learn more about writing to and reading from files [click here](https://docs.python.org/3/tutorial/index.html) (Python->Documentation->Tutorials->Reading and writing files)<br>
 
