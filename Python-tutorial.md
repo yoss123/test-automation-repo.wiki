@@ -287,6 +287,8 @@ current_datetime_formated = current_datetime.strftime('%Y-%m-%d-%H-%M-%S-%f')<br
 **The next example:** ('self' is equivalent for 'this' in Java)<br>
 class Employee:<br>
 
+    not_self_email_example = "not_self_variable_example"<br>
+
     def __init__(self, fname, lname, email):<br>
         self.fname = fname<br>
         self.lname = lname<br>
@@ -295,14 +297,19 @@ class Employee:<br>
     def greet_person(self):<br>
         print("Welcom to our company "+self.fname)<br>
 
+    def print_not_self_variable_example(self):<br>
+        print(Employee.not_self_email_example)<br>
+
 employee1 = Employee('Avi', 'Kalo', 'avi.kalo@gmail.com')<br>
 
 employee1.greet_person()<br>
-print(employee1.fname)<br><br>
+print(employee1.fname)<br>
+employee1.print_not_self_variable_example()<br><br>
 
 **Will result:**<br>
 Welcom to our company Avi<br>
-Avi<br><br>
+Avi<br>
+not_self_variable_example<br><br>
 
 Next lesson - [Python for Testers #25 - Range Function in Python | range() Explained](https://www.youtube.com/watch?v=7GPt1py80UY&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=36)
 
