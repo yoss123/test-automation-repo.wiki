@@ -367,11 +367,11 @@ file_sample = open("writeExample.txt", "w")<br>
 list_of_ints = [0,1,3,5,9,10]<br>
 for item in list_of_ints:<br>
     file_sample.write(str(item)+"\n")<br>
-file_sample.close()<br><br>
+file_sample.close()<br>
 
 file_sample = open("writeExample.txt", "a")<br>
 file_sample.write("Appending new line")<br>
-file_sample.close()<br><br>
+file_sample.close()<br>
 
 file_sample = open("writeExample.txt", "r")<br>
 print(file_sample.read())<br>
