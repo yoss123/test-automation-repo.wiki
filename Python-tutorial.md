@@ -332,6 +332,33 @@ Modules in Python are like packages in Java. To use elements defined in a .py fi
 from [module name] import [.py file name]<br>
 And then we can use the functions/classes/etc. from that file<br>
 
+***
+
+### Exception handling<br>
+**The next example:**<br>
+try:<br>
+    print("Enter 1st number:")<br>
+    x = int(input())<br>
+    print("Enter 2nd value:")<br>
+    y = int(input())<br>
+    print(x/y)<br>
+except Exception as e:<br>
+    print(e)<br>
+    print("In except block")<br>
+else:<br>
+    print("In else block")<br>
+finally:<br>
+    print("This is always executed")<br>
+
+**Will result:**<br>
+Enter 1st number:<br>
+8<br>
+Enter 2nd value:<br>
+0<br>
+division by zero<br>
+In except block<br>
+This is always executed<br><br>
+
 Next lesson - [Python for Testers #39 - Exception Handling in Python](https://www.youtube.com/watch?v=Sd8cE_mdu_0&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=50)
 
 
