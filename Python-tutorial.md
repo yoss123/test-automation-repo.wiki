@@ -281,6 +281,29 @@ current_datetime_formated = current_datetime.strftime('%Y-%m-%d-%H-%M-%S-%f')<br
 
 **To learn more from the documentation about Datetime module [click here](https://docs.python.org/3/library/datetime.html)**<br>
 
+***
+
+### Classes and Objects<br>
+**The next example:**<br>
+class Employee:<br>
+
+    def __init__(self, fname, lname, email):<br>
+        self.fname = fname<br>
+        self.lname = lname<br>
+        self.email = email<br>
+
+    def greet_person(self):<br>
+        print("Welcom to our company "+self.fname)<br>
+
+employee1 = Employee('Avi', 'Kalo', 'avi.kalo@gmail.com')<br>
+
+employee1.greet_person()<br>
+print(employee1.fname)<br><br>
+
+**Will result:**<br>
+Welcom to our company Avi<br>
+Avi<br><br>
+
 Next lesson - [Python for Testers #25 - Range Function in Python | range() Explained](https://www.youtube.com/watch?v=7GPt1py80UY&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=36)
 
 
