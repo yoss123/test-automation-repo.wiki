@@ -363,11 +363,11 @@ This is always executed<br><br>
 
 ### Writing to a file<br>
 **The next example will write to a file the list of numbers:**<br>
-file_sample = open("writeExample.txt", "w")
-list_of_ints = [0,1,3,5,9,10]
-for item in list_of_ints:
-    file_sample.write(str(item)+"\n")
-file_sample.close()
+file_sample = open("writeExample.txt", "w")<br>
+list_of_ints = [0,1,3,5,9,10]<br>
+for item in list_of_ints:<br>
+    file_sample.write(str(item)+"\n")<br>
+file_sample.close()<br>
 
 Next lesson - [Python for Testers #39 - Exception Handling in Python](https://www.youtube.com/watch?v=Sd8cE_mdu_0&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=50)
 
