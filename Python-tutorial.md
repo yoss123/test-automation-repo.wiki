@@ -325,6 +325,13 @@ class C(A,B):<br>
 ...<br>
 The order of the inheritance in class C is from left-to-right, namely, A and then B,<br>
 
+***
+
+### Modules<br>
+Modules in Python are like packages in Java. To use elements defined in a .py file from other package (module) we need to import it using the next syntax:<br>
+from [package name] import [.py file name]<br>
+And then we can use the functions/classes/etc. from that file<br>
+
 Next lesson - [Python for Testers #25 - Range Function in Python | range() Explained](https://www.youtube.com/watch?v=7GPt1py80UY&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=36)
 
 
