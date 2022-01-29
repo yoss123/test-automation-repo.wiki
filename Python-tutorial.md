@@ -369,6 +369,15 @@ for item in list_of_ints:<br>
     file_sample.write(str(item)+"\n")<br>
 file_sample.close()<br><br>
 
+file_sample = open("writeExample.txt", "a")<br>
+file_sample.write("Appending new line")<br>
+file_sample.close()<br><br>
+
+file_sample = open("writeExample.txt", "r")<br>
+print(file_sample.read())<br>
+print(file_sample.readline())<br>
+file_sample.close()<br><br>
+
 To learn more about writing to and reading from files [click here](https://docs.python.org/3/tutorial/index.html) (Python->Documentation->Tutorials->Reading and writing files)<br>
 
 Next lesson - [Python for Testers #39 - Exception Handling in Python](https://www.youtube.com/watch?v=Sd8cE_mdu_0&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=50)
