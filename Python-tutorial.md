@@ -429,6 +429,30 @@ for i in range(1,row_count+1):
         print(worksheet_demo.cell(row=i,column=j).value)
 ```
 
+***
+
+### Generating Test Data using Python Faker<br>
+1st we need to download the Faker package. So, google "python faker" and look for a package to download. Open cmd and execute "pip install Faker".<br>
+Example:<br>
+```python
+from faker import Faker
+from openpyxl import Workbook
+
+workbook_sample = Workbook()
+worksheet_sample = workbook_sample.active
+
+# fake_data = Faker()
+fake_data = Faker("he_IL")
+# fake_data = Faker['en_US','he_IL']
+
+for i in range(1,10):
+    for j in range(1,4):
+        worksheet_sample.cell(row=i,column=1).value=fake_data.name()
+        worksheet_sample.cell(row=i, column=2).value = fake_data.email()
+        worksheet_sample.cell(row=i, column=3).value = fake_data.address()
+workbook_sample.save("testData.xlsx")
+```
+
 Next lesson - [Python for Testers #39 - Exception Handling in Python](https://www.youtube.com/watch?v=Sd8cE_mdu_0&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=50)
 
 
