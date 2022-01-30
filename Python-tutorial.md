@@ -392,6 +392,22 @@ To learn more about writing to and reading from files [click here](https://docs.
 ### Reading from and writing to Excel file<br>
 1st we need to download a package that will help us to work with Excel files. So, google "python excel" and look for a package to download. For example, [this link](https://www.python-excel.org/) list some packages. One of the recommended packages is [openpyxl](https://pypi.org/project/openpyxl/). Install it by running the command "pip install openpyxl" in the command line.<br>
 
+Example for writing to Excel file:<br>
+`from openpyxl import Workbook
+
+workbook_sample = Workbook()
+worksheet_sample = workbook_sample.active
+
+# test_data = [['1a','1b'],['2a','2b'],['3a','3b']]
+# for data in test_data:
+#     worksheet_sample.append(data)
+# workbook_sample.save("test_data.xlsx")
+
+for i in range(1,4):
+    for j in range(1,10):
+        worksheet_sample.cell(row=j,column=i).value = i+j
+workbook_sample.save("workbook_demo.xlsx")`
+
 Next lesson - [Python for Testers #39 - Exception Handling in Python](https://www.youtube.com/watch?v=Sd8cE_mdu_0&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=50)
 
 
