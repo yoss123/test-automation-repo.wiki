@@ -411,7 +411,7 @@ workbook_sample.save("workbook_demo.xlsx")
 ```
 
 Example for reading from Excel file:<br>
-```
+```python
 from openpyxl import Workbook, load_workbook
 
 workbook_sample = load_workbook("test_data.xlsx")
