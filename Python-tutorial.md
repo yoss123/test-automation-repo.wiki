@@ -393,10 +393,6 @@ To learn more about writing to and reading from files [click here](https://docs.
 1st we need to download a package that will help us to work with Excel files. So, google "python excel" and look for a package to download. For example, [this link](https://www.python-excel.org/) list some packages. One of the recommended packages is [openpyxl](https://pypi.org/project/openpyxl/). Install it by running the command "pip install openpyxl" in the command line.<br>
 
 `
-package programming;
-
-import java.util.List;
-
 public class FP01Structured {
 
     public static void main(String[] args) {
