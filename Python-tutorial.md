@@ -410,6 +410,25 @@ for i in range(1,4):
 workbook_sample.save("workbook_demo.xlsx")
 ```
 
+Example for reading from Excel file:<br>
+```
+from openpyxl import Workbook, load_workbook
+
+workbook_sample = load_workbook("test_data.xlsx")
+worksheet_demo = workbook_sample["Sheet"]
+
+print(worksheet_demo['A2'].value)
+print(workbook_sample["Sheet"]["A2"].value)
+print(worksheet_demo.cell(row=2,column=2).value)
+
+print("\nIterating over ALL cells")
+row_count = worksheet_demo.max_row
+column_count = worksheet_demo.max_column
+for i in range(1,row_count+1):
+    for j in range(1,column_count+1):
+        print(worksheet_demo.cell(row=i,column=j).value)
+```
+
 Next lesson - [Python for Testers #39 - Exception Handling in Python](https://www.youtube.com/watch?v=Sd8cE_mdu_0&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=50)
 
 
