@@ -387,6 +387,11 @@ with open("writeExample.txt", "r") as appender_demo_2:<br>
 
 To learn more about writing to and reading from files [click here](https://docs.python.org/3/tutorial/index.html) (Python->Documentation->Tutorials->Reading and writing files)<br>
 
+***
+
+### Reading from and writing to Excel file<br>
+1st we need to download a package that will help us to work with Excel files. So, google "python excel" and look for a package to download. For example, [this link](https://www.python-excel.org/) list some packages. One of the recommended packages is [openpyxl](https://pypi.org/project/openpyxl/).
+
 Next lesson - [Python for Testers #39 - Exception Handling in Python](https://www.youtube.com/watch?v=Sd8cE_mdu_0&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=50)
 
 
