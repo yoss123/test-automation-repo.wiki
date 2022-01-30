@@ -392,9 +392,7 @@ To learn more about writing to and reading from files [click here](https://docs.
 ### Reading from and writing to Excel file<br>
 1st we need to download a package that will help us to work with Excel files. So, google "python excel" and look for a package to download. For example, [this link](https://www.python-excel.org/) list some packages. One of the recommended packages is [openpyxl](https://pypi.org/project/openpyxl/). Install it by running the command "pip install openpyxl" in the command line.<br>
 
-`{
-public class FP01Structured {
-
+`
     public static void main(String[] args) {
 
         List<Integer> listOfNumbers = List.of(1,2,3,4,5,6,7,8,9,10);
@@ -407,7 +405,6 @@ public class FP01Structured {
                 .map(number -> "Square of "+number+" is " + (number * number)) // Use map to hold values to be used in the forEach()
                 .forEach(System.out::println); // Method reference usage (::)
     }
-}}
 `
 
 Next lesson - [Python for Testers #39 - Exception Handling in Python](https://www.youtube.com/watch?v=Sd8cE_mdu_0&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=50)
