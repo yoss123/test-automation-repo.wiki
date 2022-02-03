@@ -337,19 +337,19 @@ And then we can use the functions/classes/etc. from that file<br>
 ### Exception handling<br>
 **The next example:**<br>
 ```
-try:<br>
-    print("Enter 1st number:")<br>
-    x = int(input())<br>
-    print("Enter 2nd value:")<br>
-    y = int(input())<br>
-    print(x/y)<br>
-except Exception as e:<br>
-    print(e)<br>
-    print("In except block")<br>
-else:<br>
-    print("In else block")<br>
-finally:<br>
-    print("This is always executed")<br>
+try:
+    print("Enter 1st number:")
+    x = int(input())
+    print("Enter 2nd value:")
+    y = int(input())
+    print(x/y)
+except Exception as e:
+    print(e)
+    print("In except block")
+else:
+    print("In else block")
+finally:
+    print("This is always executed")
 ```
 
 **Will result:**<br>
