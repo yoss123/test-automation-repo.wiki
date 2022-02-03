@@ -336,6 +336,7 @@ And then we can use the functions/classes/etc. from that file<br>
 
 ### Exception handling<br>
 **The next example:**<br>
+```
 try:<br>
     print("Enter 1st number:")<br>
     x = int(input())<br>
@@ -349,6 +350,7 @@ else:<br>
     print("In else block")<br>
 finally:<br>
     print("This is always executed")<br>
+```
 
 **Will result:**<br>
 Enter 1st number:<br>
