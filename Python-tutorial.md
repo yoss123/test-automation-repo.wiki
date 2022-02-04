@@ -285,26 +285,29 @@ current_datetime_formated = current_datetime.strftime('%Y-%m-%d-%H-%M-%S-%f')<br
 
 ### Classes and Objects<br>
 **The next example:** ('self' is equivalent for 'this' in Java)<br>
-class Employee:<br>
 
-    not_self_email_example = "not_self_variable_example"<br>
+```python
+class Employee:
 
-    def __init__(self, fname, lname, email):<br>
-        self.fname = fname<br>
-        self.lname = lname<br>
-        self.email = email<br>
+    not_self_email_example = "not_self_variable_example"
 
-    def greet_person(self):<br>
-        print("Welcom to our company "+self.fname)<br>
+    def __init__(self, fname, lname, email):
+        self.fname = fname
+        self.lname = lname
+        self.email = email
 
-    def print_not_self_variable_example(self):<br>
-        print(Employee.not_self_email_example)<br>
+    def greet_person(self):
+        print("Welcom to our company "+self.fname)
 
-employee1 = Employee('Avi', 'Kalo', 'avi.kalo@gmail.com')<br>
+    def print_not_self_variable_example(self):
+        print(Employee.not_self_email_example)
 
-employee1.greet_person()<br>
-print(employee1.fname)<br>
-employee1.print_not_self_variable_example()<br><br>
+employee1 = Employee('Avi', 'Kalo', 'avi.kalo@gmail.com')
+
+employee1.greet_person()
+print(employee1.fname)
+employee1.print_not_self_variable_example()
+```
 
 **Will result:**<br>
 Welcom to our company Avi<br>
@@ -336,7 +339,7 @@ And then we can use the functions/classes/etc. from that file<br>
 
 ### Exception handling<br>
 **The next example:**<br>
-```
+```python
 try:
     print("Enter 1st number:")
     x = int(input())
