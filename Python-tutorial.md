@@ -365,27 +365,30 @@ This is always executed<br><br>
 
 ### Writing to and reading from a file<br>
 **The next example will write to a file the list of numbers:**<br>
-file_sample = open("writeExample.txt", "w")<br>
-list_of_ints = [0,1,3,5,9,10]<br>
-for item in list_of_ints:<br>
-    file_sample.write(str(item)+"\n")<br>
-file_sample.close()<br>
 
-file_sample = open("writeExample.txt", "a")<br>
-file_sample.write("Appending new line")<br>
-file_sample.close()<br>
+```python
+file_sample = open("writeExample.txt", "w")
+list_of_ints = [0,1,3,5,9,10]
+for item in list_of_ints:
+    file_sample.write(str(item)+"\n")
+file_sample.close()
 
-file_sample = open("writeExample.txt", "r")<br>
-print(file_sample.read())<br>
-print(file_sample.readline())<br>
-file_sample.close()<br>
+file_sample = open("writeExample.txt", "a")
+file_sample.write("Appending new line")
+file_sample.close()
 
-with open("writeExample.txt", "a") as appender_demo_1:<br>
-    appender_demo_1.write("Appending text to the file without the need to specify closing the file")<br>
+file_sample = open("writeExample.txt", "r")
+print(file_sample.read())
+print(file_sample.readline())
+file_sample.close()
 
-with open("writeExample.txt", "r") as appender_demo_2:<br>
-    print("Reading text from the file without the need to specify closing the file")<br>
-    print(appender_demo_2.read())<br>
+with open("writeExample.txt", "a") as appender_demo_1:
+    appender_demo_1.write("Appending text to the file without the need to specify closing the file")
+
+with open("writeExample.txt", "r") as appender_demo_2:
+    print("Reading text from the file without the need to specify closing the file")
+    print(appender_demo_2.read())
+```
 
 To learn more about writing to and reading from files [click here](https://docs.python.org/3/tutorial/index.html) (Python->Documentation->Tutorials->Reading and writing files)<br>
 
