@@ -156,15 +156,19 @@ To review the **Dictionary methods** in the Python documentation click [here](ht
 
 ### If-Else statements<br>
 For example, **executing the next code:**<br>
-if(False):<br>
-    print("1st true")<br>
-    print("2nd true")<br>
-elif(False):<br>
-    print("1st canonical false")<br>
-    print("2nd canonical false")<br>
-else:<br>
-    print("1st false")<br>
-    print("2nd false")<br>
+
+```python
+if(False):
+    print("1st true")
+    print("2nd true")
+elif(False):
+    print("1st canonical false")
+    print("2nd canonical false")
+else:
+    print("1st false")
+    print("2nd false")
+```
+
 **Will result the next output:**<br>
 1st false<br>
 2nd false<br>
@@ -173,12 +177,15 @@ else:<br>
 
 ### While loop<br>
 **The next example:**<br>
-counter=0<br>
-city="Tel-Aviv"<br>
-while counter < len(city):<br>
-    print(city[counter])<br>
-    counter+=1<br>
-print("end of while loop")<br>
+
+```python
+counter=0
+city="Tel-Aviv"
+while counter < len(city):
+    print(city[counter])
+    counter+=1
+print("end of while loop")
+```
 
 **Will result:**<br>
 T<br>
@@ -189,9 +196,12 @@ l<br>
 
 ### For loop<br>
 **The next example:**<br>
-cities = [["India", "Delhi"],["Australia", "Melbourne"],["Israel", "TLV"]]<br>
-for country, city in cities:<br>
-    print(country, city)<br>
+
+```python
+cities = [["India", "Delhi"],["Australia", "Melbourne"],["Israel", "TLV"]]
+for country, city in cities:
+    print(country, city)
+```
 
 **Will result:**<br>
 India Delhi<br>
@@ -203,10 +213,13 @@ Israel TLV<br>
 ### Zip (build-in) function<br>
 The Zip is a **build-in function in Python** that takes Iterator 1 and map it to iterator 2.<br><br>
 **For example:**<br>
-list_of_countries = ["India","USA","Australia","Israel"]<br>
-list_of_cities = ["Pune","NY","Melbourne","TLV"]<br>
-s = zip(list_of_countries,list_of_cities)<br>
-print(list(s))<br>
+
+```python
+list_of_countries = ["India","USA","Australia","Israel"]
+list_of_cities = ["Pune","NY","Melbourne","TLV"]
+s = zip(list_of_countries,list_of_cities)
+print(list(s))
+```
 
 **Will result:**<br>
 [('India', 'Pune'), ('USA', 'NY'), ('Australia', 'Melbourne'), ('Israel', 'TLV')]<br><br>
@@ -217,8 +230,11 @@ print(list(s))<br>
 ### Range (build-in) function<br>
 range(start, stop[, step])<br><br>
 **For example:**<br>
-for x in range(1,10,2):<br>
-    print(x)<br>
+
+```python
+for x in range(1,10,2):
+    print(x)
+```
 
 **Will result:**<br>
 1<br>
@@ -232,16 +248,19 @@ for x in range(1,10,2):<br>
 
 ### Functions<br>
 **The next example:**<br>
-def addition(x,y):<br>
-    """<br>
-    This is an example for a function documentation<br>
-    :param x:<br>
-    :param y:<br>
-    :return: The sum of the 2 int parameters passed to this function<br>
-    """<br>
-    return x+y<br><br>
 
-print("The return value from addition(x,y) is: ",addition(5,4))<br><br>
+```python
+def addition(x,y):
+    """
+    This is an example for a function documentation
+    :param x:
+    :param y:
+    :return: The sum of the 2 int parameters passed to this function
+    """
+    return x+y
+
+print("The return value from addition(x,y) is: ",addition(5,4))
+```
 
 **Will result:**<br>
 The return value from addition(x,y) is:  9
@@ -250,12 +269,15 @@ The return value from addition(x,y) is:  9
 
 ### Function arguments<br>
 **The next example:**<br>
-def sub_demo(x=8,y=2):<br>
-    return x-y<br><br>
-print(sub_demo(10,5))<br>
-print(sub_demo(10))<br>
-print(sub_demo())<br>
-print(sub_demo(y=1,x=0))<br><br>
+
+```python
+def sub_demo(x=8,y=2):
+    return x-y
+print(sub_demo(10,5))
+print(sub_demo(10))
+print(sub_demo())
+print(sub_demo(y=1,x=0))
+```
 
 **Will result:**<br>
 5<br>
@@ -267,11 +289,14 @@ print(sub_demo(y=1,x=0))<br><br>
 
 ### Datetime module<br>
 **The next example:**<br>
-import datetime<br>
-current_date = datetime.datetime.today().date()<br>
-current_time = datetime.datetime.today().time()<br>
-current_datetime = datetime.datetime.today()<br>
-current_datetime_formated = current_datetime.strftime('%Y-%m-%d-%H-%M-%S-%f')<br><br>
+
+```python
+import datetime
+current_date = datetime.datetime.today().date()
+current_time = datetime.datetime.today().time()
+current_datetime = datetime.datetime.today()
+current_datetime_formated = current_datetime.strftime('%Y-%m-%d-%H-%M-%S-%f')
+```
 
 **Will result:**<br>
 2022-01-28<br>
