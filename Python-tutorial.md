@@ -134,22 +134,30 @@ For full list of Set methods see the [documentation on Set](https://docs.python.
 
 ### Tuples<br>
 Tuple are indexed, allow duplicate values and cannot be modified (immutable) - kind of immutable List. For example:<br>
+```python
 demo_tuple=(1,"2",True,3.5,44,"55",6,False)<br>
+```
 
 ***
 
 ### Dictionaries<br>
 A mapping object maps hashable values to arbitrary objects. Mappings are mutable objects. There is currently only one standard mapping type, the dictionary.<br>
 **Examples** to defined dictionaries:<br>
+```python
 demo_dict = {}
-demo_dict1 = {3:12, 1:45, 2:55}<br>
-demo_dict2 = {"a":"aaa", "c":bbb", "b":"ccc"}<br>
-demo_dict3 = {'x':"dd", 2:15, 6:"rtrt", "sdk":3}<br>
-**Examples** on how to add/change key-value pair to a dictionary:<br>
-demo_dict2['jkf']='holly'<br>
-demo_dict1[1]=60<br>
+demo_dict1 = {3:12, 1:45, 2:55}
+demo_dict2 = {"a":"aaa", "c":bbb", "b":"ccc"}
+demo_dict3 = {'x':"dd", 2:15, 6:"rtrt", "sdk":3}
+```
+**Examples** on how to add/change key-value pair to a dictionary:
+```python
+demo_dict2['jkf']='holly'
+demo_dict1[1]=60
+```
 **Example** on hoe to remove value from a dictionary:<br>
-demo_dict2.pop("c")<br>
+```python
+demo_dict2.pop("c")
+```
 To review the **Dictionary methods** in the Python documentation click [here](https://docs.python.org/3/library/stdtypes.html#mapping-types-dict) ; To review the common used Dictionary methods watch [this video](https://www.youtube.com/watch?v=I-X1Y7TItpM&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=30)<br>
 
 ***
