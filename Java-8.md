@@ -26,21 +26,17 @@ public class FP02Structured {
     public static void main(String[] args) {
         List<Integer> listOfIntegers = List.of(12,3,16,14,6,2,29);
 
-        System.out.println("The biggest number in the list of numbers: "+listOfIntegers.stream().reduce(0, FP02Structured::biggestNumber));
+        // Example 1: The 3 next line will result the same
+        System.out.println("Sum of integers in array: "+listOfIntegers.stream().reduce(0, FP02Structured::sum));
+        System.out.println("Sum of integers in array: "+listOfIntegers.stream().reduce(0, (x,y) -> (x+y)));
+        System.out.println("Sum of integers in array: "+listOfIntegers.stream().reduce(0, Integer::sum));
 
-        // The 3 next line will result the same
-        System.out.println("Sum of numbers in array: "+listOfIntegers.stream().reduce(0, FP02Structured::sum));
-        System.out.println("Sum of numbers in array: "+listOfIntegers.stream().reduce(0, (x,y) -> (x+y)));
-        System.out.println("Sum of numbers in array: "+listOfIntegers.stream().reduce(0, Integer::sum));
+        // Example 2
+        System.out.println("The biggest number in the list of integers: "+listOfIntegers.stream().reduce(Integer.MIN_VALUE, (x,y) -> x>y?x:y));
     }
 
     private static int sum(int a, int b) {
         return a + b;
-    }
-
-    private static int biggestNumber(int a, int b) {
-        if(a>b)return a;
-        else return b;
     }
 }
 ```
