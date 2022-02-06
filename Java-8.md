@@ -19,6 +19,7 @@ public class FP01Structured {
 
 ### Example for reduce, distinct & sort
 ```java
+import java.util.Comparator;
 import java.util.List;
 
 public class FP02Structured {
@@ -53,9 +54,17 @@ public class FP02Structured {
         System.out.println("\nSorted distinct integers in the list: ");
         listOfIntegers.stream().distinct().sorted().forEach(System.out::println);
 
-        // Example 7
+        // Example 8
         System.out.println("\nSorted strings in a list: ");
         List.of("Rami","Beni","Avi","Sahar","Barchuk","Yossi","Nahum").stream().sorted().forEach(System.out::println);
+
+        // Example 9
+        System.out.println("\nSorted strings in a list in desc order: ");
+        List.of("Rami","Beni","Avi","Sahar","Barchuk","Yossi","Nahum").stream().sorted(Comparator.reverseOrder()).forEach(System.out::println);
+
+        // Example 9
+        System.out.println("\nSorted strings in a list by their length: ");
+        List.of("Rami","Beni","Avi","Sahar","Barchuk","Yossi","Nahum").stream().sorted(Comparator.comparing(x -> x.length())).forEach(System.out::println);
     }
 
     private static int sum(int a, int b) {
