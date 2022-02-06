@@ -62,7 +62,7 @@ public class FP02Structured {
         System.out.println("\nSorted strings in a list in desc order: ");
         List.of("Rami","Beni","Avi","Sahar","Barchuk","Yossi","Nahum").stream().sorted(Comparator.reverseOrder()).forEach(System.out::println);
 
-        // Example 9
+        // Example 10
         System.out.println("\nSorted strings in a list by their length: ");
         List.of("Rami","Beni","Avi","Sahar","Barchuk","Yossi","Nahum").stream().sorted(Comparator.comparing(x -> x.length())).forEach(System.out::println);
     }
