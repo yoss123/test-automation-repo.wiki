@@ -21,6 +21,7 @@ public class FP01Structured {
 ```java
 import java.util.Comparator;
 import java.util.List;
+import java.util.stream.Collectors;
 
 public class FP02Structured {
 
@@ -65,6 +66,18 @@ public class FP02Structured {
         // Example 10
         System.out.println("\nSorted strings in a list by their length: ");
         List.of("Rami","Beni","Avi","Sahar","Barchuk","Yossi","Nahum").stream().sorted(Comparator.comparing(x -> x.length())).forEach(System.out::println);
+
+        // Example 11
+        System.out.println("\nCreate a list of square numbers in the list: "
+                +List.of(14,3,2,14,21,34,45,22,65,55,32,100).stream().map(x -> x*x).collect(Collectors.toList()));
+
+        // Example 12
+        System.out.println("\nCreate a list of Odd numbers in the list: "
+                +List.of(14,3,2,14,21,34,45,22,65,55,32,100).stream().filter(x -> x%2==1).collect(Collectors.toList()));
+
+        // Example 13
+        System.out.println("\nCreate a list of the lengths of the strings: "
+                +List.of("Rami","Beni","Avi","Sahar","Barchuk","Yossi","Nahum").stream().map(x -> x.length()).collect(Collectors.toList()));
     }
 
     private static int sum(int a, int b) {
