@@ -1,6 +1,6 @@
 # Example 1
-
-`public class FP01Structured {
+```java
+public class FP01Structured {
 
     public static void main(String[] args) {
 
@@ -14,4 +14,5 @@
                 .map(number -> "Square of "+number+" is " + (number * number)) // Use map to hold values to be used in the forEach()
                 .forEach(System.out::println); // Method reference usage (::)
     }
-}`
+}
+```
