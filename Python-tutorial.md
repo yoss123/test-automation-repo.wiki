@@ -494,6 +494,12 @@ for i in range(1,10):
 workbook_sample.save("testData.xlsx")
 ```
 
+***
+
+### SelectorsHub<br>
+Download SelectorsHub and install it on your browser.<br>
+To use it: open devTools (F12) and on the right pane select the tab of SelectorsHub. Right click on the element in the page and select 'Inspect'. This will give you several options to locate the Web Element (xPath, CssSelector & more).
+
 Next lesson - [Python for Testers #39 - Exception Handling in Python](https://www.youtube.com/watch?v=Sd8cE_mdu_0&list=PLL34mf651faPOf5PE5YjYgTRITzVzzvMz&index=50)
 
 
