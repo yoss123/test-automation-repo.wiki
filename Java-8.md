@@ -1,4 +1,4 @@
-# Example for filter, map & method reference
+## Example for filter, map & method reference
 ```java
 public class FP01Structured {
 
@@ -17,7 +17,7 @@ public class FP01Structured {
 }
 ```
 
-## Example for reduce
+### Example for reduce
 ```java
 import java.util.List;
 
