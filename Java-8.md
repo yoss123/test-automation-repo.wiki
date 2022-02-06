@@ -17,7 +17,7 @@ public class FP01Structured {
 }
 ```
 
-# Example for reduce
+## Example for reduce
 ```java
 import java.util.List;
 
