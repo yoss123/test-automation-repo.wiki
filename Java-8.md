@@ -17,7 +17,7 @@ public class FP01Structured {
 }
 ```
 
-### Example for reduce, distinct & sort
+### Example for reduce, distinct, sort with comparators and creating lists using collectors
 ```java
 import java.util.Comparator;
 import java.util.List;
