@@ -1,4 +1,4 @@
-## Example for filter, map & method reference
+### Example for filter, map & method reference
 ```java
 public class FP01Structured {
 
