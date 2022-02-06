@@ -17,14 +17,14 @@ public class FP01Structured {
 }
 ```
 
-### Example for reduce
+### Example for reduce, distinct & sort
 ```java
 import java.util.List;
 
 public class FP02Structured {
 
     public static void main(String[] args) {
-        List<Integer> listOfIntegers = List.of(12,3,16,14,6,2,29);
+        List<Integer> listOfIntegers = List.of(12,3,16,14,6,2,29,3,2);
 
         // Example 1: The 3 next line will result the same
         System.out.println("Sum of integers in array: "+listOfIntegers.stream().reduce(0, FP02Structured::sum));
@@ -32,7 +32,30 @@ public class FP02Structured {
         System.out.println("Sum of integers in array: "+listOfIntegers.stream().reduce(0, Integer::sum));
 
         // Example 2
-        System.out.println("The biggest number in the list of integers: "+listOfIntegers.stream().reduce(Integer.MIN_VALUE, (x,y) -> x>y?x:y));
+        System.out.println("\nThe biggest number in the list of integers: "+listOfIntegers.stream().reduce(Integer.MIN_VALUE, (x,y) -> x>y?x:y));
+
+        // Example 3: The 2 next line will result the same
+        System.out.println("\nSum of square of the integers in the list: "+listOfIntegers.stream().reduce(0, (x,y) -> x + y*y));
+        System.out.println("Sum of square of the integers in the list: "+listOfIntegers.stream().map(x -> x*x).reduce(0, Integer::sum));
+
+        // Example 4
+        System.out.println("\nSum of Odd integers in the list: "+listOfIntegers.stream().filter(x -> x%2 > 0).reduce(0, Integer::sum));
+
+        // Example 5
+        System.out.println("\nThe distinct integers in the list: ");
+        listOfIntegers.stream().distinct().forEach(System.out::println);
+
+        // Example 6
+        System.out.println("\nSorted integers in the list: ");
+        listOfIntegers.stream().sorted().forEach(System.out::println);
+
+        // Example 7
+        System.out.println("\nSorted distinct integers in the list: ");
+        listOfIntegers.stream().distinct().sorted().forEach(System.out::println);
+
+        // Example 7
+        System.out.println("\nSorted strings in a list: ");
+        List.of("Rami","Beni","Avi","Sahar","Barchuk","Yossi","Nahum").stream().sorted().forEach(System.out::println);
     }
 
     private static int sum(int a, int b) {
