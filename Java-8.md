@@ -265,3 +265,61 @@ public class FP04_5Structured {
     }
 }
 ```
+
+### Examples of BiPredicate, BiFunction, BiConsumer and primitive functional
+```java
+import java.util.function.*;
+
+public class FP04_6Structured {
+
+    public static void main(String[] args) {
+
+        /**
+         * Acts like Predicate but accepting 2 parameters (returns boolean value)
+         * This is a functional interface whose functional method is test(Object, Object).
+         * Since version 1.8
+         * Type parameters:
+         * <T> – the type of the first argument to the predicate
+         * <U> – the type of the second argument the predicate
+         */
+        BiPredicate<Integer, String> biPredicate = (number, str) -> {
+            return number<10 && str.length()>3;
+        };
+        System.out.println(biPredicate.test(5, "yoss")); // prints 'true'
+
+        /**
+         * Acts like Function but accept 2 parameters instead of 1.
+         * This is a functional interface whose functional method is apply(Object, Object).
+         * Since version 1.8
+         * Type parameters:
+         * <T> – the type of the first argument to the function
+         * <U> – the type of the second argument to the function
+         * <R> – the type of the result of the function
+         */
+        BiFunction<Integer, String, String> biFunction = (number, str) -> {
+            return number + " " + str;
+        };
+        System.out.println(biFunction.apply(55555, "yoss")); // prints '55555 yoss'
+
+        BiConsumer<Integer, String> biConsumer = (number, str) -> {
+            System.out.println(number);
+            System.out.println(str);
+        };
+        biConsumer.accept(55555, "yossi"); // prints '55555 yossi'
+
+        // It's better to use primitives than Objects as its consumes much less time
+        // So we can use int instead of Integer when we want to use the next functions:
+        // IntBinaryOperator
+        // IntConsumer
+        // IntFunction
+        // IntPredicate
+        // IntSupplier
+        // IntToDoubleFunction
+        // IntToLongFunction
+        // IntUnaryOperator
+        // For example:
+        IntBinaryOperator intBinaryOperator = (x,y) -> x + y;
+        System.out.println(intBinaryOperator.applyAsInt(5,7));
+    }
+}
+```
