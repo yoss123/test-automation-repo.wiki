@@ -1,4 +1,4 @@
-The next examples are taken from the great course of "Learn Java Functional Programming with Lambdas & Streams" in Udemy 
+The next examples are taken from the great course of [Learn Java Functional Programming with Lambdas & Streams](https://www.udemy.com/course/functional-programming-with-java/) in Udemy 
 
 ### Example for filter, map & method reference
 ```java
