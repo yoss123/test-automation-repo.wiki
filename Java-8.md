@@ -260,7 +260,7 @@ public class FP04_5Structured {
          * Type parameters:
          * <T> – the type of the operand and result of the operator
          */
-        UnaryOperator<Integer> unaryOperator = (x) -> 3 * x;
+        UnaryOperator<Integer> unaryOperator = x -> 3 * x;
         System.out.println(unaryOperator.apply(10));
     }
 }
