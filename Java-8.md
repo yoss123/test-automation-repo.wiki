@@ -225,3 +225,43 @@ public class FP04_3Structured {
     }
 }
 ```
+
+### Examples of Supplier and UnaryOperator
+```java
+import java.util.Random;
+import java.util.function.Supplier;
+import java.util.function.UnaryOperator;
+
+public class FP04_5Structured {
+
+    public static void main(String[] args) {
+
+        /**
+         * Supplier acts like a Factory design pattern.
+         * Represents a supplier of results.
+         * There is no requirement that a new or distinct result be returned each time the supplier is invoked.
+         * This is a functional interface whose functional method is get().
+         * Since version 1.8
+         * Type parameters:
+         * <T> – the type of results supplied by this supplier
+         */
+        Supplier<Integer> randomIntegerSupplier = () -> {
+          Random random = new Random();
+          return random.nextInt(1000);
+        };
+        System.out.println(randomIntegerSupplier.get());
+
+        /**
+         * Represents an operation on a single operand that produces a result of the same type as its operand. This is a specialization of Function for the case where the operand and result are of the same type.
+         * This is a functional interface whose functional method is apply(Object).
+         * Since version 1.8
+         * See Also:
+         * Function
+         * Type parameters:
+         * <T> – the type of the operand and result of the operator
+         */
+        UnaryOperator<Integer> unaryOperator = (x) -> 3 * x;
+        System.out.println(unaryOperator.apply(10));
+    }
+}
+```
