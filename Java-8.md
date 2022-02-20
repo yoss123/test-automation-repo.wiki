@@ -154,3 +154,37 @@ public class FP04Structured {
 }
 
 ```
+
+### Examples of BinaryOperator
+```java
+import java.util.List;
+import java.util.function.BinaryOperator;
+
+public class FP04_2Structured {
+
+    public static void main(String[] args) {
+        List<Integer> numbers = List.of(1,2,3,4,5,6,7,8,9,10,11,12);
+
+//        System.out.println(numbers.stream().reduce(0, Integer::sum));
+
+        /**
+         * Represents an operation upon two operands of the same type, producing a result of the same type as the operands.
+         * This is a specialization of BiFunction for the case where the operands and the result are all of the same type.
+         * This is a functional interface whose functional method is apply(Object, Object).
+         * Since version 1.8
+         * See Also: BiFunction, UnaryOperator
+         * Type parameters:
+         * <T> – the type of the operands and result of the operator
+         */
+        BinaryOperator<Integer> binaryOperator = new BinaryOperator<Integer>() {
+            @Override
+            public Integer apply(Integer a, Integer b) {
+                return a + b;
+            }
+        };
+
+        System.out.println(numbers.stream().reduce(0, binaryOperator));
+
+    }
+}
+```
