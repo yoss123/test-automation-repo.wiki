@@ -1,3 +1,5 @@
+The next examples are taken from the great course of "Learn Java Functional Programming with Lambdas & Streams" in Udemy 
+
 ### Example for filter, map & method reference
 ```java
 public class FP01Structured {
