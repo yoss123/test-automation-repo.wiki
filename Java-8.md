@@ -323,3 +323,30 @@ public class FP04_6Structured {
     }
 }
 ```
+
+### Examples of Method references
+```java
+import java.util.List;
+
+public class FP04_8Structured {
+
+    private static void printTheCities(String city) {
+        System.out.println(city);
+    }
+
+    public static void main(String[] args) {
+
+        List<String> cities = List.of("Tlv", "Ramat-Gan", "Hadera", "Holon", "Bat-Yam");
+
+        //Instead of the next calls
+        cities.stream()
+                .map(city -> city.toUpperCase())
+                .forEach(System.out::println);
+
+        // We can use method reference as
+        cities.stream()
+                .map(String::toUpperCase)
+                .forEach(FP04_8Structured::printTheCities);
+    }
+}
+```
