@@ -85,3 +85,72 @@ public class FP02Structured {
     }
 }
 ```
+
+### Examples of Functional interfaces: Predicate, Function & Consumer
+```java
+import java.util.List;
+import java.util.function.Consumer;
+import java.util.function.Function;
+import java.util.function.Predicate;
+
+public class FP04Structured {
+
+    public static void main(String[] args) {
+        List<Integer> numbers = List.of(1,2,3,4,5,6,7,8,9,10,11,12);
+
+//        numbers.stream()
+//                .filter(x -> x%2==0)
+//                .map(x -> x*x)
+//                .forEach(System.out::println);
+
+        /**
+         * Predicate is a boolean-valued function of one argument.
+         * It's a functional interface whose functional method is test(Object).
+         * Since version 1.8
+         * <T> – the type of the input to the predicate
+         */
+        Predicate<Integer> isEvenPredicate = new Predicate<Integer>() {
+            @Override
+            public boolean test(Integer x) {
+                return x%2==0;
+            }
+        };
+
+        /**
+         * Function<T,R> represents a function that accepts one argument and produces a result.
+         * This is a functional interface whose functional method is apply(Object).
+         * Since version 1.8
+         * Type parameters:
+         * <T> – the type of the input to the function
+         * <R> – the type of the result of the function
+         */
+        Function<Integer, Integer> squareFunction = new Function<Integer, Integer>() {
+            @Override
+            public Integer apply(Integer x) {
+                return x*x;
+            }
+        };
+
+        /**
+         * Represents an operation that accepts a single input argument and returns no result.
+         * Unlike most other functional interfaces, Consumer is expected to operate via side-effects.
+         * This is a functional interface whose functional method is accept(Object).
+         * Since version 1.8
+         * Type parameters:
+         * <T> – the type of the input to the operation
+         */
+        Consumer<Integer> sysoutConsumer = new Consumer<Integer>() {
+            @Override
+            public void accept(Integer x) {
+                System.out.println(x);
+            }
+        };
+
+        numbers.stream()
+                .filter(isEvenPredicate)
+                .map(squareFunction)
+                .forEach(sysoutConsumer);
+    }
+}
+
+```
