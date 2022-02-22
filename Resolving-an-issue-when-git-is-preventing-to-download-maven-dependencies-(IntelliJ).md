@@ -1,0 +1,3 @@
+1. File -> Settings -> Maven -> make sure that the data in the file set in "User settings file" field is configured properly. If not, check the "Override" option after updating this file with the proper configuration
+
+2. File -> Invalidate caches...
