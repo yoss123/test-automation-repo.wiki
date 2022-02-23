@@ -53,3 +53,5 @@ Example for settings.xml file:
 ```
 
 2. File -> Invalidate caches...
+
+3. Make sure you don't have any errors in the 'Indexed Maven Repositories" section under File->Settings->Build,Executio,Deployment->Build Tools->Maven->Repositories
