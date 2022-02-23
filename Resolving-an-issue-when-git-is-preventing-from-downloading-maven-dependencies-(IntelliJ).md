@@ -9,12 +9,12 @@ Example for settings.xml file:
 
   <servers>
     <server>
-      <id>anyclip-releases</id>
+      <id>[company-name]-releases</id>
       <username>admin</username>
       <password>admin123</password>
     </server>
 	 <server>
-      <id>anyclip-snapshots</id>
+      <id>[company-name]-snapshots</id>
       <username>admin</username>
       <password>admin123</password>
     </server>
@@ -29,19 +29,19 @@ Example for settings.xml file:
             <repositories>
                 <repository>
                     <id>central</id>
-                    <url>https://nexus-int.anyclipsrv.info/repository/maven-central/</url>
+                    <url>https://nexus-int.[company-name].info/repository/maven-central/</url>
                     <releases><enabled>true</enabled></releases>
                     <snapshots><enabled>true</enabled></snapshots>
                 </repository>
                 <repository>
-                    <id>anyclip-snapshots</id>
-                    <url>https://nexus-int.anyclipsrv.info/repository/maven-snapshots/</url>
+                    <id>[company-name]-snapshots</id>
+                    <url>https://nexus-int.[company-name]srv.info/repository/maven-snapshots/</url>
                     <releases><enabled>false</enabled></releases>
                     <snapshots><enabled>true</enabled></snapshots>
                 </repository>
                 <repository>
-                    <id>anyclip-releases</id>
-                    <url>https://nexus-int.anyclipsrv.info/repository/maven-releases/</url>
+                    <id>[company-name]-releases</id>
+                    <url>https://nexus-int.[company-name]srv.info/repository/maven-releases/</url>
                     <releases><enabled>true</enabled></releases>
                     <snapshots><enabled>false</enabled></snapshots>
                 </repository>
