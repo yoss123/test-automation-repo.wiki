@@ -9,14 +9,14 @@ Burp is a web multiplatform (Windows/Linux/macOS) vulnerability scanning tool de
 ***
 
 ### Configure Burp
-[Download and install the Burp Community edition](https://portswigger.net/burp/communitydownload)
+1. [Download and install the Burp Community edition](https://portswigger.net/burp/communitydownload)
 
-Open Burp & set the Proxy listener: (the next configuration is the default by you can change it or add more proxy listeners)<br>
+2. Open Burp & set the Proxy listener: (the next configuration is the default by you can change it or add more proxy listeners)<br>
 Proxy → Options → Proxy Listener → Add <br>
 Set IP: 127.0.0.1 <br>
 Set port: 8080 (or any other not used port from the list of not well-known ports)
 
-Open IntelliJ IDE to configure it to use Burp as a proxy:<br>
+3. Open IntelliJ IDE to configure it to use Burp as a proxy:<br>
 Run -> Edit configurations → Build and run:<br>
 -ea -DproxySet=true -DproxyHost=127.0.0.1 -DproxyPort=8080 (the same port number)
 
