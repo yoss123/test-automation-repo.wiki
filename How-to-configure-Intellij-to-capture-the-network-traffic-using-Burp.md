@@ -40,5 +40,10 @@ Tools → Import Trusted Certificate → pick up the cert.der → Save<br>
 ***
 
 ### Start capture the traffic through your proxy
-1. Burp → Proxy → Intercept → “Intercept is On”
-2. IntelliJ → Start Run/Debug session
+1. Burp → Proxy → Intercept → “Intercept is On”<br>
+On the “HTTP history” pane of the Burp you can see all the network traffic history performed through the execution. As well you can pick the specific request and use it in Postman. Alternatively, there is an option to send it to the “Repeater” section. In this section (like in Postman), you can manipulate the request and perform it again as many times as you need.
+2. IntelliJ → Start Run/Debug session<br>
+Each time the request send by JVM, it's paused by Burp, to allow you to examine it on the “HTTP history” pane. You have to press the “Forward” button (Proxy → Intercept) to allow the request to proceed.
+
+![image](https://user-images.githubusercontent.com/37587365/155564901-b01b2922-4842-4aff-9e20-57f3c79e8119.png)
+
