@@ -26,7 +26,7 @@ Run -> Edit configurations → Build and run:<br>
 
 ### HTTPS traffic. Configure CA certificate
 1. [Obtain the certificate as explained here](https://portswigger.net/burp/documentation/desktop/external-browser-config/certificate)<br>
-Basically what it says is that you need to download the cacert.der certificate file from [http://burpsuite](http://burpsuite) to install it later using the KeyStore Explorer)<br>
+Basically it says that you need to download the cacert.der certificate file from [http://burpsuite](http://burpsuite) to install it later using the KeyStore Explorer:<br>
 To download the certificate, open Burp -> Proxy -> Intercept -> "Open browser" ; In the URL of the open browser put "http://burpsuite" and in the opened page click on "CA Certificate" on the top right and the cacert.der certificate will be downloaded<br>
 
 2. [Download & install KeyStore Explorer](https://keystore-explorer.org/) <br>
@@ -39,4 +39,5 @@ Tools → Import Trusted Certificate → pick up the cert.der → Save<br>
 ***
 
 ### Start capture the traffic through your proxy
-Burp → Proxy → Intercept → “Intercept is On”
+1. Burp → Proxy → Intercept → “Intercept is On”
+2. IntelliJ → Start Run/Debug session
