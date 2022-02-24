@@ -22,4 +22,14 @@ Run -> Edit configurations → Build and run:<br>
 
 ![image](https://user-images.githubusercontent.com/37587365/155554373-5622bc42-8e5f-4dcb-9455-0d77492be0ef.png)
 
+***
+
+### HTTPS traffic. Configure CA certificate
+1. [Obtain the certificate as explained here](https://portswigger.net/burp/documentation/desktop/external-browser-config/certificate) (basically what it says is that you need to download the cacert.der certificate file from [http://burpsuite](http://burpsuite))
+
+2. [Download & install KeyStore Explorer](https://keystore-explorer.org/) <br>
+Run the KeyStore Explorer (as administrator) → File → Open Special → Open CA Certificates (%JAVA_HOME%\lib\security\cacerts)
+
+Tools → Import Trusted Certificate → pick up the cert.der → Save
+* Be sure you import the certificate to the JDK you are working on (in case you have more than one JDK installation on your machine)
 
