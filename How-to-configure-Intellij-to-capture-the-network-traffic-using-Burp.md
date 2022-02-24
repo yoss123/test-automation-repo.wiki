@@ -25,11 +25,18 @@ Run -> Edit configurations → Build and run:<br>
 ***
 
 ### HTTPS traffic. Configure CA certificate
-1. [Obtain the certificate as explained here](https://portswigger.net/burp/documentation/desktop/external-browser-config/certificate) (basically what it says is that you need to download the cacert.der certificate file from [http://burpsuite](http://burpsuite))
+1. [Obtain the certificate as explained here](https://portswigger.net/burp/documentation/desktop/external-browser-config/certificate)<br>
+Basically what it says is that you need to download the cacert.der certificate file from [http://burpsuite](http://burpsuite) to install it later using the KeyStore Explorer)<br>
+To download the certificate, open Burp -> Proxy -> Intercept -> "Open browser" ; In the URL of the open browser put "http://burpsuite" and in the opened page click on "CA Certificate" on the top right and the cacert.der certificate will be downloaded<br>
 
 2. [Download & install KeyStore Explorer](https://keystore-explorer.org/) <br>
-Run the KeyStore Explorer (as administrator) → File → Open Special → Open CA Certificates (%JAVA_HOME%\lib\security\cacerts)
 
-Tools → Import Trusted Certificate → pick up the cert.der → Save
+3. Save the certificate you downloaded in step 1 in the KeyStore Exploere:<br>
+Run the KeyStore Explorer (as administrator) → File → Open Special → Open CA Certificates (%JAVA_HOME%\lib\security\cacerts)<br>
+Tools → Import Trusted Certificate → pick up the cert.der → Save<br>
 * Be sure you import the certificate to the JDK you are working on (in case you have more than one JDK installation on your machine)
 
+***
+
+### Start capture the traffic through your proxy
+Burp → Proxy → Intercept → “Intercept is On”
