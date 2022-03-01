@@ -1,12 +1,16 @@
 ### Example #1
 ```java
+import java.sql.DriverManager; // Maven dependency added for 'MariaDB Java Client'
+
 public class SqlUtils {
 
     private static Connection dbConnection = null;
 
     public enum DatabaseConnData {
-        QA_USERS("jdbc:mariadb://pcn-qa-manager-users-rds.anyclipsrv.info/pcn_qa_manager_users", "administrator", "rbe0pl7f9wlxi0gt8xj"),
-        QA_DATA("jdbc:mariadb://pcn-qa-manager-data-rds.anyclipsrv.info/pcn_qa_manager_data", "administrator", "rbe0pl7f9wlxi0gt8xj");
+        QA_USERS("jdbc:mariadb://[server_host]/[database_name]", "userName", "pass"),
+        QA_DATA("jdbc:mariadb://[server_host]/[database_name]", "userName", "pass"),
+        DEV_USERS("jdbc:mariadb://[server_host]/[database_name]", "userName", "pass"),
+        DEV_DATA("jdbc:mariadb://[server_host]/[database_name]", "userName", "pass");
 
         private String url;
         private String userName;
