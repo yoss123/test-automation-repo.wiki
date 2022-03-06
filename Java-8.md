@@ -353,6 +353,8 @@ public class FP04_8Structured {
 }
 ```
 
+***
+
 ### Examples of Matching (allMtch/noneMatch/anyMatch) ,Sorting, skip/limit/takeWhile/dropWhile, Finding (top/max/max/findFirst/findAny), sum/average/count and Grouping into Map using groupingBy
 ```Java
 package programming;
