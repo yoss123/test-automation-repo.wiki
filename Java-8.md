@@ -19,6 +19,8 @@ public class FP01Structured {
 }
 ```
 
+***
+
 ### Example for reduce, distinct, sort with comparators and creating lists using collectors
 ```java
 import java.util.Comparator;
@@ -87,6 +89,8 @@ public class FP02Structured {
     }
 }
 ```
+
+***
 
 ### Examples of Functional interfaces: Predicate, Function & Consumer
 ```java
@@ -157,6 +161,8 @@ public class FP04Structured {
 
 ```
 
+***
+
 ### Examples of BinaryOperator
 ```java
 import java.util.List;
@@ -190,6 +196,8 @@ public class FP04_2Structured {
     }
 }
 ```
+
+***
 
 ### Examples of Behavior parameterization with Functional programming
 ```java
@@ -227,6 +235,8 @@ public class FP04_3Structured {
     }
 }
 ```
+
+***
 
 ### Examples of Supplier and UnaryOperator
 ```java
@@ -267,6 +277,8 @@ public class FP04_5Structured {
     }
 }
 ```
+
+***
 
 ### Examples of BiPredicate, BiFunction, BiConsumer and primitive functional
 ```java
@@ -325,6 +337,8 @@ public class FP04_6Structured {
     }
 }
 ```
+
+***
 
 ### Examples of Method references
 ```java
