@@ -47,3 +47,12 @@ Each time the request send by JVM, it's paused by Burp, to allow you to examine 
 
 ![image](https://user-images.githubusercontent.com/37587365/155564901-b01b2922-4842-4aff-9e20-57f3c79e8119.png)
 
+3. Another option to allow interception of Burp through IntelliJ debugger is:
+IntelliJ -> Run -> Debug -> [In the opened menu select '>' of the run that you want to intercept] -> Edit -> [set the build & run field with "-ea -DproxySet=true -DproxyHost=127.0.0.1 -DproxyPort=8080"] -> Debug. Now, each time HTTP request is submitted it will appear in the Burp.
+
+![image](https://user-images.githubusercontent.com/37587365/157017912-e5c26a8f-1b09-4699-a457-5314b757618b.png)
+
+![image](https://user-images.githubusercontent.com/37587365/157017669-fc6914f4-3b87-4084-81d6-0f3a5c247e66.png)
+
+![image](https://user-images.githubusercontent.com/37587365/157018051-f4320a49-de30-4eb6-938c-27961a4451a0.png)
+
