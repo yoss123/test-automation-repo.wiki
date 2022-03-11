@@ -153,20 +153,19 @@ public class MailUtil {
     public void testSendAndRecieveEmail() {
 
 
-        String testUserEmail = "qatlvprod@gmail.com";
-        String testUserEmailPassword = "1qaz@wsx12";
-//        SimpleDateFormat simpleDateFormat = new SimpleDateFormat("dd/MM/yyy hh:mm:ss");
-//        String mailSubject = "Test send & recieve email on "+simpleDateFormat.format(new Date());
-//        String sentFromAddress = "qatlvprod@gmail.com";
-//
-//        Session session2sendEmail = MailUtil.getSession2sendEmail(testUserEmail, testUserEmailPassword);
-//        sendMessage(session2sendEmail, sentFromAddress,
-//                "qatlvprod@gmail.com",
-//                mailSubject,
-//                "<b style='color:blue;'>Dear recipient,</b><br><br> "
-//                        +"This is a <b>TEST</b> email to test SEND & RECIEVE emails via JAVA API<br><br>"
-//                        +"Thanks<br><br>"
-//                        +"Tester");
+        String testUserEmail = "demikulu@gmail.com";
+        String testUserEmailPassword = "********";
+        SimpleDateFormat simpleDateFormat = new SimpleDateFormat("dd/MM/yyy hh:mm:ss");
+        String mailSubject = "Test send & recieve email on "+simpleDateFormat.format(new Date());
+
+        Session session2sendEmail = MailUtil.getSession2sendEmail(testUserEmail, testUserEmailPassword);
+        sendMessage(session2sendEmail, testUserEmail,
+                testUserEmail,
+                mailSubject,
+                "<b style='color:blue;'>Dear recipient,</b><br><br> "
+                        +"This is a <b>TEST</b> email to test SEND & RECIEVE emails via JAVA API<br><br>"
+                        +"Thanks<br><br>"
+                        +"Tester");
 
         String mailSubject = "qatlvprod contributor2 mentioned you in a comment on Vitaliy Manskiy's Personal Meeting Room (Thu Jan 27 2022 14:46:25 IST +0200)";
         System.out.println("Email with subject '"+mailSubject+"' was sent. Now testing if its arrived to Inbox...");
