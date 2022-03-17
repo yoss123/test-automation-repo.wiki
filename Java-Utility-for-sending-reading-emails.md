@@ -8,6 +8,8 @@ Add the next dependency to pom.xml
 ````
 
 ````java
+package com.[project-name].utils;
+
 import org.junit.Assert;
 import org.junit.Test;
 import org.junit.jupiter.api.DisplayName;
@@ -19,16 +21,22 @@ import javax.mail.internet.MimeMessage;
 import javax.mail.internet.MimeMultipart;
 import java.io.File;
 import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.OpenOption;
+import java.nio.file.Paths;
 import java.sql.Timestamp;
 import java.text.SimpleDateFormat;
 import java.util.*;
+import java.util.function.BiPredicate;
 import java.util.function.Predicate;
+import java.util.stream.Collectors;
 
 /**
  * Important note !!!
  * For this code to work with your Google account you need to:
  * 1. Turn off 2-step verification -> https://myaccount.google.com/signinoptions/two-step-verification
- * 2. turn on "Less secure app access" -> https://myaccount.google.com/lesssecureapps
+ * 2. Turn on "Less secure app access" -> https://myaccount.google.com/lesssecureapps
+ * 3. Turn POP and IMAP on for users: Settings -> Forwarding and POP/IMAP -> POP download -> set to enabled ; IMAP access -> Enabled IMAP
  */
 
 /**
@@ -39,26 +47,20 @@ import java.util.function.Predicate;
 
 public class MailUtil {
 
-    public static Session getSession2sendEmail(String userName, String password) {
-        Properties prop = new Properties();
-        prop.put("mail.smtp.host", "smtp.gmail.com");
-        prop.put("mail.smtp.port", "587");
-        prop.put("mail.smtp.auth", "true");
-        prop.put("mail.smtp.starttls.enable", "true"); // Transport Layer Security (TLS)
-        return Session.getInstance(prop,
-                new javax.mail.Authenticator() {
-                    protected PasswordAuthentication getPasswordAuthentication() {
-                        return new PasswordAuthentication(userName, password);
-                    }
-                });
-    }
-
-    public static boolean sendMessage(Session mailSession, String mailSentFromAddress, String mailRecipientslist, String mailSubject, String mailMessage) {
-        return sendMessage(mailSession, mailSentFromAddress, mailRecipientslist, mailSubject, mailMessage, null);
-    }
-
-    public static boolean sendMessage(Session mailSession, String mailSentFromAddress, String mailRecipientslist, String mailSubject, String mailMessage, File file2attach) {
+    public static boolean sendMessage(String emailAddress, String emailPassword, String mailSentFromAddress,
+                                      String mailRecipientslist, String mailSubject, String mailMessage, File file2attach) {
         try {
+            Properties prop = new Properties();
+            prop.put("mail.smtp.host", "smtp.gmail.com");
+            prop.put("mail.smtp.port", "587");
+            prop.put("mail.smtp.auth", "true");
+            prop.put("mail.smtp.starttls.enable", "true"); // Transport Layer Security (TLS)
+            Session mailSession = Session.getInstance(prop,
+                    new javax.mail.Authenticator() {
+                        protected PasswordAuthentication getPasswordAuthentication() {
+                            return new PasswordAuthentication(emailAddress, emailPassword);
+                        }
+                    });
 
             Message message = new MimeMessage(mailSession);
             message.setFrom(new InternetAddress(mailSentFromAddress));
@@ -67,7 +69,7 @@ public class MailUtil {
 
 //            String htmlMessage = "This is my <b style='color:red;'>bold-red email</b> using JavaMailer";
             MimeBodyPart mimeBodyPart = new MimeBodyPart();
-            mimeBodyPart.setContent(mailMessage, "text/html; charset=utf-8");
+            mimeBodyPart.setContent(mailMessage, "text/html");
             Multipart multipart = new MimeMultipart();
             multipart.addBodyPart(mimeBodyPart);
             message.setContent(multipart);
@@ -88,7 +90,7 @@ public class MailUtil {
         }
     }
 
-    public static Session getSession2readEmails() {
+    private static Session getSession2readEmails() {
         Properties prop = new Properties();
         prop.put("mail.pop3.host", "pop.gmail.com");
         prop.put("mail.pop3.port", "995");
@@ -98,30 +100,56 @@ public class MailUtil {
 
     private static void printEmailMessage(Message message) {
         try {
-            System.out.println("----------------------------------------");
+            System.out.println("------------ Start of email message -----------------");
             System.out.println("Email subject: " + message.getSubject());
-            System.out.println("Sender: " + message.getFrom()[0]);
-            System.out.println("Content: " + message.getContent().toString());
+            System.out.println("Sender: ");
+            List.of(message.getFrom()).stream().forEach(sender -> System.out.print(sender+" "));
+            System.out.println();
+            System.out.print("Recipients: ");
+            List.of(message.getAllRecipients()).stream().forEach(recipient -> System.out.print(recipient+" "));
+            System.out.println();
+            System.out.print("Reply to: ");
+            List.of(message.getReplyTo()).stream().forEach(reply2 -> System.out.print(reply2+" "));
+            System.out.println();
+            System.out.println("Sent date: " + message.getSentDate());
+            System.out.println("Recieved date: " + message.getReceivedDate());
+            System.out.println("Message number: " + message.getMessageNumber());
+            System.out.println("Content type: " + message.getContentType());
+            System.out.println("Description: " + message.getDescription());
+            System.out.println("Flags: " + message.getFlags());
+            System.out.println("Content: " + getTextFromMessage(message));
+            System.out.println("------------ End of email message -------------------");
         } catch(MessagingException | IOException e) {
             e.printStackTrace();
         }
     }
 
-    public static boolean isExpectedEmailInInbox(String userName, String password, Predicate predicate, long timeoutInSeconds) {
+    public static boolean isExpectedEmailInInbox(String userName, String password, String expectedEmailMessageContent,
+                                                 String mentionedUserMailSubject, String mentionedUserMailFrom, long timeoutInSeconds) {
         SimpleDateFormat simpleDateFormat = new SimpleDateFormat("dd/MM/yyyy hh:mm:ss");
         Timestamp timeoutInTimestamp = Timestamp.from(new Timestamp(System.currentTimeMillis()).toInstant().plusSeconds(timeoutInSeconds));
-        System.out.println("Current time is "+simpleDateFormat.format(new Date())+" while timeout to recieve expected email is "+simpleDateFormat.format(new Date(timeoutInTimestamp.getTime())));
+        String formatedTimeout = simpleDateFormat.format(new Date(timeoutInTimestamp.getTime()));
+        System.out.println("Current time is "+simpleDateFormat.format(new Date())+" while timeout to recieve expected email is "+formatedTimeout);
 
         while(System.currentTimeMillis() < timeoutInTimestamp.getTime()) {
-            if(isExpectedEmailInInbox(userName, password, predicate)) return true;
+            if(isExpectedEmailInInbox(userName, password, expectedEmailMessageContent, mentionedUserMailSubject, mentionedUserMailFrom)) {
+                System.out.println("Expected email was found in the Inbox of "+userName+" at "
+                        +simpleDateFormat.format(new Date())+".");
+                return true;
+            }
             else {
-                System.out.println("Email wasn't found in Inbox. Trying until timeout");
+                System.out.println("Expected email wasn't found in the Inbox of "+userName+" at "
+                        +simpleDateFormat.format(new Date())+". Trying until timeout ("+formatedTimeout+")");
+                try {
+                    Thread.sleep(10000);
+                } catch (InterruptedException e) {e.printStackTrace();}
             }
         }
         return false;
     }
 
-    public static boolean isExpectedEmailInInbox(String userName, String password, Predicate predicate) {
+    public static boolean isExpectedEmailInInbox(String userName, String password, String expectedEmailMessageContent,
+                                                 String expectedMailSubject, String expectedMailFrom) {
         Session mailSession = null;
         Store store = null;
         Folder inbox = null;
@@ -133,7 +161,28 @@ public class MailUtil {
             inbox = store.getFolder("INBOX");
             inbox.open(Folder.READ_ONLY);
             Message[] messages = inbox.getMessages();
-            return Arrays.stream(messages).anyMatch(predicate);
+            return Arrays.stream(messages).anyMatch(message -> {
+                try {
+                    if(message.getSubject().equals(expectedMailSubject) && message.getFrom()[0].toString().equals(expectedMailFrom)) {
+                        System.out.println("Email with EXPECTED subject '"+expectedMailSubject
+                                +"' and sender '"+expectedMailFrom+"' was found in Inbox.");
+                        String contentFromMessage = MailUtil.getTextFromMessage(message);
+
+                        // Saving the 2 results (actual & expected) to further inquiry in case of a test failure
+                        Files.write(Paths.get("contentFromMessage.txt"), contentFromMessage.getBytes());
+                        contentFromMessage = Files.lines(Paths.get("contentFromMessage.txt")).collect(Collectors.joining(System.lineSeparator()));
+                        Files.write(Paths.get("expectedCommentsEmail.txt"), expectedEmailMessageContent.getBytes(), new OpenOption[0]);
+                        String expectedEmailMessageContentStr = Files.lines(Paths.get("expectedCommentsEmail.txt")).collect(Collectors.joining(System.lineSeparator()));
+
+                        return contentFromMessage.equals(expectedEmailMessageContentStr);
+                    } else {
+                        return false;
+                    }
+                } catch (MessagingException | IOException e) {
+                    e.printStackTrace();
+                    return false;
+                }
+            });
         } catch (MessagingException e) {
             e.printStackTrace();
             return false;
@@ -148,52 +197,10 @@ public class MailUtil {
         }
     }
 
-    @Test
-    @DisplayName("Test send & recieve email")
-    public void testSendAndRecieveEmail() {
-
-
-        String testUserEmail = "demikulu@gmail.com";
-        String testUserEmailPassword = "********";
-        SimpleDateFormat simpleDateFormat = new SimpleDateFormat("dd/MM/yyy hh:mm:ss");
-        String mailSubject = "Test send & recieve email on "+simpleDateFormat.format(new Date());
-
-        Session session2sendEmail = MailUtil.getSession2sendEmail(testUserEmail, testUserEmailPassword);
-        sendMessage(session2sendEmail, testUserEmail,
-                testUserEmail,
-                mailSubject,
-                "<b style='color:blue;'>Dear recipient,</b><br><br> "
-                        +"This is a <b>TEST</b> email to test SEND & RECIEVE emails via JAVA API<br><br>"
-                        +"Thanks<br><br>"
-                        +"Tester");
-
-        String mailSubject = "qatlvprod contributor2 mentioned you in a comment on Vitaliy Manskiy's Personal Meeting Room (Thu Jan 27 2022 14:46:25 IST +0200)";
-        System.out.println("Email with subject '"+mailSubject+"' was sent. Now testing if its arrived to Inbox...");
-
-        Predicate<Message> predicate = new Predicate<Message>() {
-            public boolean test(Message message) {
-                try {
-                    if(message.getSubject().equals(mailSubject)) {
-                        System.out.println("Email with subject '"+mailSubject+"' was found in Inbox.");
-                        System.out.println("Email content:");
-                        System.out.println(getTextFromMessage(message));
-                        return true;
-                    } else {
-                        return false;
-                    }
-                } catch (MessagingException | IOException e) {
-                    e.printStackTrace();
-                    return false;
-                }
-            }
-        };
-
-        Assert.assertTrue("Sent email wasn't found in Inbox",
-                isExpectedEmailInInbox(testUserEmail, testUserEmailPassword, predicate, 120));
-    }
-
     public static String getTextFromMessage(Message message) throws MessagingException, IOException {
-        if(message.isMimeType("text/plain") || message.isMimeType("text/html")) {
+        if(message.isMimeType("text/plain")) {
+            return message.getContent().toString();
+        } else if (message.isMimeType("text/html")){
             return message.getContent().toString();
         } else if (message.isMimeType("multipart/*")) {
             MimeMultipart mimeMultipart = (MimeMultipart) message.getContent();
@@ -212,16 +219,33 @@ public class MailUtil {
             BodyPart bodyPart = mimeMultipart.getBodyPart(counter);
             if (bodyPart.isMimeType("text/plain")) {
                 result = result + "\n" + bodyPart.getContent();
-                break; // without break same text appears twice in my tests
+//                break; // without break same text appears twice in my tests
             } else if (bodyPart.isMimeType("text/html")) {
-                String html = (String) bodyPart.getContent();
-//                String htmlContent = new MimeMessageParser().parse().getHtmlContent();
-//                result = result + "\n" + org.jsoup.Jsoup.parse(html).text();
+                result = result + "\n" + bodyPart.getContent();
             } else if (bodyPart.getContent() instanceof MimeMultipart){
                 result = result + getTextFromMimeMultipart((MimeMultipart)bodyPart.getContent());
             }
         }
         return result;
+    }
+
+    @Test
+    @DisplayName("Test send & recieve email")
+    public void testSendAndRecieveEmail() {
+        String testUserEmail = "rami.levy55555@gmail.com";
+        String testUserEmailPassword = "Rami12levy";
+        SimpleDateFormat simpleDateFormat = new SimpleDateFormat("dd/MM/yyy hh:mm:ss");
+        String mailSubject = "Test send & recieve email on "+simpleDateFormat.format(new Date());
+        String emailMessage = "<b style='color:blue;'>Dear recipient,</b><br><br> "
+                +"This is a <b>TEST</b> email to test SEND & RECIEVE emails via JAVA API<br><br>"
+                +"Thanks<br><br>"
+                +"Tester";
+        sendMessage(testUserEmail, testUserEmailPassword, testUserEmail, testUserEmail, mailSubject,
+                emailMessage, null);
+        System.out.println("Email with subject '"+mailSubject+"' was sent. Now testing if its arrived to Inbox...");
+
+        Assert.assertTrue("Sent email wasn't found in Inbox",
+                isExpectedEmailInInbox(testUserEmail, testUserEmailPassword, emailMessage, mailSubject, testUserEmail, 120));
     }
 }
 
