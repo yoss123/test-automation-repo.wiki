@@ -666,6 +666,7 @@ public class FP06_1Structured {
         // Creating a List out of stream of primitive type
         IntStream.range(0, 20).boxed().collect(Collectors.toList());
 
+        // Mapping stream elements to other objects
         IntStream.range(1,10).mapToObj(String::valueOf).forEach(System.out::println);
     }
 }
