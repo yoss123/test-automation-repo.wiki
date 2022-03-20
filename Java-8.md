@@ -634,3 +634,39 @@ public class FP04CustomClass {
 
 }
 ```
+
+***
+
+### Examples of working with primitive types
+```Java
+import java.util.Arrays;
+import java.util.stream.Collectors;
+import java.util.stream.IntStream;
+import java.util.stream.Stream;
+
+public class FP06_1Structured {
+
+    public static void main(String[] args) {
+
+        // Creating a stream of object without the need to create a List first
+        Stream.of(12,3,4,67,13,14,15,2,8,9,79,100,0).count();
+        Stream.of(12,3,4,67,13,14,15,2,8,9,79,100,0).reduce(0, Integer::sum);
+
+        // Creating a stream of int from an int array
+        int[] arrayOfInt = {1,5,13,12,76,98,25,15};
+        Arrays.stream(arrayOfInt).sum();
+        Arrays.stream(arrayOfInt).average();
+        Arrays.stream(arrayOfInt).min();
+
+        // Iterating on a stream of int
+        IntStream.range(1,10).sum(); // 1-9
+        IntStream.rangeClosed(1,10).sum(); // 1-10
+        IntStream.iterate(1, e -> e+2).limit(10).peek(System.out::println).sum(); // Will print: 1,3,5,7,9,11,13,15,17,19 and will sum all those numbers
+
+        // Creating a List out of stream of primitive type
+        IntStream.range(0, 20).boxed().collect(Collectors.toList());
+
+        IntStream.range(1,10).mapToObj(String::valueOf).forEach(System.out::println);
+    }
+}
+```
