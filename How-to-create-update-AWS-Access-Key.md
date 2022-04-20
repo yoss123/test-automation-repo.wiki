@@ -1,5 +1,5 @@
 1. Sign in to the AWS Console (usually the one related to the company you're working for
-2. Press on your username and choose the Security credentials tab.
+2. Press on your username and choose the Security credentials tab.<br>
 ![image](https://user-images.githubusercontent.com/37587365/164269488-eff6949f-d58c-44bc-8eba-4c237d4272aa.png)
 3. Press on Create access key and then choose Download .csv file to save the access key ID and secret access key to a .csv file on your computer. Store the file in a secure location. You will not have access to the secret access key again after this closes. After you have downloaded the .csv file, choose Close.
 ![image](https://user-images.githubusercontent.com/37587365/164269571-d90084d6-c9f2-4820-b541-0d40cecca9a8.png)
