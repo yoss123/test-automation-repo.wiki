@@ -745,3 +745,36 @@ public class FP08_1Structured {
     }
 }
 ```
+
+***
+
+### Playing with Files using Functional Programming
+```Java
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Paths;
+import java.util.Arrays;
+
+public class FP08_2Structured {
+
+    public static void main(String[] args) {
+
+        try {
+            // The next code line prints all the distinct words in a .txt file in sorted order
+            Files.lines(Paths.get("FileSample.txt"))
+                    .map(str -> str.split(" "))
+                    .flatMap(Arrays::stream)
+                    .distinct()
+                    .sorted()
+                    .forEach(System.out::println);
+
+            // The next code line prints all the sub-directories of the current directory
+            Files.list(Paths.get("."))
+                    .filter(Files::isDirectory)
+                    .forEach(System.out::println);
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
+    }
+}
+```
