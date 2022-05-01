@@ -721,3 +721,27 @@ public class FP07_1Structured {
 
 }
 ```
+
+***
+
+### Modifying lists with replaceAll() and removeIf()
+```Java
+import java.util.ArrayList;
+import java.util.List;
+
+public class FP08_1Structured {
+
+    public static void main(String[] args) {
+
+        // Changing ALL the elements in the list to upper case
+        List<String> cources = List.of("Spring", "Spring boot", "API", "Microservices", "AWS", "PCF", "Azure", "Docker", "Kubernetes");
+        List<String> modifyableCources = new ArrayList<String>(cources);
+        modifyableCources.replaceAll(str -> str.toUpperCase());
+        System.out.println(modifyableCources);
+
+        // Removing elements in the list which their length is less than 6
+        modifyableCources.removeIf(course -> course.length()<6);
+        System.out.println(modifyableCources);
+    }
+}
+```
