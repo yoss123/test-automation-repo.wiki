@@ -671,3 +671,53 @@ public class FP06_1Structured {
     }
 }
 ```
+
+***
+
+### Examples of Joining Strings, using flatMap, Intermediate Stream Operations and Improving Performance with Parallelization of Streams
+```Java
+import java.util.Arrays;
+import java.util.List;
+import java.util.stream.Collectors;
+import java.util.stream.IntStream;
+import java.util.stream.LongStream;
+import java.util.stream.Stream;
+
+public class FP07_1Structured {
+
+    public static void main(String[] args) {
+
+        // Using Collectors.joining() , the next 2 lines will print:
+        // Spring Spring boot API Microservices AWS PCF Azure Docker Kubernetes
+        List<String> cources = List.of("Spring", "Spring boot", "API", "Microservices", "AWS", "PCF", "Azure", "Docker", "Kubernetes");
+        System.out.println(cources.stream().collect(Collectors.joining(" ")));
+
+        // Using flatMap(), the next line of code will print the distinct characters in the courses names
+        // In this example, each element of Stream replaced with content of mapped stream Mapping function -> Arrays::stream
+        // ["S","p","r","i","n","g"] => "S","p","r","i","n","g"
+        // ["A","W","S"] => "A","W","S"
+        cources.stream().map(cource -> cource.split("")).flatMap(Arrays::stream).distinct().collect(Collectors.toList());
+
+        // The next example of using Intermediate Stream Operations (peek() , filter(), map() etc.) are being executed only when
+        // the terminal operation (a method applied to a stream as the final step) exists in the end (findFirst())
+        // The next example will print:
+        //Spring
+        //Spring boot
+        //API
+        //Microservices
+        //MICROSERVICES
+        cources.stream().peek(System.out::println).filter(cource ->cource.length()>11).map(String::toUpperCase).peek(System.out::println).findFirst();
+
+        // Improving Performance with Parallelization of Streams
+        long time = System.currentTimeMillis();
+        // Sum calculation of numbers in the range between 0 to 1000000000 took 2157 mSec
+        System.out.println(LongStream.range(0,1000000000).sum());
+        System.out.println(System.currentTimeMillis() - time);
+        time = System.currentTimeMillis();
+        // Sum calculation of numbers in the range between 0 to 1000000000 using parallelization took 111 mSec (!!!) (depends on # of processor's cores)
+        System.out.println(LongStream.range(0,1000000000).parallel().sum());
+        System.out.println(System.currentTimeMillis() - time);
+    }
+
+}
+```
