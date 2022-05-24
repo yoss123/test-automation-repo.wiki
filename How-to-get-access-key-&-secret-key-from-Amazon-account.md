@@ -1,4 +1,4 @@
-1. login to the Amazon account
+1. login to the Amazon account with your username & password
 
 ![image](https://user-images.githubusercontent.com/37587365/169981082-c7d515f4-e216-4ebf-a017-402c85a48e1c.png)
 
