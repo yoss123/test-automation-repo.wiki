@@ -3,3 +3,7 @@
 2. Click on the top right menu and then on "Security credentials"
 ![image](https://user-images.githubusercontent.com/37587365/169978487-68213584-958d-494b-bb5e-907fe28f8980.png)
 
+3. Under "Access keys" section click on "Create access key" button. This will download excell file with the credentials (to be used in S3 Browser, for example)
+![image](https://user-images.githubusercontent.com/37587365/169979003-6a121379-4774-4e3b-9fea-b7e456d7e209.png)
+
+
