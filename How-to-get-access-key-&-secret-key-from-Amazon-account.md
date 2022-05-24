@@ -19,3 +19,6 @@ aws_access_key_id=XXXXXXX
 aws_secret_access_key=XXXXXXX
 ```
 
+5. In order to be able to work with aws cli against the new account, run the next command line from ???:<br>
+export AWS_PROFILE=dev-account
+
