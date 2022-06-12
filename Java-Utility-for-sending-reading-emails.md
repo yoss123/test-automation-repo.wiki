@@ -32,11 +32,19 @@ import java.util.function.Predicate;
 import java.util.stream.Collectors;
 
 /**
+ * Turn POP and IMAP on for users: Settings -> Forwarding and POP/IMAP -> POP download -> set to enabled ; IMAP access -> Enabled IMAP
+ *
  * Important note !!!
- * For this code to work with your Google account you need to:
- * 1. Turn off 2-step verification -> https://myaccount.google.com/signinoptions/two-step-verification
- * 2. Turn on "Less secure app access" -> https://myaccount.google.com/lesssecureapps
- * 3. Turn POP and IMAP on for users: Settings -> Forwarding and POP/IMAP -> POP download -> set to enabled ; IMAP access -> Enabled IMAP
+ * Since May 30, 2022 Google is no longer provide access to less secure applications.
+ * In other words, applications cannot simply authenticate with a user's username and password to send emails.
+ * So that existing applications that send or receive emails using Google accounts continue to work without requiring changes in their programming,
+ * there is the possibility of using an 'App Password.'
+ *
+ * Steps to obtain an App Password:
+ * 1. Turn on two-step verification for your Google account
+ * 2. Create an app password (https://support.google.com/mail/answer/185833?hl=en)
+ * 3. Use that password in the application (assigning it to the corresponding password property).
+ * (https://www.genexus.com/en/read-news/anuncio-el-30-de-mayo-google-deja-de-soportar-el-mecanismo-habitual-de-autenticacion-para-mails)
  */
 
 /**
