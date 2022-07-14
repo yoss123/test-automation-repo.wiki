@@ -10,4 +10,6 @@
 - cd ~/.ssh/ - an example for moving to .ssh directory
 - cd - going up in the directory hierarchy
 - pwd - prints the current working directory path, starting from the root ( / )
+
 - cat {file-name} - view the content of the file
+- cat >test_file.txt - create a file named test_file.txt and let you edit it (to quit editing click ctrl+c)
