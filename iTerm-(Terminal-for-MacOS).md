@@ -13,3 +13,4 @@
 
 - cat {file-name} - view the content of the file
 - cat >test_file.txt - create a file named test_file.txt and let you edit it (to quit editing click ctrl+c)
+- rm {file-name} - deletes the specified file
