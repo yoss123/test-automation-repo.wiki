@@ -3,7 +3,9 @@
 - {esc} + :q! - exit editing the file without saving
 - {esc} + :wq! - save editing and exit the file
 
-- sudo su - changing user to admin
+- sudo su - changing user to admin 
+- ssh {host-name} - connecting (opening terminal) to the host 
+- exit - logout from the terminal opened by the ssh command
 - ls - list down the files and sub-directories within your current directory
 - cd ~/.ssh/ - an example for moving to .ssh directory
 - pwd - prints the current working directory path, starting from the root ( / ) 
