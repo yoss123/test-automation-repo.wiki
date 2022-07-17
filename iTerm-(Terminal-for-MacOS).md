@@ -6,7 +6,8 @@
 <br>
 
 - sudo su - changing user to admin 
-- ssh {host-name} - connecting (opening terminal) to the host 
+- ssh {host-name} - connecting (opening terminal) to the host
+- ./file_to_execute.sh - executing the file_to_execute.sh script file
 - exit - logout from the terminal opened by the ssh command
 <br>
 
