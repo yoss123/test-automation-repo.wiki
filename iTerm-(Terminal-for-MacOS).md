@@ -22,5 +22,8 @@
 - cd - going up in the directory hierarchy
 <br>
 
+- tail {file-name} - shows the end of the file (usually .log file). 'cat' command shows all the file
+- tail -f {file-name} - show the current content that being written to the specified file
+
 - pwd - prints the current working directory path, starting from the root ( / )
 - rm {file-name} - deletes the specified file
