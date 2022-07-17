@@ -25,6 +25,11 @@
 
 - tail {file-name} - shows the end of the file (usually .log file). 'cat' command shows all the file
 - tail -f {file-name} - show the current content that being written to the specified file
+<br>
+
+- find . -name thisfile.txt - search thisfile.txt in current and sub-directories
+- find /home -name *.jpg - Look for all .jpg files in the /home and directories below it
+<br>
 
 - pwd - prints the current working directory path, starting from the root ( / )
 - rm {file-name} - deletes the specified file
