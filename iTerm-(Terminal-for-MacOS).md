@@ -32,5 +32,9 @@
 - To see more 'find' options look in the next link: https://www.plesk.com/blog/various/find-files-in-linux-via-command-line/
 <br>
 
+- alias - shows a list of defined aliases on your profile
+- alias shortName="your custom command here" - create a new alias
+<br>
+
 - pwd - prints the current working directory path, starting from the root ( / )
 - rm {file-name} - deletes the specified file
