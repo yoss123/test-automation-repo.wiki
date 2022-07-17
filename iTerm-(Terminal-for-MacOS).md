@@ -29,6 +29,7 @@
 
 - find . -name thisfile.txt - search thisfile.txt in current and sub-directories
 - find /home -name *.jpg - Look for all .jpg files in the /home and directories below it
+- To see more 'find' options look in the next link: https://www.plesk.com/blog/various/find-files-in-linux-via-command-line/
 <br>
 
 - pwd - prints the current working directory path, starting from the root ( / )
