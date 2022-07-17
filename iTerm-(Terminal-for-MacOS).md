@@ -1,6 +1,6 @@
 
 - vim {file-name} - edit the file
-- click on 'i' to enable deleting text from the file
+- click on 'i' to edit the file
 - {esc} + :q! - exit editing the file without saving
 - {esc} + :wq! - save editing and exit the file
 <br>
