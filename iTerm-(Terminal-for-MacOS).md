@@ -21,12 +21,15 @@
 - cat >test_file.txt - create a file named test_file.txt and let you edit it (to quit editing click ctrl+c)
 <br>
 
-- cd ~/.ssh/ - an example for moving to .ssh directory
-- cd - going up in the directory hierarchy
+- more file_name - displays the contents of the file one screen at a time for large files (space - move to the next page ; b - go back to the previous page ; q - go back to the command prompt)
 <br>
 
 - tail {file-name} - shows the end of the file (usually .log file). 'cat' command shows all the file
 - tail -f {file-name} - show the current content that being written to the specified file
+<br>
+
+- cd ~/.ssh/ - an example for moving to .ssh directory
+- cd - going up in the directory hierarchy
 <br>
 
 - find . -name thisfile.txt - search thisfile.txt in current and sub-directories
