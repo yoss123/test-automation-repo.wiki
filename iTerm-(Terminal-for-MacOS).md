@@ -1,3 +1,4 @@
+- To open new tab in the terminal: command+t or right-click and select 'new tab'
 
 - vim {file-name} - edit the file
 - click on 'i' to edit the file
