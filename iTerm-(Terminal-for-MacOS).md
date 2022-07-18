@@ -39,4 +39,5 @@
 <br>
 
 - pwd - prints the current working directory path, starting from the root ( / )
+- whoami - displays the username of the current user
 - rm {file-name} - deletes the specified file
