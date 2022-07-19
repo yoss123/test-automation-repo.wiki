@@ -46,6 +46,7 @@
 - rm {file-name} - deletes the specified file
 <br>
 
-- scp remote_username@10.10.0.2:/remote/directory/file_name_to_copy (for example: scp yossid@dev:./ob_deploy/ansible_dev_deploy_4.log) - copy a file from remote machine to local machine
+- scp remote_username@10.10.0.2:/remote/directory/file_name_to_copy - copy a file from remote machine to local machine
+- for example: scp yossid@dev:./ob_deploy/ansible_dev_deploy_4.log
 - To see the path of the file copied to the local machine: pwd
 - To open the directory of the copied file: open .
