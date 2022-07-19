@@ -50,3 +50,5 @@
 - for example: scp yossid@dev:./ob_deploy/ansible_dev_deploy_4.log
 - To see the path of the file copied to the local machine: pwd
 - To open the directory of the copied file: open .
+- for example: yossidahan@C02F83SDMD6P-YD dev_machine % pwd
+- will result: /Users/yossidahan/src/ownbackup/scripts/dev_machine
