@@ -37,6 +37,7 @@
 - find . -name thisfile.txt - search thisfile.txt in current and sub-directories
 - find /home -name *.jpg - Look for all .jpg files in the /home and directories below it
 - To see more 'find' options look in the next link: https://www.plesk.com/blog/various/find-files-in-linux-via-command-line/
+- which file_name - used to locate the executable file associated with the given command by searching it in the path environment variable
 <br>
 
 - alias - shows a list of defined aliases on your profile
