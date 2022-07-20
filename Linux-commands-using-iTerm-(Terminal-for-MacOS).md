@@ -18,6 +18,7 @@
 <br>
 
 - cat {file-name} - view the content of the file
+- cat -n {file-name} - view the content of the file and number each line in the output
 - cat >test_file.txt - create a file named test_file.txt and let you edit it (to quit editing click ctrl+c)
 <br>
 
