@@ -1,0 +1,3 @@
+- git clone - It's simply a duplicate of another repository
+- git pull
+- git fetch
