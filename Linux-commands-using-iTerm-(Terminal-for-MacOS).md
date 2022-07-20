@@ -22,6 +22,7 @@
 <br>
 
 - more file_name - displays the contents of the file one screen at a time for large files (space - move to the next page ; b - go back to the previous page ; q - go back to the command prompt)
+- less file_name - similar to more with few differences: it's show in the prompt the file name instead of the percentage of the part of the file we're currently viewing ; It let us search specific text pattern in the file
 <br>
 
 - tail {file-name} - shows the end of the file (usually .log file). 'cat' command shows all the file
