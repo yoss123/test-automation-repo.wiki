@@ -15,6 +15,7 @@
 
 - ls - list down the files and sub-directories within your current directory
 - ls -lh {file-name} - show info about the specified file
+- ls -a - show all files including the hidden files (those that starts with .fileName)
 <br>
 
 - cat {file-name} - view the content of the file
