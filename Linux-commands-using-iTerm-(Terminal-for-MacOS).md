@@ -66,6 +66,7 @@ Host dev
 <br>
 
 - grep 'word' filename - Search any line that contains the word in filename
+- grep --color 'word' filename - Search any line that contains the word in filename and display the line with the search-pattern in red
 - grep -i 'bar' file1 - Perform a case-insensitive search for the word ‘bar’
 - grep -R 'httpd' . - Look for all files in the current directory and in all of its subdirectories in Linux for the word ‘httpd’
 - grep -c 'nixcraft' frontpage.md - Search and display the total number of times that the string ‘nixcraft’ appears in a file named frontpage.md
