@@ -46,7 +46,7 @@ sudo installer -pkg AWSCLIV2.pkg -target /
 <br>
 
 - cd ~/.ssh/ - an example for moving to .ssh directory
-- cd - going up in the directory hierarchy
+- cd - going back to the home directory (you can verify it by running pwd command)
 <br>
 
 - find . -name thisfile.txt - search thisfile.txt in current and sub-directories
