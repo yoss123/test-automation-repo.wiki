@@ -70,6 +70,7 @@ Host dev
 - grep -i 'bar' file1 - Perform a case-insensitive search for the word ‘bar’
 - grep -R 'httpd' . - Look for all files in the current directory and in all of its subdirectories in Linux for the word ‘httpd’
 - grep -c 'nixcraft' frontpage.md - Search and display the total number of times that the string ‘nixcraft’ appears in a file named frontpage.md
+- for more grep options review the next link: [https://www.cyberciti.biz/faq/howto-use-grep-command-in-linux-unix/](https://www.cyberciti.biz/faq/howto-use-grep-command-in-linux-unix/)
 <br>
 
 - scp remote_username@10.10.0.2:/remote/directory/file_name_to_copy - copy a file from remote machine to local machine
