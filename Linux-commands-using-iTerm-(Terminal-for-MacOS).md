@@ -57,6 +57,12 @@ sudo installer -pkg AWSCLIV2.pkg -target /
 
 - alias - shows a list of defined aliases on your profile
 - alias shortName="your custom command here" - create a new alias
+- example, to alias my dev machine to dev in my $HOME/.ssh/config you should add the next 3 lines to the config file (while the 3rd line contain my RSA key):
+```linux
+Host dev
+     HostName dev-yossid.own-backup-dev.com
+     IdentityFile ~/.ssh/id_rsa
+```
 <br>
 
 - scp remote_username@10.10.0.2:/remote/directory/file_name_to_copy - copy a file from remote machine to local machine
