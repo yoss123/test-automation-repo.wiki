@@ -1,6 +1,14 @@
 - To open new tab in the terminal: command+t or right-click and select 'new tab'
 <br>
 
+- curl - cURL is a computer software project providing a library and command-line tool for transferring data using various network protocols. The name stands for "Client URL"
+- For example, to Install AWS CLI v2 run the next 2 lines:
+```linux
+curl "https://awscli.amazonaws.com/AWSCLIV2.pkg" -o "AWSCLIV2.pkg"
+sudo installer -pkg AWSCLIV2.pkg -target /
+``` 
+<br>
+
 - vim {file-name} - edit the file
 - click on 'i' to edit the file
 - {esc} + :q! - exit editing the file without saving
