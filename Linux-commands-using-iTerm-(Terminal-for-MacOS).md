@@ -1,6 +1,12 @@
 - To open new tab in the terminal: command+t or right-click and select 'new tab'
 <br>
 
+- pwd - prints the current working directory path, starting from the root ( / )
+- whoami - displays the username of the current user
+- rm {file-name} - deletes the specified file
+- echo $HOME - print the value of the environment variable HOME
+<br>
+
 - curl - cURL is a computer software project providing a library and command-line tool for transferring data using various network protocols. The name stands for "Client URL"
 - For example, to Install AWS CLI v2 run the next 2 lines:
 ```linux
@@ -51,11 +57,6 @@ sudo installer -pkg AWSCLIV2.pkg -target /
 
 - alias - shows a list of defined aliases on your profile
 - alias shortName="your custom command here" - create a new alias
-<br>
-
-- pwd - prints the current working directory path, starting from the root ( / )
-- whoami - displays the username of the current user
-- rm {file-name} - deletes the specified file
 <br>
 
 - scp remote_username@10.10.0.2:/remote/directory/file_name_to_copy - copy a file from remote machine to local machine
