@@ -1,4 +1,4 @@
-- git clone - It's simply a duplicate of another repository
+- git clone git@url/repository-name.git - clone the specified repository to current local directory
 - git pull
 - git fetch
 <br>
