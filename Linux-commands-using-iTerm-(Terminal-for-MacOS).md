@@ -4,6 +4,7 @@
 - pwd - prints the current working directory path, starting from the root ( / )
 - whoami - displays the username of the current user
 - rm {file-name} - deletes the specified file
+- mkdir dir_name - creating new directory under the current one
 - echo $HOME - print the value of the environment variable HOME
 <br>
 
