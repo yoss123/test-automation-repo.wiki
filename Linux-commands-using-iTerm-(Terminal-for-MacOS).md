@@ -77,6 +77,7 @@ Host dev
 - for more grep options review the next link: [https://www.cyberciti.biz/faq/howto-use-grep-command-in-linux-unix/](https://www.cyberciti.biz/faq/howto-use-grep-command-in-linux-unix/)
 <br>
 
+- cp file_to_copy directory_path_to_copy_the_file_to - copy the file from one directory to another on the same local machine
 - scp remote_username@10.10.0.2:/remote/directory/file_name_to_copy - copy a file from remote machine to local machine
 - for example: scp yossid@dev:./ob_deploy/ansible_dev_deploy_4.log
 - To see the path of the file copied to the local machine: pwd
