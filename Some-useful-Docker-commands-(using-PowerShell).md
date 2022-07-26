@@ -1,3 +1,5 @@
+**[Docker Compose](https://docs.docker.com/compose/)** <br>
+is a tool that was developed to help define and share multi-container applications. With Compose, we can create a YAML file to define the services and with a single command, can spin everything up or tear it all down.
 
 **Containers**
 * **docker stop [container-id-1] [container-id-2] [etc.]** - stop the containers with the specified id's
