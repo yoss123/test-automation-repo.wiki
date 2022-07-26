@@ -6,6 +6,8 @@
 - rm {file-name} - deletes the specified file
 - mkdir dir_name - creating new directory under the current one
 - echo $HOME - print the value of the environment variable HOME
+- chmod +x *.sh - add execution privilege for all the files with .sh extension
+- chmod +x * - add execution privilege for all the files in the current directory 
 <br>
 
 - curl - cURL is a computer software project providing a library and command-line tool for transferring data using various network protocols. The name stands for "Client URL"
