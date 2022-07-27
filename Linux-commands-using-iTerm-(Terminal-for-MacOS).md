@@ -6,6 +6,9 @@
 - rm {file-name} - deletes the specified file
 - mkdir dir_name - creating new directory under the current one
 - echo $HOME - print the value of the environment variable HOME
+- appName --version - print the version of the application on the machine
+<br>
+
 - chmod +x *.sh - add execution privilege for all the files with .sh extension
 - chmod +x * - add execution privilege for all the files in the current directory 
 <br>
