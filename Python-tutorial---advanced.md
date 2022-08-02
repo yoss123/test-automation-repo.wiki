@@ -3,5 +3,11 @@ SQLite is a C library that provides a lightweight disk-based database that doesn
 
 A complete tutorial can be found [here](https://docs.python.org/3/library/sqlite3.html)
 
+***
+
+# Pandas DataFrames
+A Pandas DataFrame is a 2 dimensional data structure, like a 2 dimensional array, or a table with rows and columns.
+
+Simple examples can be found [here](https://www.w3schools.com/python/pandas/pandas_dataframes.asp)
 
 ***
