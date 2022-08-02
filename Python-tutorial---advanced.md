@@ -28,4 +28,10 @@ def test_values_in_sqlite(self):
 ```Python
 @pytest.mark.skip(reason="skip this test as it currently fails because of bug JNS-4021")
 ```
+```Python
+    def test_with_exception_validation(self):
 
+        with pytest.raises(Exception) as e_info:
+            x = 1/0
+        assert e_info.typename + ": " + str(e_info.value) == 'ZeroDivisionError: integer division or modulo by zero'
+```
