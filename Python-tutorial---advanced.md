@@ -24,10 +24,18 @@ def test_values_in_sqlite(self):
 
 ***
 
-# Pytest - decorators examples
+# Pytest - fixture
+To learn about fixtures [click here](https://docs.pytest.org/en/6.2.x/fixture.html)
+
+# Pytest - examples
+
+Decorators
 ```Python
-@pytest.mark.skip(reason="skip this test as it currently fails because of bug JNS-4021")
+@pytest.mark.skip(reason="skip this test as it currently fails because of an open bug")
+@pytest.mark.xfail(reason="open bug")
 ```
+
+Exception validation
 ```Python
     def test_with_exception_validation(self):
 
