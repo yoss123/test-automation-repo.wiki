@@ -11,3 +11,7 @@ A Pandas DataFrame is a 2 dimensional data structure, like a 2 dimensional array
 Simple examples can be found [here](https://www.w3schools.com/python/pandas/pandas_dataframes.asp)
 
 ***
+
+# Pytest - decorators examples
+@pytest.mark.skip(reason="skip this test as it currently fails because of bug JNS-4021")
+
