@@ -25,7 +25,7 @@ def test_values_in_sqlite(self):
 ***
 
 # Pytest - fixture
-To learn about fixtures [click here](https://docs.pytest.org/en/6.2.x/fixture.html)
+To learn about fixture [click here](https://docs.pytest.org/en/6.2.x/fixture.html)
 
 # Pytest - examples
 
