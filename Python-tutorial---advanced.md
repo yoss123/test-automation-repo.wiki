@@ -18,7 +18,6 @@ def test_values_in_sqlite(self):
    db_name = '/Users/yossidahan/src/csv_editor/csv-paginator-py/tests/Test.db'
    connection = sqlite3.connect(db_name)
    df = pd.read_sql('select * from columns_status', con=connection)
-
    assert df.iloc[0]['columnName'] == 'b'
 
 ```
