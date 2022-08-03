@@ -28,7 +28,7 @@ def test_values_in_sqlite(self):
 To learn about fixture [click here](https://docs.pytest.org/en/6.2.x/fixture.html)
 
 Example 1 (Fixture by request):
-```Pytest
+```Python
 # contents of test_append.py
 import pytest
 
@@ -66,7 +66,7 @@ def test_string(order, expected_list):
 ```
 
 Example 2 (Fixture without the need to request them -> autouse=True):
-```Pytest
+```Python
 # contents of test_append.py
 import pytest
 
@@ -95,7 +95,7 @@ def test_string_and_int(order, first_entry):
     assert order == [first_entry, 2]
 ```
 
-Example 3:
+Example 3 (scope="module" ; only invoked once per test module (the default is to invoke once per test function)):
 ```Python
 # content of conftest.py
 import pytest
@@ -124,6 +124,23 @@ def test_noop(smtp_connection):
     assert response == 250
     assert 0  # for demo purposes
 ```
+
+**Fixture scopes**
+
+Fixtures are created when first requested by a test, and are destroyed based on their scope:
+
+**function**: the default scope, the fixture is destroyed at the end of the test.
+
+**class**: the fixture is destroyed during teardown of the last test in the class.
+
+**module**: the fixture is destroyed during teardown of the last test in the module.
+
+**package**: the fixture is destroyed during teardown of the last test in the package.
+
+**session**: the fixture is destroyed at the end of the test session.
+
+***
+
 
 # Pytest - examples
 
