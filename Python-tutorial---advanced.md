@@ -244,6 +244,43 @@ def smtp_connection(request):
     smtp_connection.close()
 ```
 
+Example 7 - Use fixtures in classes and modules with usefixtures
+```Python
+# content of conftest.py
+
+import os
+import shutil
+import tempfile
+
+import pytest
+
+
+@pytest.fixture
+def cleandir():
+    old_cwd = os.getcwd()
+    newpath = tempfile.mkdtemp()
+    os.chdir(newpath)
+    yield
+    os.chdir(old_cwd)
+    shutil.rmtree(newpath)
+```
+```Python
+# content of test_setenv.py
+import os
+import pytest
+
+
+@pytest.mark.usefixtures("cleandir")
+class TestDirectoryInit:
+    def test_cwd_starts_empty(self):
+        assert os.listdir(os.getcwd()) == []
+        with open("myfile", "w") as f:
+            f.write("hello")
+
+    def test_cwd_again_starts_empty(self):
+        assert os.listdir(os.getcwd()) == []
+```
+
 ***
 
 
