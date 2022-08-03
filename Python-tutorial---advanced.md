@@ -95,6 +95,36 @@ def test_string_and_int(order, first_entry):
     assert order == [first_entry, 2]
 ```
 
+Example 3:
+```Python
+# content of conftest.py
+import pytest
+import smtplib
+
+
+@pytest.fixture(scope="module")
+# Possible values for scope are: function, class, module, package or session.
+def smtp_connection():
+    return smtplib.SMTP("smtp.gmail.com", 587, timeout=5)
+```
+
+```Python
+# content of test_module.py
+
+
+def test_ehlo(smtp_connection):
+    response, msg = smtp_connection.ehlo()
+    assert response == 250
+    assert b"smtp.gmail.com" in msg
+    assert 0  # for demo purposes
+
+
+def test_noop(smtp_connection):
+    response, msg = smtp_connection.noop()
+    assert response == 250
+    assert 0  # for demo purposes
+```
+
 # Pytest - examples
 
 Decorators
