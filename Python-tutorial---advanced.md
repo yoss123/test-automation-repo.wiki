@@ -140,36 +140,53 @@ Fixtures are created when first requested by a test, and are destroyed based on 
 **session**: the fixture is destroyed at the end of the test session.
 
 
-Example 4 - yield fixtures
+Example 4 - yield fixtures (1. return is swapped out for yield ; 2. Any teardown code for that fixture is placed after the yield)
 ```Python
+from uuid import uuid4
+from urllib.parse import urljoin
+
+from selenium.webdriver import Chrome
 import pytest
 
-from emaillib import Email, MailAdminClient
+from src.utils.pages import LoginPage, LandingPage
+from src.utils import AdminApiClient
+from src.utils.data_types import User
 
 
 @pytest.fixture
-def mail_admin():
-    return MailAdminClient()
+def admin_client(base_url, admin_credentials):
+    return AdminApiClient(base_url, **admin_credentials)
 
 
 @pytest.fixture
-def sending_user(mail_admin):
-    user = mail_admin.create_user()
-    yield user
-    mail_admin.delete_user(user)
+def user(admin_client):
+    _user = User(name="Susan", username=f"testuser-{uuid4()}", password="P4$$word")
+    admin_client.create_user(_user)
+    yield _user
+    admin_client.delete_user(_user)
 
 
 @pytest.fixture
-def receiving_user(mail_admin):
-    user = mail_admin.create_user()
-    yield user
-    mail_admin.delete_user(user)
+def driver():
+    _driver = Chrome()
+    yield _driver
+    _driver.quit()
 
 
-def test_email_received(receiving_user, sending_user):
-    email = Email(subject="Hey!", body="How's it going?")
-    sending_user.send_email(email, receiving_user)
-    assert email in receiving_user.inbox
+@pytest.fixture
+def login(driver, base_url, user):
+    driver.get(urljoin(base_url, "/login"))
+    page = LoginPage(driver)
+    page.login(user)
+
+
+@pytest.fixture
+def landing_page(driver, login):
+    return LandingPage(driver)
+
+
+def test_name_on_landing_page_after_login(landing_page, user):
+    assert landing_page.header == f"Welcome, {user.name}!"
 ```
 
 ***
