@@ -12,7 +12,8 @@
 - Note 2: After pushing my commit to the branch I created, I need to:
 1. Open web browser with the repository in GitLab
 2. Move to the project with the commit changes
-3. (next time doing it - add more steps... sending CR - Candidate Recommendation) 
+3. (next time doing it - add more steps... sending CR - Candidate Recommendation)
+<br>
 
 **Config my git**
 - git config --global user.name "yossi" - config my user name at git to "yossi"
