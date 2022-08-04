@@ -19,3 +19,14 @@
 **Config my git**
 - git config --global user.name "yossi" - config my user name at git to "yossi"
 - git config --global user.email "myemail@google.com" - config my user email to "myemail@google.com"
+<br>
+
+**Misc**
+- git status ; See What Branch You're On
+- git branch ; See local branches
+- git branch -r ; See remote branches
+- git branch -a ; See all local & remote branches
+- git checkout -b my-branch-name ; Create new branch
+- git checkout my-branch-name ; Switch to a Branch In Your Local Repo
+- git push origin --delete my-branch-name ; Delete a remote branch
+- git branch -d my-branch-name ; Delete local branch
