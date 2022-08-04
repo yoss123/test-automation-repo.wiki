@@ -28,5 +28,6 @@
 - git branch -a ; See all local & remote branches
 - git checkout -b my-branch-name ; Create new branch
 - git checkout my-branch-name ; Switch to a Branch In Your Local Repo
+- git merge my-branch-name ; merge another branch into the current branch
 - git push origin --delete my-branch-name ; Delete a remote branch
 - git branch -d my-branch-name ; Delete local branch
