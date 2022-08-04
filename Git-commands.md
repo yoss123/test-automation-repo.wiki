@@ -1,9 +1,17 @@
 - git clone git@url/repository-name.git - clone the specified repository to current local directory
 <br>
 
-- git pull
-- git fetch
-<br>
+To add my code to develop branch:
+- git pull ; to get the latest changes
+- git checkout -b feature/{branch-name} ; creating new branch and checking out into it. branch-name example: jns-4021-unitest-for-demo
+- git add . ; adding the changes to the branch created in the previous step
+- git commit -m "unitest for duplicate field name" ; after running this the changes disappear from the commit window in PyCharm
+- git push ; in case its the 1st push to the branch I'll be asked to run the next command: git push --set-upstream origin feature/{branch-name}
+- Note 1: to undo the last commit changes execute the next command: git reset --soft HEAD~
+- Note 2: After pushing my commit to the branch I created, I need to:
+1. Open web browser with the repository in GitLab
+2. Move to the project with the commit changes
+3. (next time doing it - add more steps... sending CR - Candidate Recommendation) 
 
 - git config --global user.name "yossi" - config my user name at git to "yossi"
 - git config --global user.email "myemail@google.com" - config my user email to "myemail@google.com"
