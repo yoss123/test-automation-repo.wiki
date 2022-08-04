@@ -13,8 +13,7 @@
 1. Open web browser with the repository in GitLab
 2. Move to the project with the commit changes
 3. (next time doing it - add more steps... sending CR - Candidate Recommendation)
-4. After 
-5. After 2 reviewers approved my CR I need to execute the merge
+4. After 2 reviewers approved my CR I need to execute the merge: Click 'Approve' in the Merge request in GitLab and then 'Merge'
 <br>
 
 **Config my git**
