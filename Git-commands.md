@@ -1,7 +1,8 @@
+**Cloning**
 - git clone git@url/repository-name.git - clone the specified repository to current local directory
 <br>
 
-To add my code to develop branch:
+**To add my code to develop branch:**
 - git pull ; to get the latest changes
 - git checkout -b feature/{branch-name} ; creating new branch and checking out into it. branch-name example: jns-4021-unitest-for-demo
 - git add . ; adding the changes to the branch created in the previous step
@@ -13,6 +14,6 @@ To add my code to develop branch:
 2. Move to the project with the commit changes
 3. (next time doing it - add more steps... sending CR - Candidate Recommendation) 
 
-Config my git
+**Config my git**
 - git config --global user.name "yossi" - config my user name at git to "yossi"
 - git config --global user.email "myemail@google.com" - config my user email to "myemail@google.com"
