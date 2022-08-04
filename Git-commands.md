@@ -13,5 +13,6 @@ To add my code to develop branch:
 2. Move to the project with the commit changes
 3. (next time doing it - add more steps... sending CR - Candidate Recommendation) 
 
+Config my git
 - git config --global user.name "yossi" - config my user name at git to "yossi"
 - git config --global user.email "myemail@google.com" - config my user email to "myemail@google.com"
