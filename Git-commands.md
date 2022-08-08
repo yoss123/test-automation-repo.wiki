@@ -13,7 +13,7 @@
 - Note 2: After pushing my commit to the branch I created, I need to:
 1. Open GitLab in the web browser -> click on 'Merge requests' on the left panel
 2. on the top of the page there will be a notification on the push you made to the new branch created. Click on "Create merge request" button under it
-3. On the opened window click on "Create merge request" button
+3. On the opened window click on "Create merge request" button (not a must but you can also add reviewers names)
 4. After 2 reviewers approved my CR I need to execute the merge: Click 'Approve' in the Merge request in GitLab and then 'Merge'
 <br>
 
