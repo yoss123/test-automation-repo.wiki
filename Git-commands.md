@@ -11,9 +11,9 @@
 - git push ; in case its the 1st push to the branch I'll be asked to run the next command: git push --set-upstream origin feature/{branch-name}
 - Note 1: to undo the last commit changes execute the next command: git reset --soft HEAD~
 - Note 2: After pushing my commit to the branch I created, I need to:
-1. Open web browser with the repository in GitLab
-2. Move to the project with the commit changes
-3. (next time doing it - add more steps... sending CR - Candidate Recommendation)
+1. Open GitLab in the web browser -> click on 'Merge requests' on the left panel
+2. on the top of the page there will be a notification on the push you made to the new branch created. Click on "Create merge request" button under it
+3. On the opened window click on "Create merge request" button
 4. After 2 reviewers approved my CR I need to execute the merge: Click 'Approve' in the Merge request in GitLab and then 'Merge'
 <br>
 
