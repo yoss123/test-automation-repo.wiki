@@ -63,4 +63,5 @@ we can also call methods by printing them, for example: dog.bark<br>
 we can skip to the next line with 'n' (like f8 when debugging Java/Python)<br>
 we can step into a function in the current line with 's' (like f9)<br>
 we can continue running until the next breakpoint with 'c' (like f9)<br>
-we can continue running to the end (skipping breakpoints) with 'c!'
+we can continue running to the end (skipping breakpoints) with 'c!'<br>
+To exit the debug mode we simply print "exit()"
