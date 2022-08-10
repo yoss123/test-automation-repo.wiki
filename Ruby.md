@@ -6,8 +6,20 @@ Example 1:
 ```ruby
 # dog.rb
 class Dog
+  def initialize(hunger_level: 0)
+    @hunger_level = hunger_level
+  end
+
   def bark
     "Woof!"
+  end
+
+  def feed
+    @hunger_level = 0
+  end
+
+  def hungery?
+    @hunger_level > 5
   end
 end
 ```
@@ -16,13 +28,39 @@ end
 require 'rspec'
 require_relative './dog'
 
-describe Dog do
-   describe '#bark' do
-      it 'returns the "Woof!"' do
-         dog=Dog.new
-         expect(dog.bark).to eql('Woof!')
+RSpec.describe "Dog" do
+
+  describe '#bark' do
+    it 'returns the "Woof!"' do
+      dog=Dog.new
+      expect(dog.bark).to eql('Woof!')
+    end
+  end
+
+  describe '#feed' do
+    it 'is no longer hungry' do
+      dog_to_feed=Dog.new
+      dog_to_feed.feed
+      expect(dog_to_feed.hungery?).to eql(false)
+    end
+  end
+
+  describe '#hungry?' do
+    context 'when hunger_level is more than 5' do
+      it 'returns true' do
+        hungry_dog= Dog.new(hunger_level: 7)
+        expect(hungry_dog.hungery?).to eql(true)
       end
-   end
+    end
+
+    context 'when hunger_level is 5 or less' do
+      it 'returns false' do
+        not_hungry_dog= Dog.new(hunger_level: 5)
+        expect(not_hungry_dog.hungery?).to eql(false)
+      end
+    end
+  end
+
 end
 ```
 
