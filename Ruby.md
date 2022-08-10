@@ -5,7 +5,7 @@
 Example 1:
 ```Ruby
 ```
-```ruby
+```Ruby
 # dog_spec.rb
 require 'rspec'
 require_relative './dog'
