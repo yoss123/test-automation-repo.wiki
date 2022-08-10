@@ -4,6 +4,7 @@
 
 Example 1:
 ```ruby
+# dog.rb
 class Dog
   def bark
     "Woof!"
