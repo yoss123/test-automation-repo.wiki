@@ -3,9 +3,14 @@
 [RSpec's tutorial](https://www.youtube.com/watch?v=K6RPMhcRICE&list=PLr442xinba86s9cCWxoIH_xq5UE9Wwo4Z)
 
 Example 1:
-```Ruby
+```ruby
+class Dog
+  def bark
+    "Woof!"
+  end
+end
 ```
-```Ruby
+```ruby
 # dog_spec.rb
 require 'rspec'
 require_relative './dog'
