@@ -64,6 +64,21 @@ RSpec.describe "Dog" do
 end
 ```
 
+Example 2:
+```ruby
+describe Thing do
+  let(:thing) { Thing.new }
+  it “does something” do
+    thing.do_something
+  end
+  describe “different case” do
+    let(:thing) { Thing.new(case: "different") }
+    it “does something else” do
+      thing.do_something_else
+    end
+  end
+end
+```
 ### Debugging via terminal (byebug)
 To debug via terminal we need to install byebug with the next command "gem install byebug" running it from the project directory.
 
