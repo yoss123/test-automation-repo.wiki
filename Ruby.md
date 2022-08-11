@@ -1,5 +1,9 @@
 [Ruby's tutorial for beginners](https://www.youtube.com/watch?v=8wZ2ZD--VTk&t=4s)
 
+***
+
+### RSpec
+
 [RSpec's tutorial](https://www.youtube.com/watch?v=K6RPMhcRICE&list=PLr442xinba86s9cCWxoIH_xq5UE9Wwo4Z)
 
 Example 1:
@@ -103,6 +107,9 @@ describe "Array" do
   end
 end
 ```
+
+***
+
 ### Debugging via terminal (byebug)
 To debug via terminal we need to install byebug with the next command "gem install byebug" running it from the project directory.
 
