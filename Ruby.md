@@ -12,6 +12,18 @@
 
 [Getting started with Factory Girl](https://www.rubydoc.info/gems/factory_girl/file/GETTING_STARTED.md)
 
+Example 1:
+```ruby
+factory :user do
+  first_name "Joe"
+  last_name  "Blow"
+  email { "#{first_name}.#{last_name}@example.com".downcase }
+end
+
+create(:user, last_name: "Doe").email
+# => "joe.doe@example.com"
+```
+
 ***
 
 ### RSpec
