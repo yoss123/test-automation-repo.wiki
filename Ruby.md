@@ -8,6 +8,12 @@
 
 ***
 
+### Factory Girl
+
+[Getting started with Factory Girl](https://www.rubydoc.info/gems/factory_girl/file/GETTING_STARTED.md)
+
+***
+
 ### RSpec
 
 [RSpec's tutorial](https://www.youtube.com/watch?v=K6RPMhcRICE&list=PLr442xinba86s9cCWxoIH_xq5UE9Wwo4Z)
