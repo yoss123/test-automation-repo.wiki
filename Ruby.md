@@ -64,7 +64,7 @@ RSpec.describe "Dog" do
 end
 ```
 
-Example 2:
+Example 2: (let())
 ```ruby
 describe Thing do
   let(:thing) { Thing.new }
@@ -75,6 +75,30 @@ describe Thing do
     let(:thing) { Thing.new(case: "different") }
     it “does something else” do
       thing.do_something_else
+    end
+  end
+end
+```
+
+Example 3: (it & specify are same methods)
+```ruby
+# array_spec.rb
+require 'rspec'
+
+describe "Array" do
+
+  describe "with 3 items" do
+    before { @arr = [1,2,3]}
+
+    specify {@arr.should_not be_empty}
+    specify {@arr.count.should eq(3)}
+  end
+
+  describe "Array" do
+    describe "with 3 items" do
+      subject {[1,2,3]}
+
+      it { should_not be_empty}
     end
   end
 end
