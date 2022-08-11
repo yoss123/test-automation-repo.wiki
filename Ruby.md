@@ -2,6 +2,12 @@
 
 ***
 
+### Active record as an ORM (Object Relational Mapping) framework
+
+[Active Record basics tutorial](https://guides.rubyonrails.org/active_record_basics.html)
+
+***
+
 ### RSpec
 
 [RSpec's tutorial](https://www.youtube.com/watch?v=K6RPMhcRICE&list=PLr442xinba86s9cCWxoIH_xq5UE9Wwo4Z)
