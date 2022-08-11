@@ -8,9 +8,11 @@
 
 ***
 
-### Factory Girl
+### FactoryGirl (earlier version of FactoryBot)
 
 [Getting started with Factory Girl](https://www.rubydoc.info/gems/factory_girl/file/GETTING_STARTED.md)
+
+On October 24th, 2017 the ThoughtBot team renamed their popular Ruby testing library **FactoryGirl** to **FactoryBot**.
 
 Example 1:
 ```ruby
