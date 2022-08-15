@@ -35,6 +35,29 @@ Example 1 - stubbing the result of a method
 allow(SomeObject).to receive(:SomeObject_method).and_return(return_value_to_stub)
 # The 'SomeObject_method' method won't be executed (for example, if we want to bypass the call for REST API executed in that method),
 # instead it will return 'return_value_to_stub'
+# The code that will follow the above code will return 'return_value_to_stub' every time we call 'SomeObject.SomeObject_method' (mocking)
+```
+
+Example 2 - stubbing the result of a method + asserting that this method was called in the test 
+```ruby
+describe SomeObjectToTest do
+  context 'validtion' do
+
+    let!(:command) do
+      SomeObjectToTest.new
+    end
+
+    before(:each) do
+      # The next 'expect' is validating that 'SomeObject_method' is being called only once
+      expect(SomeObject).to receive(:SomeObject_method).exactly(1).times.and_return(return_value_to_stub)
+      command.execute # while this execute method is calling SomeObject_method
+    end
+
+    it 'disables account sso' do
+      # running some test here
+    end
+  end
+end
 ```
 
 ***
