@@ -136,6 +136,16 @@ end
 
 ***
 
+### RSpec - mocks
+
+Example 1 - stubbing the result of a method
+```ruby
+allow(SomeObject).to receive(:some_method_of_the_object_to_stub).and_return(the_return_value_we_want_to_stub)
+# The 'some_method_of_the_object_to_stub' method won't be executed (for example, if we want to bypass the call for REST API executed in that method), instead it will return true (or any other object or value) 
+```
+
+***
+
 ### Debugging via terminal (byebug)
 To debug via terminal we need to install byebug with the next command "gem install byebug" running it from the project directory.
 
