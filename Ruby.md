@@ -28,6 +28,17 @@ create(:user, last_name: "Doe").email
 
 ***
 
+### RSpec - mocks
+
+Example 1 - stubbing the result of a method
+```ruby
+allow(SomeObject).to receive(:SomeObject_method).and_return(return_value_to_stub)
+# The 'SomeObject_method' method won't be executed (for example, if we want to bypass the call for REST API executed in that method),
+# instead it will return 'return_value_to_stub'
+```
+
+***
+
 ### RSpec
 
 [RSpec's tutorial](https://www.youtube.com/watch?v=K6RPMhcRICE&list=PLr442xinba86s9cCWxoIH_xq5UE9Wwo4Z)
@@ -132,16 +143,6 @@ describe "Array" do
     end
   end
 end
-```
-
-***
-
-### RSpec - mocks
-
-Example 1 - stubbing the result of a method
-```ruby
-allow(SomeObject).to receive(:some_method_of_the_object_to_stub).and_return(the_return_value_we_want_to_stub)
-# The 'some_method_of_the_object_to_stub' method won't be executed (for example, if we want to bypass the call for REST API executed in that method), instead it will return true (or any other object or value) 
 ```
 
 ***
