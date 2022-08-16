@@ -168,6 +168,49 @@ describe "Array" do
 end
 ```
 
+Example 4 (before & after):
+```ruby
+describe "Examples" do
+
+  context 'before and after example' do
+
+    before(:all) do
+      puts "before ALL print"
+    end
+
+    before(:each) do
+      puts "before EACH print"
+    end
+
+    it '1st print' do
+      puts "1st test print"
+    end
+
+    it '2nd print' do
+      puts "2nd test print"
+    end
+
+    after(:all) do
+      puts "after ALL print"
+    end
+
+    after(:each) do
+      puts "after EACH print"
+    end
+  end
+end
+```
+```bash
+before ALL print
+before EACH print
+1st test print
+after EACH print
+.before EACH print
+2nd test print
+after EACH print
+.after ALL print
+```
+
 ***
 
 ### The difference between let and let!
