@@ -59,7 +59,7 @@ describe SomeObjectToTest do
   end
 end
 ```
-Example 3 (stub_const):
+Example 3 (stub_const - [sample_1](https://relishapp.com/rspec/rspec-mocks/v/2-11/docs/stubbing-constants/stub-defined-constant) ; [sample_2](https://relishapp.com/rspec/rspec-mocks/v/2-11/docs/stubbing-constants)):
 ```ruby
 # sample_1.rb => all tests are passing
 FOO = 7
