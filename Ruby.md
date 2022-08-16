@@ -211,6 +211,41 @@ after EACH print
 .after ALL print
 ```
 
+Example 5 (shared_examples & it_behaves_like):
+```ruby
+require "set"
+
+RSpec.shared_examples "a collection object" do
+  describe "<<" do
+    it "adds objects to the end of the collection" do
+      collection << 1
+      collection << 2
+      puts "Collection of type " + collection.class.to_s + " elements are: " + collection.to_s
+      expect(collection.to_a).to match_array([1, 2])
+    end
+  end
+end
+
+RSpec.describe Array do
+  it_behaves_like "a collection object" do
+    puts "In it_behaves_like a collection object with an Array"
+    let(:collection) { Array.new }
+  end
+end
+
+RSpec.describe Set do
+  it_behaves_like "a collection object" do
+    puts "In it_behaves_like a collection object with a Set"
+    let(:collection) { Set.new }
+  end
+end
+```
+```bash
+In it_behaves_like a collection object with an Array
+In it_behaves_like a collection object with a Set
+Collection of type Array elements are: [1, 2]
+.Collection of type Set elements are: #<Set: {1, 2}>
+```
 ***
 
 ### The difference between let and let!
