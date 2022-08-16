@@ -59,6 +59,43 @@ describe SomeObjectToTest do
   end
 end
 ```
+Example 3 (stub_const):
+```ruby
+# sample_1.rb => all tests are passing
+FOO = 7
+
+describe "stubbing FOO" do
+  it "can stub FOO with a different value" do
+    stub_const("FOO", 5)
+    FOO.should eq(5)
+  end
+
+  it "restores the stubbed constant when the example completes" do
+    FOO.should eq(7)
+  end
+end
+```
+```ruby
+# sample_2.rb
+class CardDeck
+  SUITS = [:Spades, :Diamonds, :Clubs, :Hearts]
+  NUM_CARDS = 52
+end
+
+fake_class = Class.new
+stub_const("CardDeck", fake_class)
+CardDeck # => fake_class
+CardDeck::SUITS # => raises uninitialized constant error
+CardDeck::NUM_CARDS # => raises uninitialized constant error
+
+stub_const("CardDeck", fake_class, :transfer_nested_constants => true)
+CardDeck::SUITS # => [:Spades, :Diamonds, :Clubs, :Hearts]
+CardDeck::NUM_CARDS # => 52
+
+stub_const("CardDeck", fake_class, :transfer_nested_constants => [:SUITS])
+CardDeck::SUITS # => [:Spades, :Diamonds, :Clubs, :Hearts]
+CardDeck::NUM_CARDS # => raises uninitialized constant error
+```
 
 ***
 
@@ -247,43 +284,7 @@ Collection of type Array elements are: [1, 2]
 .Collection of type Set elements are: #<Set: {1, 2}>
 ```
 
-Example 6 (stub_const):
-```ruby
-# sample_1.rb => all tests are passing
-FOO = 7
 
-describe "stubbing FOO" do
-  it "can stub FOO with a different value" do
-    stub_const("FOO", 5)
-    FOO.should eq(5)
-  end
-
-  it "restores the stubbed constant when the example completes" do
-    FOO.should eq(7)
-  end
-end
-```
-```ruby
-# sample_2.rb
-class CardDeck
-  SUITS = [:Spades, :Diamonds, :Clubs, :Hearts]
-  NUM_CARDS = 52
-end
-
-fake_class = Class.new
-stub_const("CardDeck", fake_class)
-CardDeck # => fake_class
-CardDeck::SUITS # => raises uninitialized constant error
-CardDeck::NUM_CARDS # => raises uninitialized constant error
-
-stub_const("CardDeck", fake_class, :transfer_nested_constants => true)
-CardDeck::SUITS # => [:Spades, :Diamonds, :Clubs, :Hearts]
-CardDeck::NUM_CARDS # => 52
-
-stub_const("CardDeck", fake_class, :transfer_nested_constants => [:SUITS])
-CardDeck::SUITS # => [:Spades, :Diamonds, :Clubs, :Hearts]
-CardDeck::NUM_CARDS # => raises uninitialized constant error
-```
 ***
 
 ### The difference between let and let!
@@ -319,6 +320,7 @@ describe "GetTime" do
   end
 end
 ```
+
 ***
 
 ### Debugging via terminal (byebug)
