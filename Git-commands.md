@@ -23,6 +23,7 @@
 <br>
 
 **Misc**
+- git checkout -- {file_path} ; rollback changes locally (before commit)
 - git status ; See What Branch You're On
 - git branch ; See local branches
 - git branch -r ; See remote branches
