@@ -9,6 +9,11 @@
 - git merge develop
 <br>
 
+**stash**
+- git stash ; recording asside all the local changes that I didn't commit
+- git stash pop ; restoring all the recorded local changes from the 'git stash' command
+<br>
+
 **To add my code to develop branch:**
 - git pull ; to get the latest changes
 - git checkout -b feature/{branch-name} ; creating new branch and checking out into it. branch-name example: jns-4021-unitest-for-demo
