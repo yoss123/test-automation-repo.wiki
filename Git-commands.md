@@ -35,13 +35,14 @@
 <br>
 
 **Misc**
-- git checkout -- {file_path} ; rollback changes locally (before commit)
 - git status ; See What Branch You're On
 - git branch ; See local branches
 - git branch -r ; See remote branches
 - git branch -a ; See all local & remote branches
 - git checkout -b my-branch-name ; Create new branch
 - git checkout my-branch-name ; Switch to a Branch In Your Local Repo
+- git checkout -- {file_path} ; rollback local changes that wasn't committed yet
 - git merge my-branch-name ; merge another branch into the current branch
 - git push origin --delete my-branch-name ; Delete a remote branch
 - git branch -d my-branch-name ; Delete local branch
+- git reset --hard origin/develop ; reset local branch to remote branch (delete all local changes done on develop branch)
