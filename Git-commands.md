@@ -2,6 +2,13 @@
 - git clone git@url/repository-name.git - clone the specified repository to current local directory
 <br>
 
+**Merging develop branch to my branch**
+- git checkout develop
+- git pull
+- git checkout {my branch name}
+- git merge develop
+<br>
+
 **To add my code to develop branch:**
 - git pull ; to get the latest changes
 - git checkout -b feature/{branch-name} ; creating new branch and checking out into it. branch-name example: jns-4021-unitest-for-demo
