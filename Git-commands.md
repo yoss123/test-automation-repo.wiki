@@ -10,7 +10,7 @@
 <br>
 
 **stash**
-- git stash ; recording asside all the local changes that I didn't commit
+- git stash ; recording aside all the local changes that I didn't commit (sometime those local changes prevent us from running 'git pull')
 - git stash pop ; restoring all the recorded local changes from the 'git stash' command
 <br>
 
