@@ -1,3 +1,12 @@
+# Python Debugging With Pdb
+
+On the head of the file put 'import pdb' and in the code add 'pdb.set_trace()' as your breakpoint in the code.
+
+When the code stops where you put the breakpoint use the next commands to debug your code:
+- n ; Continue execution until the next line in the current function is reached
+
+***
+
 # SQLite (sqlite3)
 SQLite is a C library that provides a lightweight disk-based database that doesn’t require a separate server process and allows accessing the database using a nonstandard variant of the SQL query language. Some applications can use SQLite for internal data storage. It’s also possible to prototype an application using SQLite and then port the code to a larger database such as PostgreSQL or Oracle.
 
