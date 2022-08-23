@@ -20,20 +20,10 @@ Tools → Import Trusted Certificate → pick up the cert.der → Save<br>
 * Be sure you import the certificate to the JDK you are working on (in case you have more than one JDK installation on your machine)
 
 ### Code to add before executing the http request
-'''pyhon
+```pyhon
 class TestClassForEducation:
 
     def test_1(self):
-        print("test_1 log print")
-        print("text_of_member_param_1")
-        print(self.member)
-        assert 7==7
-
-    def test_2(self):
-        print("test_2 log print")
-        assert 6 == 6
-
-    def test_3(self):
         proxy = "http://127.0.0.1:8080/"
         os.environ["http_proxy"] = proxy
         os.environ["HTTP_PROXY"] = proxy
@@ -54,4 +44,4 @@ class TestClassForEducation:
 
         # extracting data in json format
         data = r.json()
-'''
+```
