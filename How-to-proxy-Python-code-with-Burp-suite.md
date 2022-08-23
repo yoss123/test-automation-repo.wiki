@@ -6,6 +6,9 @@ Proxy → Options → Proxy Listener → Add <br>
 Set IP: 127.0.0.1 <br>
 Set port: 8080 (or any other not used port from the list of not well-known ports)
 
+<img width="1044" alt="Screen_burp_1" src="https://user-images.githubusercontent.com/37587365/186149031-1eb2c703-18b7-4568-a726-df3d1f3c7287.png">
+
+
 ### HTTPS traffic. Configure CA certificate
 1. [Obtain the certificate as explained here](https://portswigger.net/burp/documentation/desktop/external-browser-config/certificate)<br>
 Basically it says that you need to download the cacert.der certificate file from [http://burpsuite](http://burpsuite) to install it later using the KeyStore Explorer:<br>
