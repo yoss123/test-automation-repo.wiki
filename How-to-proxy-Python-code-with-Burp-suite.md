@@ -18,3 +18,40 @@ To download the certificate, open Burp -> Proxy -> Intercept -> "Open browser" ;
 Run the KeyStore Explorer (as administrator) → File → Open Special → Open CA Certificates (%JAVA_HOME%\lib\security\cacerts)<br>
 Tools → Import Trusted Certificate → pick up the cert.der → Save<br>
 * Be sure you import the certificate to the JDK you are working on (in case you have more than one JDK installation on your machine)
+
+### Code to add before executing the http request
+'''pyhon
+class TestClassForEducation:
+
+    def test_1(self):
+        print("test_1 log print")
+        print("text_of_member_param_1")
+        print(self.member)
+        assert 7==7
+
+    def test_2(self):
+        print("test_2 log print")
+        assert 6 == 6
+
+    def test_3(self):
+        proxy = "http://127.0.0.1:8080/"
+        os.environ["http_proxy"] = proxy
+        os.environ["HTTP_PROXY"] = proxy
+        os.environ["https_proxy"] = proxy
+        os.environ["HTTPS_PROXY"] = proxy
+        # os.environ["REQUESTS_CA_BUNDLE"] = “/path / to / cert / cacert.pem”
+
+        URL = "http://maps.googleapis.com/maps/api/geocode/json"
+
+        # location given here
+        location = "delhi technological university"
+
+        # defining a params dict for the parameters to be sent to the API
+        PARAMS = {'address': location}
+
+        # sending get request and saving the response as response object
+        r = requests.get(url=URL, params=PARAMS)
+
+        # extracting data in json format
+        data = r.json()
+'''
