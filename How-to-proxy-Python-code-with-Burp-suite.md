@@ -48,3 +48,11 @@ class TestClassForEducation:
         # extracting data in json format
         data = r.json()
 ```
+
+***
+
+### Troubleshooting
+1. When running the above code then getting the next error:
+requests.exceptions.ProxyError: HTTPConnectionPool(host='127.0.0.1', port=3001): Max retries exceeded with url: http://maps.googleapis.com/maps/api/geocode/json?address=delhi+technological+university (Caused by ProxyError('Cannot connect to proxy.', NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7f906de29fd0>: Failed to establish a new connection: [Errno 61] Connection refused')))
+
+Make sure that the port specified in the proxy code is the same as the port set in the burp proxy
