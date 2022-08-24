@@ -2,8 +2,13 @@
 
 On the head of the file put 'import pdb' and in the code add 'pdb.set_trace()' as your breakpoint in the code.
 
+You can also add in one line 'import pdb; pdb.set_trace()' where you want the breakpoint.
+
+When running the test add the option --pdb. for example: pytest test_case.py --pdb
+
 When the code stops where you put the breakpoint use the next commands to debug your code:
 - n ; Continue execution until the next line in the current function is reached
+- c ; run to the end without stopping
 
 ***
 
