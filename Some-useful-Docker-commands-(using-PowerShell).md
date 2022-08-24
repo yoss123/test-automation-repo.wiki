@@ -2,6 +2,8 @@
 is a tool that was developed to help define and share multi-container applications. With Compose, we can create a YAML file to define the services and with a single command, can spin everything up or tear it all down.
 
 **Containers**
+* **docker exec -it {container_name_to_connect_to} /bin/sh** ; For example, docker exec -it ob_db /bin/sh ; Open terminal session with the docker container. 
+
 * **docker stop [container-id-1] [container-id-2] [etc.]** - stop the containers with the specified id's
 <br> Also kill the processes in those containers
 
