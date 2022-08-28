@@ -2,6 +2,10 @@
 - git clone git@url/repository-name.git - clone the specified repository to current local directory
 <br>
 
+**Adding new file to repository**
+- git add {file_name_to_add}
+<br>
+
 **Merging develop branch to my branch**
 - git checkout develop
 - git pull
