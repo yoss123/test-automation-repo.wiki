@@ -11,6 +11,7 @@
 - git pull // Update the develop branch with recent changes
 - git checkout {my branch name} // Moving to my branch
 - git merge develop // Merging the updated develop branch to my branch
+- git push // push the merged branch to the repository ; Triggers pipeline run
 <br>
 
 **stash**
