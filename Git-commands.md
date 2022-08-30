@@ -8,9 +8,9 @@
 
 **Merging develop branch to my branch**
 - git checkout develop
-- git pull
-- git checkout {my branch name}
-- git merge develop
+- git pull // Update the develop branch with recent changes
+- git checkout {my branch name} // Moving to my branch
+- git merge develop // Merging the updated develop branch to my branch
 <br>
 
 **stash**
