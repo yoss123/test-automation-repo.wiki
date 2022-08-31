@@ -1,3 +1,16 @@
+**Adding aliases**
+- cat ~/.gitconfig // To see what the file contains
+- vim ~/.gitconfig // To edit the file
+- Add the alias, for example, co=checkout, and save the changes ("i" -> esc -> ":wq"+enter)
+```bush
+[user]
+	name = Yossi Dahan
+	email = yossi.dahan@ownbackup.com
+[alias]
+ 	co=checkout
+```
+- Test the alias by running it
+
 **Cloning**
 - git clone git@url/repository-name.git - clone the specified repository to current local directory
 <br>
