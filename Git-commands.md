@@ -35,7 +35,7 @@
 **To add my code to develop branch:**
 - git pull ; to get the latest changes
 - git checkout -b feature/{branch-name} ; creating new branch and checking out into it. branch-name example: jns-4021-unitest-for-demo
-- git add . ; adding ALL the changes to the branch created in the previous step
+- git add . ; adding **ALL** the changes to the branch created in the previous step
 - git add sepcific-file-path-to-commit ; Adding a specific file to the branch that will be committed when we'll run the git commit command
 - git commit -m "commit message" ; after running this the changes disappear from the commit window in PyCharm
 - git push ; in case its the 1st push to the branch I'll be asked to run the next command: git push --set-upstream origin feature/{branch-name}
