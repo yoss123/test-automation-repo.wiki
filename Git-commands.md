@@ -63,4 +63,5 @@
 - git merge my-branch-name ; merge another branch into the current branch
 - git push origin --delete my-branch-name ; Delete a remote branch
 - git branch -d my-branch-name ; Delete local branch
+- git reset --soft HEAD~1 ; Undo last Git Commit (you then can see all the committed files under the 'Changes' in the Git section of the IDE) 
 - git reset --hard origin/develop ; reset local branch to remote branch (delete all local changes done on develop branch)
