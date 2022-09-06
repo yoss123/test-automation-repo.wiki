@@ -295,6 +295,26 @@ class TestDirectoryInit:
         assert os.listdir(os.getcwd()) == []
 ```
 
+Example 8 - using test parameters
+```python
+import pytest
+
+class TestCompare:
+    
+    @pytest.mark.parametrize(
+        "a,b,c,d",
+        [
+            pytest.param("1","2","3","4",id="params_set_number_1"),
+            pytest.param("5","6","7","8",id="params_set_number_2")
+        ]
+    )
+    def test_compare_job(self,a,b,c,d):
+        print("a=" + a)
+        print("b=" + b)
+        print("c=" + c)
+        print("d=" + d)
+```
+
 ***
 
 
