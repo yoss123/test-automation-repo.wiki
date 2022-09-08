@@ -1,3 +1,7 @@
+- To search in the command history: history
+- To search a command in the history: history | grep command_to_search_in_hostory
+<br>
+
 - To open new tab in the terminal: command+t or right-click and select 'new tab'
 <br>
 
