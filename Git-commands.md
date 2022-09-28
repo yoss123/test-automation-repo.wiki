@@ -1,4 +1,5 @@
-In order to validate that GIT is installed in our machine, we can run "git --version" command
+In order to validate that GIT is installed in our machine, we can run "git --version" command.
+
 In order to run git commands on a repository, we first need to move to that repository directory in our local machine via a terminal
 
 **Adding aliases**
