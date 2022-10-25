@@ -37,7 +37,9 @@ In order to run git commands on a repository, we first need to move to that repo
 <br>
 
 **To add my code to develop branch:**
+- git stash ; save aside files with changes
 - git pull ; to get the latest changes
+- git stash pop ; return the files that were saved aside with stash command
 - git checkout -b feature/{branch-name} ; creating new branch and checking out into it. branch-name example: jns-4021-unitest-for-demo
 - git add . ; adding **ALL** the changes to the branch created in the previous step
 - git add sepcific-file-path-to-commit ; Adding a specific file to the branch that will be committed when we'll run the git commit command
