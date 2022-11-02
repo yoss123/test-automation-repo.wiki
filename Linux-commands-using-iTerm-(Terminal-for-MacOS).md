@@ -1,3 +1,7 @@
+- top - Check memory and CPU usage
+- df - displays the amount of disk space available on the filesystem with each file name's argument (-h present it in GB)
+<br>
+
 - To search in the command history: history
 - To search a command in the history: history | grep command_to_search_in_hostory
 <br>
