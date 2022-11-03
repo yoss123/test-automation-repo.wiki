@@ -1,4 +1,5 @@
 - top - Check memory and CPU usage
+- htop - While top focuses on the processes that consume the most system resources, htop shows all running processes
 - df - displays the amount of disk space available on the filesystem with each file name's argument (-h present it in GB)
 <br>
 
