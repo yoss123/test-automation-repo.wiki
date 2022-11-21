@@ -2,6 +2,10 @@ In order to validate that GIT is installed in our machine, we can run "git --ver
 
 In order to run git commands on a repository, we first need to move to that repository directory in our local machine via a terminal. For example, /Users/yossidahan/src/{repository-name}
 
+**Checkout to remote branch**
+1. git fetch
+2. git checkout {remote_branch_name}
+
 **Adding aliases**
 - cat ~/.gitconfig // To see what the file contains
 - vim ~/.gitconfig // To edit the file
