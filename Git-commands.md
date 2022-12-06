@@ -75,3 +75,8 @@ In order to run git commands on a repository, we first need to move to that repo
 - git branch -d my-branch-name ; Delete local branch
 - git reset --soft HEAD~1 ; Undo last Git Commit (you then can see all the committed files under the 'Changes' in the Git section of the IDE) 
 - git reset --hard origin/develop ; reset local branch to remote branch (delete all local changes done on develop branch)
+<br>
+
+**Force pull on a branch**
+- git fetch --all
+- git reset --hard origin/master
