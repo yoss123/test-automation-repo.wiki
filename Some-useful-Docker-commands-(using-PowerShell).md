@@ -11,6 +11,9 @@ is a tool that was developed to help define and share multi-container applicatio
 <br>Another way is to click on the Docker Desktop icon on the task bar
 
 * **docker container logs [container-id]** - show the logs of a container
+OR
+docker ps - to see the containers names
+docker logs {container_name}
 
 * **docker container inspect [container-id]** - show detailed information on a container
 
