@@ -10,9 +10,9 @@ is a tool that was developed to help define and share multi-container applicatio
 * **docker ps** OR **docker container ls** - List the containers that are currently running
 <br>Another way is to click on the Docker Desktop icon on the task bar
 
-* **docker container logs [container-id]** - show the logs of a container
-OR
-docker ps - to see the containers names
+* **docker container logs [container-id]** - show the logs of a container<br>
+OR<br>
+docker ps - to see the containers names<br>
 docker logs {container_name}
 
 * **docker container inspect [container-id]** - show detailed information on a container
