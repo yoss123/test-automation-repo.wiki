@@ -1,5 +1,6 @@
 **[Docker Compose](https://docs.docker.com/compose/)** <br>
-is a tool that was developed to help define and share multi-container applications. With Compose, we can create a YAML file to define the services and with a single command, can spin everything up or tear it all down.
+is a tool that was developed to help define and share multi-container applications. With Compose, we can create a YAML file to define the services and with a single command, can spin everything up or tear it all down.<br>
+* **brew install docker-compose** - install/update docker-compose
 
 **How to release docker volumes**
 * **docker volume ls** - list the docker volumes on the machine
