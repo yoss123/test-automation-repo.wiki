@@ -2,12 +2,12 @@
 is a tool that was developed to help define and share multi-container applications. With Compose, we can create a YAML file to define the services and with a single command, can spin everything up or tear it all down.<br>
 * **brew install docker-compose** - install/update docker-compose
 
-**Colima**
+**Colima (Open source alternative for Docker Desktop)**
 * **brew install colima** - install the colima on the machine
 * **colima list** - list the configuration the colima is running on (CPU, mem, Arch etc.)
 * **colima template** - enable to edit the colima list configuration (for example, to change the number of CPU the colima is running on)
 * **colima delete** - delete the current colima installation
-* **colima start** - ???
+* **colima start/stop** - start/stop the colima (equivalent for starting/stoping docker desktop)
 
 **How to release docker volumes**
 * **docker volume ls** - list the docker volumes on the machine
