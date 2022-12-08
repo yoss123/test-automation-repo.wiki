@@ -3,7 +3,9 @@ is a tool that was developed to help define and share multi-container applicatio
 * **brew install docker-compose** - install/update docker-compose
 
 **Colima**
+* **brew install colima** - install the colima on the machine
 * **colima list** - list the configuration the colima is running on (CPU, mem, Arch etc.)
+* **colima template** - enable to edit the colima list configuration (for example, to change the number of CPU the colima is running on)
 * **colima delete** - delete the current colima installation
 * **colima start** - ???
 
