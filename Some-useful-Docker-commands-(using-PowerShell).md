@@ -10,7 +10,7 @@ is a tool that was developed to help define and share multi-container applicatio
 * **colima start/stop** - start/stop the colima (equivalent for starting/stoping docker desktop)
 
 **How to release docker volumes**
-* To learn more about cleaning docker resources (images, containers, volumes etc.) review the docker documentation [here](https://docs.docker.com/config/pruning/)
+* To learn more about cleaning docker resources (images, containers, volumes) review the docker documentation [here](https://docs.docker.com/config/pruning/)
 * **docker volume ls** - list the docker volumes on the machine
 * **docker ps** - list the active containers
 * **docker container prune** - remove all active containers
