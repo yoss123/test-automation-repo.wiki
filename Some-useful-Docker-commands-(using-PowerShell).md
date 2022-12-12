@@ -4,6 +4,7 @@ is a tool that was developed to help define and share multi-container applicatio
 
 **Colima (Open source alternative for Docker Desktop)**
 * **brew install colima** - install the colima on the machine
+* **brew uninstall colima** - uninstall colima
 * **colima list** - list the configuration the colima is running on (CPU, mem, Arch etc.)
 * **colima template** - enable to edit the colima list configuration (for example, to change the number of CPU the colima is running on)
 * **colima delete** - delete the current colima installation
