@@ -1,3 +1,5 @@
+- Sudo vi {file_path} - edit a file with root permission
+
 **Shortcuts**
 - control+d - open new window in the current terminal tab
 - control+l - clear the previous text of the current window
