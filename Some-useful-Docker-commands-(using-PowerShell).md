@@ -18,7 +18,9 @@ is a tool that was developed to help define and share multi-container applicatio
 * **docker volume prune** - remove all volumes
 
 **Containers**
-* **docker exec -it {container_name_to_connect_to} /bin/sh** ; For example, docker exec -it ob_db /bin/sh ; Open terminal session with the docker container. 
+* **docker exec -ti {container_name_to_connect_to} bash** ; For example, docker exec -it ob_db bash ; Open terminal session with the docker container. (then you can run ls command, for example)
+
+* **docker exec -ti {container_name_to_connect_to} /bin/sh** ; For example, docker exec -it ob_db /bin/sh ; Open terminal session with the docker container.
 
 * **docker stop [container-id-1] [container-id-2] [etc.]** - stop the containers with the specified id's
 <br> Also kill the processes in those containers
