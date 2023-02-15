@@ -4,6 +4,10 @@
 1. (recommendation) Create directory named 'bin' under home directory to put there all those commands files<br>
 1.1. cd - move to home directory<br>
 1.2. mkdir bin - create directory named 'bin'<br>
+2. Create the file you want to run the commands in<br>
+2.1. Move to bin directory: cd bin<br>
+2.2. vim [file_name] -> i (to move to insert mode) -> write each command in different line -> ESC -> :wq!
+2.3. Test it: [file_name]
 
 **Shortcuts**
 - control+d - open new window in the current terminal tab
