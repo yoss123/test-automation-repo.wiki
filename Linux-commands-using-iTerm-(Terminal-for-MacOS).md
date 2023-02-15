@@ -14,7 +14,8 @@
 2.4. Test the file execution: [file_name]<br>
 3. (optional) create a alias for running the file<br>
 3.1. Edit file the next file: vim .zshrc<br>
-3.2. Add the alias like the next line: alias print_test_alias="cd ~/[dir_path_to_run_from]; /Users/yossidahan/bin/print_test"<br>
+3.2. Add the alias like the next line:<br>
+alias print_test_alias="cd ~/[dir_path_to_run_from]; /Users/yossidahan/bin/print_test"<br>
 3.3. Run the next command to load the changes: source .zshrc<br>
 3.4. Test the alias: print_test_alias<br>
 
