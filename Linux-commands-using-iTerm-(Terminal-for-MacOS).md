@@ -7,7 +7,12 @@
 2. Create the file you want to run the commands in<br>
 2.1. Move to bin directory: cd bin<br>
 2.2. vim [file_name] -> i (to move to insert mode) -> write each command in different line -> ESC -> :wq!<br>
-2.3. Test it: [file_name]<br>
+2.3. Add permissions to the new file to be executed<br>
+2.3.1. To view the permissions of the files under bin directory: ls -lah<br>
+2.3.2. To add execution permission to the created file: chmod a+x [file_name]<br>
+2.4. Test the file execution: [file_name]<br>
+3. (optional) create a alias for running the file
+3.1.  
 
 **Shortcuts**
 - control+d - open new window in the current terminal tab
