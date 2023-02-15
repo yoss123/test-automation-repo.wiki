@@ -1,9 +1,9 @@
 - Sudo vi {file_path} - edit a file with root permission
 
 **Creating file with list of commands**
-1. (recommendation) Create directory named 'bin' under home directory to put there all those commands files
-1.1. cd - move to home directory
-1.2. mkdir bin - create directory named 'bin'
+1. (recommendation) Create directory named 'bin' under home directory to put there all those commands files<br>
+1.1. cd - move to home directory<br>
+1.2. mkdir bin - create directory named 'bin'<br>
 
 **Shortcuts**
 - control+d - open new window in the current terminal tab
