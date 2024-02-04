@@ -27,6 +27,8 @@ alias print_test_alias="cd ~/[dir_path_to_run_from]; /Users/yossidahan/bin/print
 - top - Check memory and CPU usage
 - htop - While top focuses on the processes that consume the most system resources, htop shows all running processes
 - df - displays the amount of disk space available on the filesystem with each file name's argument (-h present it in GB)
+- netstat - (Network Statistics) generates displays that show network status and protocol statistics
+-- example for the command with parameters: netstat -noa | grep <port> | grep <process_id>
 - You can find [here](https://www.scaler.com/topics/how-to-check-cpu-utilization-in-linux/) more info about resources consumption in Linux
 <br>
 
