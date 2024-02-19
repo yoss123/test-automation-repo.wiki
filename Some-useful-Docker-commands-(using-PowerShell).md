@@ -57,7 +57,7 @@ For more commands go to the Docker documentation in the next link:
 https://docs.docker.com/engine/reference/commandline/docker/
 
 **Troubleshooting**
-write /var/lib/docker/tmp/GetImageBlob3091246016: no space left on device
+* write /var/lib/docker/tmp/GetImageBlob3091246016: no space left on device<br>
 2 ways to resolve this:
 1. Increase disk space for docker via Docker desktop
 2. docker system prune --all --force (to do some cleanup)
