@@ -1,3 +1,5 @@
+Great Kubernetes tutorial: https://www.youtube.com/watch?v=s_o8dwzRlu4
+
 Before installing kubectl you need to install Linux on your machine.<br<
 [https://github.com/yoss123/test-automation-repo/wiki/How-to-install-Ubuntu-on-Windows](https://github.com/yoss123/test-automation-repo/wiki/How-to-install-Ubuntu-on-Windows)
 
