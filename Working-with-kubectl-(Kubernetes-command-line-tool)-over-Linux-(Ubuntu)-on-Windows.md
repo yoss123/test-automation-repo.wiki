@@ -10,6 +10,7 @@ kubectl cluster-info <br> <br>
 kubectl get pod <br>
 kubectl apply -f my_first_kube_pod.yaml <br>
 kubectl delete -f my_first_kube_pod.yaml <br>
+kubectl logs nginx-yossi <br>
 
 
 ---------------------- End of course commands -----------------
