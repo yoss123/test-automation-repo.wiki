@@ -4,6 +4,7 @@ Kubernetes documentation: https://kubernetes.io/docs/home/
 
 ---------------------- Course commands -----------------
 
+brew install kubectl <br>
 pip3 install aws <br>
 pip3 install awscli <br>
 aws eks update-kubeconfig --name k8s-training --region us-east-1 <br>
