@@ -14,7 +14,7 @@ kubectl logs nginx-yossi <br>
 
 kubectl get deployment <br>
 kubectl get deployment nginx-yossi -o yaml <br>
-kubectl describe deployment my_first_kube_pod.yaml <br>
+kubectl describe deployment {deployment_name} <br>
 kubectl set image deployments nginx-yossi nginx=nginx:latest <br>
 
 kubectl get rs #rs=replica set<br>
