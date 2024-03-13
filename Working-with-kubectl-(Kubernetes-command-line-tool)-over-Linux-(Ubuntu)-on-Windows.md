@@ -13,6 +13,7 @@ kubectl delete -f my_first_kube_pod.yaml <br>
 kubectl logs nginx-yossi <br>
 
 kubectl get deployment <br>
+kubectl get deployment nginx-yossi -o yaml <br>
 kubectl describe deployment my_first_kube_pod.yaml <br>
 kubectl set image deployments nginx-yossi nginx=nginx:latest <br>
 
