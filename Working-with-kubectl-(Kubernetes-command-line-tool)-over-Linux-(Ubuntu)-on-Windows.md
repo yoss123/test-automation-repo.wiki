@@ -1,5 +1,7 @@
 Great Kubernetes tutorial: https://www.youtube.com/watch?v=s_o8dwzRlu4
 
+Kubernetes documentation: https://kubernetes.io/docs/home/
+
 ---------------------- Course commands -----------------
 
 pip3 install aws <br>
