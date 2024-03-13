@@ -2,7 +2,14 @@ Great Kubernetes tutorial: https://www.youtube.com/watch?v=s_o8dwzRlu4
 
 ---------------------- Course commands -----------------
 
+pip3 install aws
+pip3 install awscli
+aws eks update-kubeconfig --name k8s-training --region us-east-1
+kubectl cluster-info
+
 kubectl get pod
+kubectl apply -f my_first_kube_pod.yaml
+kubectl delete -f my_first_kube_pod.yaml
 
 
 ---------------------- End of course commands -----------------
