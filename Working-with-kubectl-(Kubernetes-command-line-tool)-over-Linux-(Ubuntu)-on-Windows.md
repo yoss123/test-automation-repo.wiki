@@ -24,11 +24,11 @@ kubectl set image deployments nginx-yossi nginx=nginx:latest <br>
 
 kubectl get rs #rs=replica set<br>
 
-# working with namespaces
-kubectl create ns yossi #define a namespace named yossi
-kubectl config set-context --current --namespace=yossi #define a namespace and then I'll see only my resources
-kubectl get deployment -n default #shows all the deployments without taking into account my namespace
-kubectl get svc -n default #shows all the services without taking into account my namespace
+<b>working with namespaces</b>
+kubectl create ns yossi #define a namespace named yossi <br>
+kubectl config set-context --current --namespace=yossi #define a namespace and then I'll see only my resources <br>
+kubectl get deployment -n default #shows all the deployments without taking into account my namespace <br>
+kubectl get svc -n default #shows all the services without taking into account my namespace <br>
 
 kubectl exec -it <pod_name> # get into the pod
 
