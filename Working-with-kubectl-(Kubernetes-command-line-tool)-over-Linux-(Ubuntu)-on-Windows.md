@@ -69,3 +69,7 @@ CD /mnt/[windows_path] - moving from Linux home directory to Windows directory w
 **ls** - used to view the contents of a directory.<br>
 ls -al - will list the files and directories with detailed information like the permissions, size, owner, etc.<br>
 [For more useful Linus commands click here](https://www.hostinger.com/tutorials/linux-commands)
+
+---------------------- Working with OpenLens - most popular Kubernetes IDE -----------------
+
+Download here: https://k8slens.dev/
