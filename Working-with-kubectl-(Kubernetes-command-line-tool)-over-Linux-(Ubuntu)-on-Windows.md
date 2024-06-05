@@ -72,5 +72,5 @@ ls -al - will list the files and directories with detailed information like the 
 
 ---------------------- Working with OpenLens - most popular Kubernetes IDE -----------------
 
-<b>Download and install OpenLens + add extension</b>
+<b>Download and install OpenLens + add extension</b><br>
 Go to [OpenLens](https://github.com/MuhammedKalkan/OpenLens?tab=readme-ov-file#installation) (Free edition of the app) and make sure to follow the steps as detailed there. In case brew installation fails, follow the download binary installation (make sure to download the correct dmg file, depends if you’re using intel or arm mac processor.
