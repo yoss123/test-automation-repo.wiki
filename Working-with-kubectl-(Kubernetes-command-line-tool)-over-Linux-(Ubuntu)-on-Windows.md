@@ -73,4 +73,6 @@ ls -al - will list the files and directories with detailed information like the 
 ---------------------- Working with OpenLens - most popular Kubernetes IDE -----------------
 
 <b>Download and install OpenLens + add extension</b><br>
-Go to [OpenLens](https://github.com/MuhammedKalkan/OpenLens?tab=readme-ov-file#installation) (Free edition of the app) and make sure to follow the steps as detailed there. In case brew installation fails, follow the download binary installation (make sure to download the correct dmg file, depends if you’re using intel or arm mac processor.
+Go to [OpenLens](https://github.com/MuhammedKalkan/OpenLens?tab=readme-ov-file#installation) (Free edition of the app) and make sure to follow the steps as detailed there. In case brew installation fails, follow the download binary installation (make sure to download the correct dmg file, depends if you’re using intel or arm mac processor.<br>
+After installing OpenLens, open it and go to extension tab in the menu. In the extension url input paste @alebcay/openlens-node-pod-menu and click the Install button. App might berserk after you install, so it’s recommend to restart it.<br>
+Now you should have all action items for the pod
