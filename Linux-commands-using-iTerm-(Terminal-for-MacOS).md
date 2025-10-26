@@ -14,6 +14,11 @@
 2.4. Test the file execution: [file_name]<br>
 
 **~/.zshrc**
+The ~/.zshrc file is the configuration file for the Zsh shell (Z shell). Since you're using /bin/zsh as your shell, this file is particularly relevant to you.
+Here's what ~/.zshrc does:
+Purpose
+Shell Configuration: Contains settings, customizations, and startup commands for your Zsh shell
+Runs on Startup: Executed every time you open a new terminal session or start a new Zsh instance
 3. (optional) create a alias for running the file<br>
 3.1. Edit file the next file: vim .zshrc<br>
 3.2. Add the alias like the next line:<br>
