@@ -20,7 +20,7 @@ Shell Configuration: Contains settings, customizations, and startup commands for
 Runs on Startup: Executed every time you open a new terminal session or start a new Zsh instance<br>
 Common Contents<br>
 The .zshrc file typically contains:<br>
-`# Environment variables
+``# Environment variables
 export PATH="/usr/local/bin:$PATH"
 export EDITOR="vim"
 
@@ -41,7 +41,7 @@ function mkcd() {
 }
 
 # Plugin configurations (if using frameworks like Oh My Zsh)
-# Source other configuration files`
+# Source other configuration files``
 3. (Example) create a alias for running the file<br>
 3.1. Edit file the next file: vim ~/.zshrc<br>
 3.2. Add the alias like the next line:<br>
