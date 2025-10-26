@@ -12,6 +12,8 @@
 2.3.2. To add execution permission to the created file: chmod a+x [file_name]<br>
 2.3.3. Good source for managin permissions in Linux: [https://kb.iu.edu/d/abdb](https://kb.iu.edu/d/abdb)<br>
 2.4. Test the file execution: [file_name]<br>
+
+**~/.zshrc**
 3. (optional) create a alias for running the file<br>
 3.1. Edit file the next file: vim .zshrc<br>
 3.2. Add the alias like the next line:<br>
