@@ -18,8 +18,32 @@ The ~/.zshrc file is the configuration file for the Zsh shell (Z shell). Here's 
 Purpose<br>
 Shell Configuration: Contains settings, customizations, and startup commands for your Zsh shell<br>
 Runs on Startup: Executed every time you open a new terminal session or start a new Zsh instance<br>
-3. (optional) create a alias for running the file<br>
-3.1. Edit file the next file: vim .zshrc<br>
+Common Contents<br>
+The .zshrc file typically contains:<br>
+`# Environment variables
+export PATH="/usr/local/bin:$PATH"
+export EDITOR="vim"
+
+# Aliases (shortcuts for commands)
+alias ll="ls -la"
+alias grep="grep --color=auto"
+
+# Shell options
+setopt AUTO_CD          # Change directory without typing 'cd'
+setopt HIST_VERIFY      # Show command before executing from history
+
+# Prompt customization
+PS1="%n@%m:%~$ "
+
+# Functions
+function mkcd() {
+    mkdir -p "$1" && cd "$1"
+}
+
+# Plugin configurations (if using frameworks like Oh My Zsh)
+# Source other configuration files`
+3. (Example) create a alias for running the file<br>
+3.1. Edit file the next file: vim ~/.zshrc<br>
 3.2. Add the alias like the next line:<br>
 alias print_test_alias="cd ~/[dir_path_to_run_from]; /Users/yossidahan/bin/print_test"<br>
 3.3. Run the next command to load the changes: source .zshrc<br>
